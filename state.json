@@ -6,36 +6,35 @@
     "ozet_gun": "2026-11-27"
   },
   "son_calisma": {
-    "zaman": "2026-12-01T01:45:58+03:00",
+    "zaman": "2026-12-02T07:33:06+03:00",
     "mod": "open",
     "durum": "TAMAM",
     "kuru": false,
     "uyarilar": [
-      "Veri güncel değil (son bar 2026-11-27, beklenen 2026-11-30).",
       "Yapay zekâ sınıflandırması yapılamadı; kural yedeği kullanıldı [ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again ]."
     ],
-    "son_bar": "2026-11-27"
+    "son_bar": "2026-12-01"
   },
   "saglik": {
     "ardisik_hata": 0,
     "veri_eksik": [],
-    "veri_bayat": true,
+    "veri_bayat": false,
     "haber_ok": true,
     "yapay_zeka_ok": false,
-    "son_basarili": "2026-12-01T01:45:58+03:00"
+    "son_basarili": "2026-12-02T07:33:06+03:00"
   },
-  "haber_zamani": "2026-12-01T01:45:58+03:00",
+  "haber_zamani": "2026-12-02T07:33:06+03:00",
   "llm_ok": false,
   "pozisyon_durum": {},
   "cooldowns": {},
-  "guncelleme": "2026-12-01T01:45:58+03:00",
+  "guncelleme": "2026-12-02T07:33:06+03:00",
   "rejim": {
     "label": "RISK_OFF",
     "index": "XU030.IS",
-    "close": 13763.8,
-    "sma20": 14205.21,
-    "sma50": 14695.29,
-    "usdtry_1d_pct": 0.07,
+    "close": 13983.9,
+    "sma20": 14220.04,
+    "sma50": 14598.77,
+    "usdtry_1d_pct": 0.06,
     "fx_shock": false,
     "available": true
   },
