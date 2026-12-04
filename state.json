@@ -6,12 +6,12 @@
     "ozet_gun": "2026-11-27"
   },
   "son_calisma": {
-    "zaman": "2026-12-03T14:50:18+03:00",
+    "zaman": "2026-12-04T11:44:36+03:00",
     "mod": "intraday",
     "durum": "TAMAM",
     "kuru": false,
     "uyarilar": [],
-    "son_bar": "2026-12-03"
+    "son_bar": "2026-12-04"
   },
   "saglik": {
     "ardisik_hata": 0,
@@ -19,20 +19,20 @@
     "veri_bayat": false,
     "haber_ok": true,
     "yapay_zeka_ok": false,
-    "son_basarili": "2026-12-03T14:50:18+03:00"
+    "son_basarili": "2026-12-04T11:44:36+03:00"
   },
   "haber_zamani": "2026-12-02T10:06:28+03:00",
   "llm_ok": false,
   "pozisyon_durum": {},
   "cooldowns": {},
-  "guncelleme": "2026-12-03T14:50:18+03:00",
+  "guncelleme": "2026-12-04T11:44:36+03:00",
   "rejim": {
     "label": "RISK_OFF",
     "index": "XU030.IS",
-    "close": 13870.2,
-    "sma20": 14189.98,
-    "sma50": 14503.63,
-    "usdtry_1d_pct": 0.05,
+    "close": 13679.07,
+    "sma20": 14149.17,
+    "sma50": 14454.3,
+    "usdtry_1d_pct": 0.21,
     "fx_shock": false,
     "available": true
   },
@@ -50,7 +50,8 @@
   },
   "makro": [
     "10 Aralık: TCMB PPK faiz kararı",
-    "17 Aralık: PPK toplantı özeti"
+    "17 Aralık: PPK toplantı özeti",
+    "18 Aralık: 2027 Para Politikası Metni"
   ],
   "skor_karti": {
     "toplam_kayit": 13,
