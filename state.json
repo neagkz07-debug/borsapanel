@@ -3,11 +3,11 @@
     "hata_gun": "2026-10-26",
     "haber": [],
     "pazartesi_gun": "2026-10-26",
-    "ozet_gun": "2026-11-27"
+    "ozet_gun": "2026-12-04"
   },
   "son_calisma": {
-    "zaman": "2026-12-04T11:44:36+03:00",
-    "mod": "intraday",
+    "zaman": "2026-12-04T21:12:37+03:00",
+    "mod": "close",
     "durum": "TAMAM",
     "kuru": false,
     "uyarilar": [],
@@ -18,20 +18,20 @@
     "veri_eksik": [],
     "veri_bayat": false,
     "haber_ok": true,
-    "yapay_zeka_ok": false,
-    "son_basarili": "2026-12-04T11:44:36+03:00"
+    "yapay_zeka_ok": true,
+    "son_basarili": "2026-12-04T21:12:37+03:00"
   },
-  "haber_zamani": "2026-12-02T10:06:28+03:00",
-  "llm_ok": false,
+  "haber_zamani": "2026-12-04T21:12:37+03:00",
+  "llm_ok": true,
   "pozisyon_durum": {},
   "cooldowns": {},
-  "guncelleme": "2026-12-04T11:44:36+03:00",
+  "guncelleme": "2026-12-04T21:12:37+03:00",
   "rejim": {
     "label": "RISK_OFF",
     "index": "XU030.IS",
-    "close": 13679.07,
-    "sma20": 14149.17,
-    "sma50": 14454.3,
+    "close": 13719.64,
+    "sma20": 14151.2,
+    "sma50": 14455.11,
     "usdtry_1d_pct": 0.21,
     "fx_shock": false,
     "available": true
@@ -39,10 +39,454 @@
   "pozisyonlar": [],
   "adaylar": [],
   "izleme": [],
-  "haber": {},
+  "haber": {
+    "BIMAS": {
+      "sentiment": "NOTR",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "TEMETTU",
+          "direction": "OLUMLU",
+          "severity": 2,
+          "confidence": 85,
+          "summary": "BİM Mağazalar'ın da dahil olduğu BIST şirketlerinde temettü ödeme takvimine dikkat çekildi.",
+          "source_count": 1,
+          "first_seen": "2026-12-04T10:06:39+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "BIST’te yaklaşan temettü ödemeleri",
+              "source": "borsatek.com",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRMW9SNEdna05oVVRreFlvbGM5b3Y2Sm83U2syU2ZrY2lGOFg3S29MQVpBSUN1NkU2aHNzN3FlNFhodENmM0FyN1BjSndLOUh6QUJabXFoM2MwNXZSMWJFOHZnRUdGQXVwUW9v?oc=5",
+              "published": "2026-12-04T10:06:39+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": false,
+      "summary": "BİM Mağazalar'ın da dahil olduğu BIST şirketlerinde temettü ödeme takvimine dikkat çekildi.",
+      "confidence": null
+    },
+    "EKGYO": {
+      "sentiment": "NOTR",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "OPERASYONEL",
+          "direction": "OLUMLU",
+          "severity": 2,
+          "confidence": 90,
+          "summary": "Emlak Konut, TOKİ'den aldığı Mahmutbey arsasının yüzde 75'ini 8,72 milyar TL bedelle 3 kamu GYO'suna sattı.",
+          "source_count": 4,
+          "first_seen": "2026-12-03T04:29:54+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Emlak Konut, TOKİ'den aldığı Mahmutbey arsasının yüzde 75'ini aynı gün 3 kamu GYO'suna sattı",
+              "source": "herbiremlak.com",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZkhsYjdlTldmNHJ0RlJXd1pOdHM4LTlpejlMV0N2WHEwazROZlR4TjNOLUVFd0RVQjJmdVU2WjZwdGJVU3hrVUJBYnhiMTMyZWF0NzJhVnZvWjQ1YWRudTlfUmtvQXRxTU96Y3paTW5paHdKdTVfYnFXY252ZGhMNnB5VHo1Z1pRVGV2N2U3RTY0RDhGei1pOFpod3BucEJBbUp5VmFySFpqY2d4QnpLVkM3b21VeTVQcG5Nc3NhYUtQVlZ4?oc=5",
+              "published": "2026-12-03T04:29:54+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Emlak Konut TOKİ'den aldı, üç GYO'ya sattı! Milyarlık...",
+              "source": "hisse.net",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQXzdCd3FZOGIwTmNKRkpaUkpzVGtoQjZCWXZYUE9QVmtST3lReW5SRWpiSlV3RVFOaXkzTXNudnEwWnZDTzJHcVdLbzQ0YXA5ekxiNjR0ems0bkxHeEZqRzBlUElYV2VCRGJuUXBxSndWdkVmZTJJWGJsemc4em9DZzQ4ZDgwdjdkV214bnBUcnVhanQ1aVVoOFlR0gGfAUFVX3lxTE1TZE5GamFxdi1rX2tmRllrUWJBejFEdEFjeTZNaGVXTndsSHlBbXZIVzhQMTVpODF4WlVXN21uV3BFbmtKeXNwb3gzV21WNGx5eGNaWUFzZG5hR2RzLUNvR1pmeTMtWlM4T3NXVHh3RWFGVkxEdW40djRhdFUwMmZGT1ZrSXNEVDhOZFZna3ZNcldNeEJrSFhaR0xneDFnZw?oc=5",
+              "published": "2026-12-03T14:06:09+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Emlak Konut, TOKİ’den aldığı 195 bin metrekarelik Mahmutbey arsasını üç GYO ile paylaştı..",
+              "source": "emlakdream.com",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVGNtLWpSbnAtQkdQaURQaGpEbURGaTZMMDhUM0ZIWTRYNEw5UlBqdmNEa2s1bEJZODlXb3ZrOGt5dk04WTZubmFMSXVJcGt0MUJtaXBHVUVfUnNTcFU4eGd4TTFKVFJ3QzBFaGRVWUlLclY5aW9xNm95REl0TTRxZVBaMXl2WVI2UG9KcmtuOE1xRjdlUFBBQk5iTk5UM1AtVmdtMm5Eckg5V09fcHA0T0lzZnM?oc=5",
+              "published": "2026-12-04T15:51:18+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Emlak Konut Mahmutbey Arsa Satışı 8,72 Milyar TL'ye Yapıldı! Aynı Gün 439 Milyon TL Fark Oluştu",
+              "source": "tasinmazhaber.com",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQldxV016SnNpY0RVb1Eyb0g3dHl1NWJ1MTZKOUxOdmptU3ZMQm0xdnMzZnRxTVQ4RmppRVFxNTg0cFpsYy00Wm14ajdPcG8zdXlLWTN4VWRkbjE2U3pOSm9QM0xtS2s5SmJIUzY4VUpEWU8xVVcxTDVmNFJPdnNOWDZFUWF5TWdqTUd2WWluN3VBbFVxTDFWcVRLZ0FxWThmTVFKZkdHdk9ERURYUTNHU20wWHVpZXhQZmww?oc=5",
+              "published": "2026-12-04T21:06:28+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        },
+        {
+          "event_type": "DIGER",
+          "direction": "OLUMLU",
+          "severity": 2,
+          "confidence": 90,
+          "summary": "Emlak Konut GYO şirket paylarına yönelik pay geri alımında bulunduğunu açıkladı.",
+          "source_count": 1,
+          "first_seen": "2026-12-04T20:17:52+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Emlak Konut GYO’dan (EKGYO) geri alım açıklaması",
+              "source": "rotaborsa.com",
+              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxQTEyOV9GVXZyQWF5ZmdTRGM5cXhtajhGZXZsUm9QRHNBMTNubncxdmNnN1hTeDFZc2hDZFdGemg3NERTaC1tYmljYUEzUVRDU1YwaUVINTFDNVdOaWk3V2ZJNkdDb3lxTkxvaUttVXN6U1d1Ti1ITkdn?oc=5",
+              "published": "2026-12-04T20:17:52+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": false,
+      "summary": "Emlak Konut, TOKİ'den aldığı Mahmutbey arsasının yüzde 75'ini 8,72 milyar TL bedelle 3 kamu GYO'suna sattı.",
+      "confidence": null
+    },
+    "GUBRF": {
+      "sentiment": "NOTR",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "DIGER",
+          "direction": "OLUMLU",
+          "severity": 2,
+          "confidence": 90,
+          "summary": "Gübretaş şirketi hisse geri alım programı kapsamında geri alım açıklaması yaptı.",
+          "source_count": 2,
+          "first_seen": "2026-12-03T18:59:25+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Gübretaş’tan (GUBRF) geri alım açıklaması",
+              "source": "rotaborsa.com",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jZHBkUmtzSE1QbnI1eENaLU9YZGIta1FmT083VFI2d0p6MjEwaUhJMEpIT3dibmJtdGZQQnhTYXRWOTlaeUI5ZHJLNFlnN3JEWlFQcUh2dWd5bFNTejFOWHN6aTVRTzhOa2tRVzNPWERndw?oc=5",
+              "published": "2026-12-03T18:59:25+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "GUBRF Hisse Geri Alım Açıklaması: Kritik Detaylar",
+              "source": "finanshatti.com",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLUxzcEZnXzlDb1lyNDdyWFBCSUVwTGJzb2NJZ1phdWRkUllLaDd0QXhhdmViU1hlOFVlOUJjQnFRc2xacjVrTE1HdFhkVWtrVlRsQ2REbmJPVktqQnFXNmZ0QUg2cWhRN1ozN05CamlXZDJlTUNTY0x0SVlNSEluWnM5a0Rhd1lpdmc?oc=5",
+              "published": "2026-12-03T19:07:47+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": false,
+      "summary": "Gübretaş şirketi hisse geri alım programı kapsamında geri alım açıklaması yaptı.",
+      "confidence": null
+    },
+    "PGSUS": {
+      "sentiment": "NOTR",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "DIGER",
+          "direction": "OLUMLU",
+          "severity": 2,
+          "confidence": 90,
+          "summary": "Pegasus, pay geri alım programı çerçevesinde 7,5 milyon TL'lik hisse geri alımı gerçekleştirdi.",
+          "source_count": 2,
+          "first_seen": "2026-12-04T19:24:11+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Pegasus’tan (PGSUS) geri alım açıklaması",
+              "source": "rotaborsa.com",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaTlctMzNsVzBoNldNQ18yRTl4SVlNSTlpWmRXMC1DeXB5Y3RTSzBsMzVWb2U4VzRUT0dwUmFVSzl6d1ZxOUFLdG1yQWRuMGlFcDJYajBaTFAydUh5MHBmekVON0l5YURmOXlaVFlrOA?oc=5",
+              "published": "2026-12-04T19:24:11+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Pegasus (PGSUS) 7,5 milyon TL'lik hisse geri alımı yaptı!",
+              "source": "hisse.net",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMmFKNVRRYTM4dGNfZDc3WmVvd1ZfODdDQlBCcFF3VElQR2xuUkxNS2ZtMklZWlRTN2VwdHpFWW9BVVo3RHhwV0swdnZKc3BBRXhIRnRybEZ1NzA0dGdiZ0tNSzlqNGRJWEpQNWdXLWRUTmRzdFRUVExnVW1wNVQ2QTVsQllIWGRTN1FscWNLc2dhdEXSAZgBQVVfeXFMTTd3NDl5ckpDZ0dKbkhrV0FzYjNqWDVGVU9mZTFDTExwQzJoanl5cjFvM3Yxd1FYNnRmYXJWX1FyUTBOaXFNd2xkSkFoZFhPWlcyVElqakZCVUV4ODRnZXpzbmlSVm9kY3dyVWRNVDNQR2FSVVpoS3NWLTBPcEFFV0JKeVlEaGhCRDdkemwxRW5XaFpBT1hqWm0?oc=5",
+              "published": "2026-12-04T19:55:27+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": false,
+      "summary": "Pegasus, pay geri alım programı çerçevesinde 7,5 milyon TL'lik hisse geri alımı gerçekleştirdi.",
+      "confidence": null
+    },
+    "TCELL": {
+      "sentiment": "NOTR",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "YONETIM_ORTAKLIK",
+          "direction": "BELIRSIZ",
+          "severity": 3,
+          "confidence": 85,
+          "summary": "TOGG ortaklık yapısındaki değişimle Turkcell'in payı yüzde 34'e yükselirken TVF en büyük hissedar oldu.",
+          "source_count": 3,
+          "first_seen": "2026-12-03T18:54:00+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "TOGG'da 368 milyon euroluk hisse hareketi: Turkcell'in payı yüzde 34'e çıktı",
+              "source": "cnbce.com",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSVBncVhmVl9mTDdPWUtVbk9XcW52Y1MtOGUwLXNNVktxa0FLRzZULWlRM25aYXJ2Nm5KOVlHRWFkSVVnTlRrNnUyMkhtMUhOQ2pDNmNHSHdlU1BCaHh4Nmc2Tlc5VjVJNzd1VmtPblZmelVfWHlFZzRjeXhhVjJ5aU9PZGgtNTF5dHQyR1NmbXZhaHItN1lsNkxzNU1leFR1RzlnZzJGNWFyWTRIU1AxalE2d2dONUJ4SFE?oc=5",
+              "published": "2026-12-03T18:54:00+03:00",
+              "tier": "T2"
+            },
+            {
+              "title": "TOGG'da ortaklık yapısı değişti: Vestel ve Anadolu Grubu çıktı, TVF en büyük hissedar oldu",
+              "source": "gazeteoksijen.com",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZXlkcEE1cjUzak5RVVo0cmNNRy00Y05SRldVT3lEdkUzSzBuczVoVXY0SlYwbmxPZ3d2MVpVYlVXc0xLa2wzLWd0YWcxb3hKYkVFcnFuYklwOTdKTE1UZ3BMSmxEU2hHRTYwV1BXTjB0clNuVzZGMFU3dVM5MlU2WWctT0tCVjczWXNFYkNWaE4waENoMjBxMS1ybkNzeUxmc09vVDhqbmFmT1hGUkN2bDJmalV5SWdaUkFuV2hZQ290NnJGM0RJ?oc=5",
+              "published": "2026-12-03T18:54:00+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Togg'da hisse devri tamamlandı: Togg Türkiye Varlık Fonu'na devredildi!",
+              "source": "haber3.com",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNFFEQ2xJM2lZV1U2eEVJR29MWkVqd1hHaVZEOWRDc3BvbHJsUVRORVJ0SDR3QnVWTy1OdEVhcEs4Vm5YaE5pLWZMY0VnUXZ2LWZpWlE5bE11R1ducTVUYVpoMElvQ1VadHVqc0ZaZlFWRzBKR3hMc3R1NnpQTE91dHFqdVpZQkh2Sy1DRlhZUmM4YmoyalVjZ1FjUkdEX2l4a0tlTEdUbnVLX21rNU9kTkdWakw?oc=5",
+              "published": "2026-12-04T08:04:00+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        },
+        {
+          "event_type": "DIGER",
+          "direction": "OLUMSUZ",
+          "severity": 2,
+          "confidence": 85,
+          "summary": "HSBC, Turkcell hissesi için tavsiyesini 'tut' seviyesine düşürerek değerlendirmesini aşağı yönlü revize etti.",
+          "source_count": 4,
+          "first_seen": "2026-12-04T17:29:00+03:00",
+          "trusted": true,
+          "evidence": [
+            {
+              "title": "HSBC'den Turkcell hissesi için dikkat çeken revizyon",
+              "source": "ekonomim.com",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcTNNRllvdS1mdVQ4eWoxV1N6ZG00ZzVpb2R4WkNTb0ZVTzE4bTgxbmxFN0x3ZnU5SVkza2pCYk5VTnpXcHQ1bjVFM0tpdGlhZUlJNm9QX2lBRzh3ZC1iQV9iMjJoWVBySGE2LTQ5aUVCUk5fOHlqUjRycVJ6WFZSVVR5dlE3aUx2ZG10d2ZZWkNtVk50UGJENTh4MWpnTFk?oc=5",
+              "published": "2026-12-04T17:29:00+03:00",
+              "tier": "T1"
+            },
+            {
+              "title": "HSBC'den Turkcell Hissesi İçin Dikkat Çeken Revizyon",
+              "source": "dosyahaber.com",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdlYxUUVoNWJNNVlWVUVEVU5mdWVTaVF2a3c2WFZjUmNZLUhhUnRrTkR5cVJPM2ZiLVpxeTB1TkNjaDQ3Q0MwRk45WEFwZTFlN0JwRmhtTmFkODRETG1hTk1hNDU1WkVKRWZROUxwc1l2RnRFb04wQ3ZQZC1udExna3FiRDA1Z1FpUUFXTnd5c0h3VGdBZGc?oc=5",
+              "published": "2026-12-04T19:06:21+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "HSBC Turkcell tavsiyesini tut seviyesine düşürdü",
+              "source": "borsatek.com",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2bXVyTWhoNUloUTQ1SlJnREM4d3otVkx4d190V1dQRGIxOE1aQll0NHdPQVVXd1FGUGo3a015OF9ndWM0bUVFSDRqZzZVOHFaWUJnZUdzR0NtUDRzb0VnYVVMTlJfS1JhV0dXQXpzc25PLWc?oc=5",
+              "published": "2026-12-04T17:35:51+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "HSBC'den Turkcell kararı: Hisse tavsiyesi aşağı çekildi!",
+              "source": "ekonomidunya.com",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTlZOMG1FSGNmTHJEU1BvWDl0MVFmZDlRMG9KNjZYRzZlNnF3MmFkWWRXa2Q3SWFFd2VmLWQ4UmxQdlpnNjAtd3RWekpWYVpUby02Qk90RTRSX1VDUVlxU0xmeFlKcHNTZklPS3A3VW5VQkh1WDZHM1RQdWhIM3FCWWxVV0lTMHpEd2ViNkw2bHM5Y3M?oc=5",
+              "published": "2026-12-04T17:58:32+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": true,
+      "summary": "HSBC'nin hisse tavsiyesini düşürmesi ve TOGG ortaklık yapısındaki yeniden yapılanmaya ilişkin kârlılık soru işaretleri.",
+      "confidence": null
+    },
+    "TTKOM": {
+      "sentiment": "NOTR",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "DIGER",
+          "direction": "OLUMLU",
+          "severity": 3,
+          "confidence": 90,
+          "summary": "Türk Telekom, 2,5 milyar TL büyüklüğünde pay geri alım programı başlattığını duyurdu.",
+          "source_count": 2,
+          "first_seen": "2026-12-03T18:47:03+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Türk Telekom’dan (TTKOM) geri alım açıklaması",
+              "source": "rotaborsa.com",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFX3lTa3ZKX2REWDliNW9FS2UwZzRZbnYyLWZGanZMTHZKeEJqM3dyMktJOURBZ0E4d1g5dVVORXdCMVdQbkpZeWJ6X2pucHRpTjBmM3NQemxBcVpLOWNJMUxBaTNHTjdJcjI5OEhVX3dIWUt3SFE?oc=5",
+              "published": "2026-12-03T18:47:03+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Türk Telekom'dan (TTKOM) pay geri alımı hamlesi: 2,5 milyar TL'lik program",
+              "source": "cnbce.com",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUm9aa1VvMjA1WV9lWnVkeXgtSmdkZDhHQ1hjYmZSbmZwbVkydFA3bnlVbWJ4Zk1jSkk1TjA4c0lFVkUxVjVybHB5UGs2Zm1WaVY2UjR0OFNJQjV1Vzgtc01id1VJeHo2bnFtV0dYM1ljV3N6V0hHMkJfejl6aWU1Ui1FcHdpMVl3RDBYUmlwUGJWUnBjNXgyb0pLM3VOcjFXRlFXcFBn?oc=5",
+              "published": "2026-12-03T19:14:19+03:00",
+              "tier": "T2"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": false,
+      "summary": "Türk Telekom, 2,5 milyar TL büyüklüğünde pay geri alım programı başlattığını duyurdu.",
+      "confidence": null
+    },
+    "YKBNK": {
+      "sentiment": "NOTR",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "YONETIM_ORTAKLIK",
+          "direction": "OLUMLU",
+          "severity": 2,
+          "confidence": 90,
+          "summary": "Yapı Kredi, Yapı Kredi Portföy'deki hisselerinin Azimut Holding'e devrini tamamlayarak KAP'a bildirdi.",
+          "source_count": 3,
+          "first_seen": "2026-12-03T10:45:21+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Yapı Kredi Portföy'ün hisseleri Azimut'a devredildi",
+              "source": "ekonomigazetesi.com",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY21Jd0NPU2dxWmF4bG5USVBwc1N1V0Q2OXBQWnFlY2thTmI1TmRlSTVxVzNNZU84aklCM2JxeWdPQ09Id19KSVl0ZkFWMzhFc1FQSkRyZjVnV2pTejE0dUdTMEptNFRvY2JEa2tCMmV1NVd4WmYyZXh1TklJNW9Mdi1pZUJvaXhuTWhya1VnWVk1NFMyWnQwME5qbUczdEJzS2RvYTZaZw?oc=5",
+              "published": "2026-12-03T10:45:21+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Yapı Kredi'den milyarlık anlaşma! KAP'a bildirildi",
+              "source": "bursatv.com.tr",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OYVpING5sS2t2aHhDU2R5LUg5SkdSM0pNdXFFR2RITHRxTEEzSU5ISDF4QjBtUlZBSUwya0dZUTkyaGQ0Z0xsM3pIRVBhbmREZFVCSWU3ajBySXd0VU9zSXNYYlZsU3lTMFM0RHFRNVlKVmdBa0xDVUJxX2VrSjQ?oc=5",
+              "published": "2026-12-03T16:11:00+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Yapı Kredi’nin Yapı Kredi Portföy’deki hisseleri Azimut Holding SpA’ya devredildi",
+              "source": "dha.com.tr",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRmtZWVBibEZ6a3VjMHNESExpMy1YYjQ2a3g2U1FLWFZlc3VDeGl2WmljYzJUa3k3NTBCbFZkY0trUEZ0ZGVlNXM0UGdfU1lKLXlmMzhndHlXamRMWFAtR2FvSF9jWVIzOGw3RGNUZ05xaTJTcjBmRkdsX0F6dGtpR0c1djJuQUw1YU1Vd1FCZkRhMVRlS3htRDFCNkxPVldKdHI2NFpTTmRUN2cyODVzLWlzOE0wRWxkUmZrZW1n?oc=5",
+              "published": "2026-12-04T12:48:15+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        },
+        {
+          "event_type": "KREDI_BORC",
+          "direction": "OLUMLU",
+          "severity": 3,
+          "confidence": 85,
+          "summary": "Yapı Kredi Yatırım için 27 milyar TL tutarındaki borçlanma aracı ihraç limiti onaylandı.",
+          "source_count": 1,
+          "first_seen": "2026-12-04T19:39:43+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "[Son Dakika] Yapı Kredi Yatırım, 27 milyar TL ihraç limitini onayladı",
+              "source": "tr.investing.com",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ3JCNldXaENCOGVhR1dyRWlLQUV4d2FHTGlISzVpMlJDN3dtV25xRW95ZVE5bGhyMjZ5b01CRmNvQWhzcUxkNDZuX1VuRGNoZ0ZKY25saHA3UFUtaW1pc1hEQ3VLeVg0YXRoTGExRS1NYTF0V3BpaWxEX2pOS3pQUE04UTJpN29URkNDQkFzbjhYN2JTcjhYUmV0UkNFbzVCc0FYOXVmOGpaTGxfWHlsVDdhRnp1UU1hRzNKMg?oc=5",
+              "published": "2026-12-04T19:39:43+03:00",
+              "tier": "T2"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": false,
+      "summary": "Yapı Kredi, Yapı Kredi Portföy'deki hisselerinin Azimut Holding'e devrini tamamlayarak KAP'a bildirdi.",
+      "confidence": null
+    }
+  },
   "haber_genel": {
-    "events": [],
-    "summary": ""
+    "events": [
+      {
+        "event_type": "MAKRO_SEKTOR",
+        "direction": "OLUMSUZ",
+        "severity": 3,
+        "confidence": 85,
+        "summary": "Fon krizinin etkisiyle Borsa İstanbul çarpanlarının ucuzlamasına rağmen yabancı yatırımcı çıkışının sürdüğü belirtildi.",
+        "source_count": 2,
+        "first_seen": "2026-12-03T13:19:00+03:00",
+        "trusted": false,
+        "evidence": [
+          {
+            "title": "Fon krizinin faturası ağır oldu: Borsa İstanbul ucuzladı, yatırımcı kaçtı",
+            "source": "cumhuriyet.com.tr",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSWh4Q2tnejR3UFNZSDdHQnhSRjlDazl4bm01MmtSYlQ0aFVCU3ViTWtPdFliZkdrYnhUblhXRXdKRmVabDBrcTA5RU8zMkN1X2dCZlBweWRzREpreVZJVnlWU3cwaXVSV05DV2JwS0hNMXQ0S0JldFQ5aG5JdF9wT2pVdDZ1aXQ5MFhxdXZ5d1RSUXNNa0VBT1I5Q2ZOSVQxSGRiNVR6aFdadndfTFQzYXhYTnVhYU50?oc=5",
+            "published": "2026-12-03T13:19:00+03:00",
+            "tier": "T2"
+          },
+          {
+            "title": "Bloomberg: Borsa İstanbul ucuzladı ama yabancı yatırımcı geri dönmüyor",
+            "source": "medyascope.tv",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV1B0YzZ6bWpmcWlSOEZra1I3MUVORVNqbXpxZVRLb2NGVDBJV0ZhRWNtNnRTWFJsWlNZdXhDZmg4MFRjUE5MVk4yVzJmeWcxTlIzNHBXdjkwNnpmcTNGRjFwMkJlVUkzeW9ham5janpTNTY2b0VsUlowYlNpdU4zUFpBVkhqWnBDNVV0YnVpVkpOREJBdzBTNlUwd0dfSFFSeFlWbXV3?oc=5",
+            "published": "2026-12-03T15:29:27+03:00",
+            "tier": "T3"
+          }
+        ],
+        "origin": "llm"
+      },
+      {
+        "event_type": "MAKRO_SEKTOR",
+        "direction": "OLUMSUZ",
+        "severity": 3,
+        "confidence": 85,
+        "summary": "Morgan Stanley, TCMB'nin faiz indirimi sürecine ilişkin zamanlama beklentisini öteledi.",
+        "source_count": 1,
+        "first_seen": "2026-12-04T08:37:19+03:00",
+        "trusted": true,
+        "evidence": [
+          {
+            "title": "Morgan Stanley TCMB faiz indirim beklentisini öteledi",
+            "source": "bloomberght.com",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeHphaWM0dnFaZ0RrQ1BNbF9hVDgyY1B0WlNKaHNYY1JJRG1Ua2ZDVDBaZmNkc0xIb0lBWlJvTHgtS2ZsRFpma3VjTEc5azZVeEtIYzl1NjNNM0w4UWhTS2tDUkFRTVk5a1NoMkdvNmlGTzJLRmVJUHRWTzRsUHdCRzRNWHQ1Q3VWNF9TVDRyb3NQWjQ?oc=5",
+            "published": "2026-12-04T08:37:19+03:00",
+            "tier": "T1"
+          }
+        ],
+        "origin": "llm"
+      },
+      {
+        "event_type": "MAKRO_SEKTOR",
+        "direction": "OLUMLU",
+        "severity": 3,
+        "confidence": 90,
+        "summary": "TCMB Kasım ayı raporunda enflasyonun ana eğiliminin aylık ve üç aylık ortalamalarda gerilediğini açıkladı.",
+        "source_count": 3,
+        "first_seen": "2026-12-04T18:38:46+03:00",
+        "trusted": true,
+        "evidence": [
+          {
+            "title": "TCMB: Enflasyonun ana eğilimi Kasım'da geriledi",
+            "source": "bloomberght.com",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUUhmS0NXOGpINUQ4eE9vcHllUVpUUHZfWTlHZTlRN2tSZjMzaEZ2aS1lMW05blZMZEVQTFhnZjVLRHM1bnd5Y2REcWozNENZckdzUVZCRlZVTy1DbDMybWNSTnVmZzZZcHZtQjEyOW1BbkhDZWdhN1lTQjVwVDlMRm1ta0E5NEsyUnc?oc=5",
+            "published": "2026-12-04T18:38:46+03:00",
+            "tier": "T1"
+          },
+          {
+            "title": "TCMB'den enflasyon değerlendirmesi: Kasımda ana eğilim aylık ve üç aylık ortalamalarda geriledi",
+            "source": "ekonomim.com",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUXNhVU41ZTVud2pJQzFtdFZnU3QzTFB0aHp4ZDZubWdtVXo3NGNpRGRzN1RzVDNwbDF6Tk1QMVk4QWhNZjBfNGw4N3pwNExIMVp4ckpHVXhoME1KSEZQQmFrNjlpSlpDalVvU1E4RFlMMFNWX280MWJqeTVpVkRIQlhTZnNUMXlHcGNub1V0N2NBMEJCUnRSX2xTYXA0UnppS3pyMWU0blVOZVJtbk9Dbmt5NDBuY1QzNDBrLTZqeU84bmExbThtLVhtSjg3UXlaWmVyWGYtdw?oc=5",
+            "published": "2026-12-04T18:40:00+03:00",
+            "tier": "T1"
+          },
+          {
+            "title": "TCMB, Kasım Ayı Fiyat Gelişmeleri Raporu'nu yayımladı",
+            "source": "aa.com.tr",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSzBMM0hHUDA5cWhJUzdNLXVBSUlTS0hwTkhqM09LX1VfUkNzSWU1QU5fR2dJMm5xLW1wbm82V2xseG9HYi0wZG5POFNzbXp6SE8wU2ZNRlpxMEdKLUlxMW9JX3dGX29fYWFxNzE5cVZiak8wSlY2WU1BemUzU0c0NHJyYTNCdURhYkJuRGd0aUFnS0dlQXpR?oc=5",
+            "published": "2026-12-04T19:29:25+03:00",
+            "tier": "T1"
+          }
+        ],
+        "origin": "llm"
+      }
+    ],
+    "summary": "Fon krizinin etkisiyle Borsa İstanbul çarpanlarının ucuzlamasına rağmen yabancı yatırımcı çıkışının sürdüğü belirtildi."
   },
   "gemini": {
     "tarih": "2026-11-27",
@@ -55,33 +499,33 @@
   ],
   "skor_karti": {
     "toplam_kayit": 13,
-    "tamamlanan": 1,
+    "tamamlanan": 13,
     "hepsi": {
-      "n": 1,
-      "g1_ort": 0.6,
-      "g3_ort": -0.6,
-      "g5_ort": -3.19,
-      "g5_pozitif_oran": 0.0,
+      "n": 13,
+      "g1_ort": -0.83,
+      "g3_ort": -1.48,
+      "g5_ort": -1.3,
+      "g5_pozitif_oran": 38.5,
       "hedef": 0,
-      "stop": 0,
+      "stop": 2,
       "belirsiz": 0,
-      "yok": 1,
-      "hedef_orani": null
+      "yok": 11,
+      "hedef_orani": 0.0
     },
     "alinabilir": {
       "n": 0
     },
     "veto_edilen": {
-      "n": 1,
-      "g1_ort": 0.6,
-      "g3_ort": -0.6,
-      "g5_ort": -3.19,
-      "g5_pozitif_oran": 0.0,
+      "n": 13,
+      "g1_ort": -0.83,
+      "g3_ort": -1.48,
+      "g5_ort": -1.3,
+      "g5_pozitif_oran": 38.5,
       "hedef": 0,
-      "stop": 0,
+      "stop": 2,
       "belirsiz": 0,
-      "yok": 1,
-      "hedef_orani": null
+      "yok": 11,
+      "hedef_orani": 0.0
     },
     "tur": {
       "TREND": {
@@ -99,16 +543,16 @@
         "n": 0
       },
       "RISK_OFF": {
-        "n": 1,
-        "g1_ort": 0.6,
-        "g3_ort": -0.6,
-        "g5_ort": -3.19,
-        "g5_pozitif_oran": 0.0,
+        "n": 13,
+        "g1_ort": -0.83,
+        "g3_ort": -1.48,
+        "g5_ort": -1.3,
+        "g5_pozitif_oran": 38.5,
         "hedef": 0,
-        "stop": 0,
+        "stop": 2,
         "belirsiz": 0,
-        "yok": 1,
-        "hedef_orani": null
+        "yok": 11,
+        "hedef_orani": 0.0
       }
     },
     "olay_turu": {},
