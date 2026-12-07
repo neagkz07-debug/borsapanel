@@ -376,6 +376,28 @@
         "max_aleyhte": -3.43,
         "first_hit": "YOK"
       }
+    },
+    {
+      "id": "2026-12-07-TOASO-TREND",
+      "tarih": "2026-12-07",
+      "symbol": "TOASO",
+      "tur": "TREND",
+      "ref_fiyat": 247.4,
+      "stop": 225.57,
+      "hedef": 291.05,
+      "rr": null,
+      "rejim": "RISK_OFF",
+      "skor": 3,
+      "haber": {
+        "event_type": null,
+        "severity": null,
+        "source_count": null
+      },
+      "veto": "REJIM",
+      "sonuc": {
+        "durum": "BEKLIYOR",
+        "gun_sayisi": 0
+      }
     }
   ]
 }
