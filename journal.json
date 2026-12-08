@@ -396,6 +396,33 @@
       "veto": "REJIM",
       "sonuc": {
         "durum": "BEKLIYOR",
+        "gun_sayisi": 1,
+        "giris_acilis": 247.8,
+        "g1": 1.69,
+        "max_lehte": 2.8,
+        "max_aleyhte": -1.57,
+        "first_hit": "YOK"
+      }
+    },
+    {
+      "id": "2026-12-08-TOASO-TREND",
+      "tarih": "2026-12-08",
+      "symbol": "TOASO",
+      "tur": "TREND",
+      "ref_fiyat": 252.0,
+      "stop": 230.18,
+      "hedef": 295.63,
+      "rr": null,
+      "rejim": "RISK_OFF",
+      "skor": 4,
+      "haber": {
+        "event_type": null,
+        "severity": null,
+        "source_count": null
+      },
+      "veto": "REJIM",
+      "sonuc": {
+        "durum": "BEKLIYOR",
         "gun_sayisi": 0
       }
     }

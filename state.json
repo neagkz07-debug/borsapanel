@@ -3,93 +3,73 @@
     "hata_gun": "2026-10-26",
     "haber": [],
     "pazartesi_gun": "2026-10-26",
-    "ozet_gun": "2026-12-07"
+    "ozet_gun": "2026-12-08"
   },
   "son_calisma": {
-    "zaman": "2026-12-08T02:06:02+03:00",
-    "mod": "open",
+    "zaman": "2026-12-08T22:34:15+03:00",
+    "mod": "close",
     "durum": "TAMAM",
     "kuru": false,
     "uyarilar": [
-      "Veri güncel değil (son bar 2026-12-04, beklenen 2026-12-07)."
+      "Arama doğrulaması kullanılamadı (ücretsiz katmanda kapalı olabilir); atlandı [ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on]",
+      "Yapay zekâ sınıflandırması yapılamadı; kural yedeği kullanıldı [ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again ]."
     ],
-    "son_bar": "2026-12-04"
+    "son_bar": "2026-12-08"
   },
   "saglik": {
     "ardisik_hata": 0,
     "veri_eksik": [],
-    "veri_bayat": true,
+    "veri_bayat": false,
     "haber_ok": true,
-    "yapay_zeka_ok": true,
-    "son_basarili": "2026-12-08T02:06:02+03:00"
+    "yapay_zeka_ok": false,
+    "son_basarili": "2026-12-08T22:34:15+03:00"
   },
-  "haber_zamani": "2026-12-08T02:06:02+03:00",
-  "llm_ok": true,
+  "haber_zamani": "2026-12-08T22:34:15+03:00",
+  "llm_ok": false,
   "pozisyon_durum": {},
   "cooldowns": {},
-  "guncelleme": "2026-12-08T02:06:02+03:00",
+  "guncelleme": "2026-12-08T22:34:15+03:00",
   "rejim": {
     "label": "RISK_OFF",
     "index": "XU030.IS",
-    "close": 13719.6,
-    "sma20": 14151.2,
-    "sma50": 14455.11,
-    "usdtry_1d_pct": 0.03,
+    "close": 13414.95,
+    "sma20": 14033.36,
+    "sma50": 14360.43,
+    "usdtry_1d_pct": 0.12,
     "fx_shock": false,
     "available": true
   },
   "pozisyonlar": [],
   "adaylar": [],
-  "izleme": [],
+  "izleme": [
+    {
+      "symbol": "TOASO",
+      "type": "TREND",
+      "action": "BEKLE",
+      "close": 252.0,
+      "score": 4,
+      "sector": "OTOMOTIV",
+      "entry_zone": [
+        249.48,
+        253.26
+      ],
+      "stop_loss": 230.18,
+      "target_price": 295.63,
+      "lot": null,
+      "risk_tl": null,
+      "notional": null,
+      "net_rr": null,
+      "reason": "Piyasa rejimi RISK_OFF",
+      "veto_kind": "REJIM"
+    }
+  ],
   "haber": {},
   "haber_genel": {
-    "events": [
-      {
-        "event_type": "MAKRO_SEKTOR",
-        "direction": "BELIRSIZ",
-        "severity": 2,
-        "confidence": 85,
-        "summary": "Piyasalarda TCMB ve Fed faiz kararları izlenirken, JPMorgan TCMB faiz indirim beklentisini mart ayına öteledi.",
-        "source_count": 4,
-        "first_seen": "2026-12-07T07:58:15+03:00",
-        "trusted": true,
-        "evidence": [
-          {
-            "title": "Piyasalar için 2027’nin ön gösterimi bu hafta! Fed ve TCMB’nin faiz kararı ne olacak?",
-            "source": "sabah.com.tr",
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSTFMdU9hRm82eUYzcy1ralVMVXBacEdDLUZlc3FnLVBwRC1nUngxVU1udkU3SEowS1lUMGtTMHFnYUlKZmpFV1J1bWpDTzZ6R2R5M0o0aG5rVVVQWGtnNFp6LThrVm9YWFdBSEYwMW1Ed0NUclRuU2hVakRlVFB1ZnpWTWJGVGtoV3NqOVJCa2dlZm1vT2pFRnREQWhqMHRWQl9xRmNxQkhhbGdEbWtuX3NoUFBNMmptTUxBZDNyQmNmQl9lOFHSAcgBQVVfeXFMUDV5cTFtTHBzaGJ5Rjc0LXNyalBjUHFMOFAxaXd0dTR5clJLRTV4c2o4Vm1CdDNRbnZsMGxoNl9ld2JzVjA2QW5Ja1FpZTd3cWFYT3FDQzdQUGV4VXFYSWV6UGZMdHotWkxJUFR5aEtYRTByRE9wNzlJXzRFLUwzbE00SEJvMW91Nnd5akh6OGx2b29lZF9XUGZtX0l0dFNwMEl3YTNsRkVnWGMyQ0xBNTlXZExLY1B1cnoyOTFSa280LTlPUjREV1I?oc=5",
-            "published": "2026-12-07T07:58:15+03:00",
-            "tier": "T2"
-          },
-          {
-            "title": "JPMorgan TCMB faiz beklentisini değiştirdi: Şubat ve mart için yeni senaryo",
-            "source": "cnbce.com",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRmxCTV9zS1Rpel9GVFl1eWR2Zlpiek9GUENDTXRSdFdvd2dlR24xU3RScWdQT0QwN1ZGd0JxaXRjLTJubkVNZGk2TzZMdDliRlVmY0tpS1JJS0xKclRFcTFQdEhQZ0tuYzVkZnJlaVItamJ2SjdpUE9vZjNBSmxSZDQ1ZUs0QmUxVmk5eWlzU2ljWFZzY2ZJX0JyYVpDUDgxdTREeG9DMkQ1Q2o3Y2RJcGZXcw?oc=5",
-            "published": "2026-12-07T13:10:00+03:00",
-            "tier": "T2"
-          },
-          {
-            "title": "JPMorgan'dan TCMB için Mart tahmini",
-            "source": "bloomberght.com",
-            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83WnZDbnh4aUlDTmNJamZiWEhUZnlYTEF0bVBlZHVZT2JCWlVQSDNLNE9ndklPVE9heXA2UUpfVHBFTEhsOFRfVUZNVkVkTWpTTjhTcFNJYkpHbkhzdkI1ZGQ4MHEtVmZZNkNrVHlfaTRVdFN0QVZmSFAtZw?oc=5",
-            "published": "2026-12-07T16:17:24+03:00",
-            "tier": "T1"
-          },
-          {
-            "title": "JPMorgan, TCMB’nin faiz indirimlerine mart ayında dönmesini bekliyor",
-            "source": "marinedealnews.com",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPazNzbFhKVGQ1T0VKUXlPSTZ5WjAwbUNZQ3ZrSUFNTzgyUlIzZjUzOGR0amhKZW9qbG0tNFB5R0Qya2s1X0lRUjNuWnZURG9hNVFpeUg2ck9KS2hyNUlRMXpfQllFbXpKbW9KVE5FWjI2RllheGVDVjl3aHd0OGpaRUNPRFZVVWtMQzFOM2xPaVVfSGpUek9GbGpfeHJ3SFk?oc=5",
-            "published": "2026-12-07T17:02:17+03:00",
-            "tier": "T3"
-          }
-        ],
-        "origin": "llm"
-      }
-    ],
-    "summary": "Piyasalarda TCMB ve Fed faiz kararları izlenirken, JPMorgan TCMB faiz indirim beklentisini mart ayına öteledi."
+    "events": [],
+    "summary": ""
   },
   "gemini": {
-    "tarih": "2026-12-07",
+    "tarih": "2026-12-08",
     "grounding": 1
   },
   "makro": [
@@ -98,7 +78,7 @@
     "18 Aralık: 2027 Para Politikası Metni"
   ],
   "skor_karti": {
-    "toplam_kayit": 14,
+    "toplam_kayit": 15,
     "tamamlanan": 13,
     "hepsi": {
       "n": 13,
