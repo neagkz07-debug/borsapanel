@@ -6,67 +6,113 @@
     "ozet_gun": "2026-12-08"
   },
   "son_calisma": {
-    "zaman": "2026-12-08T22:34:15+03:00",
-    "mod": "close",
+    "zaman": "2026-12-09T00:29:00+03:00",
+    "mod": "open",
     "durum": "TAMAM",
     "kuru": false,
     "uyarilar": [
-      "Arama doğrulaması kullanılamadı (ücretsiz katmanda kapalı olabilir); atlandı [ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on]",
-      "Yapay zekâ sınıflandırması yapılamadı; kural yedeği kullanıldı [ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again ]."
+      "Veri güncel değil (son bar 2026-12-07, beklenen 2026-12-08)."
     ],
-    "son_bar": "2026-12-08"
+    "son_bar": "2026-12-07"
   },
   "saglik": {
     "ardisik_hata": 0,
     "veri_eksik": [],
-    "veri_bayat": false,
+    "veri_bayat": true,
     "haber_ok": true,
-    "yapay_zeka_ok": false,
-    "son_basarili": "2026-12-08T22:34:15+03:00"
+    "yapay_zeka_ok": true,
+    "son_basarili": "2026-12-09T00:29:00+03:00"
   },
-  "haber_zamani": "2026-12-08T22:34:15+03:00",
-  "llm_ok": false,
+  "haber_zamani": "2026-12-09T00:29:00+03:00",
+  "llm_ok": true,
   "pozisyon_durum": {},
   "cooldowns": {},
-  "guncelleme": "2026-12-08T22:34:15+03:00",
+  "guncelleme": "2026-12-09T00:29:00+03:00",
   "rejim": {
     "label": "RISK_OFF",
     "index": "XU030.IS",
-    "close": 13414.95,
-    "sma20": 14033.36,
-    "sma50": 14360.43,
-    "usdtry_1d_pct": 0.12,
+    "close": 13446.8,
+    "sma20": 14092.99,
+    "sma50": 14405.11,
+    "usdtry_1d_pct": 0.07,
     "fx_shock": false,
     "available": true
   },
   "pozisyonlar": [],
   "adaylar": [],
-  "izleme": [
-    {
-      "symbol": "TOASO",
-      "type": "TREND",
-      "action": "BEKLE",
-      "close": 252.0,
-      "score": 4,
-      "sector": "OTOMOTIV",
-      "entry_zone": [
-        249.48,
-        253.26
-      ],
-      "stop_loss": 230.18,
-      "target_price": 295.63,
-      "lot": null,
-      "risk_tl": null,
-      "notional": null,
-      "net_rr": null,
-      "reason": "Piyasa rejimi RISK_OFF",
-      "veto_kind": "REJIM"
-    }
-  ],
+  "izleme": [],
   "haber": {},
   "haber_genel": {
-    "events": [],
-    "summary": ""
+    "events": [
+      {
+        "event_type": "MAKRO_SEKTOR",
+        "direction": "OLUMLU",
+        "severity": 2,
+        "confidence": 65,
+        "summary": "TCMB rezervlerinde üç haftalık düşüşün ardından yükseliş gerçekleşmesi bekleniyor.",
+        "source_count": 1,
+        "first_seen": "2026-12-07T14:50:00+03:00",
+        "trusted": true,
+        "evidence": [
+          {
+            "title": "TCMB rezervlerinde üç haftalık düşüşün ardından yükseliş beklentisi",
+            "source": "dunya.com",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbmJIamh4ZmM5RzZyZjd5ZWFPUl85UHRhTEctOEJzR2lITlpwTVVzS0lhZEFES3N4SDloUGRVbl9QeTJOWWxtS01NRWJSVlFVZzB6Rmx4VXpocGI2RGtQa1F1VVJIdTh0eXQ4ZXhOR0E5NGtxRW5nUHJBcWJNeFFlMDZaTG9VaEljekpwVnFfd0lMa2Z2a2h5OGhDV09iUFNQb054cHR0enJWdHhWNUNZWA?oc=5",
+            "published": "2026-12-07T14:50:00+03:00",
+            "tier": "T1"
+          }
+        ],
+        "origin": "llm"
+      },
+      {
+        "event_type": "MAKRO_SEKTOR",
+        "direction": "OLUMSUZ",
+        "severity": 3,
+        "confidence": 80,
+        "summary": "Borsa İstanbul'da kredili işlem hacmi zirve seviyelerden yarı yarıya geriledi.",
+        "source_count": 1,
+        "first_seen": "2026-12-08T08:55:09+03:00",
+        "trusted": true,
+        "evidence": [
+          {
+            "title": "Borsa İstanbul’da kredili işlem hacmi zirveden yarı yarıya geriledi",
+            "source": "bloomberght.com",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcWwxZ0dhR2NybG1zQlUxQXlyRjZVQ2FXYTJ4TWFlNEItX19pMUlVVWF2X0N6V3ptakZoOUkxbkluS19OU3oyM0MyOVNzMVVpMzBhLTFVa1lIQmQxZWN2bkJxOG5DMVZ5dHQ0cUpFTnpjbENQUUlSTW5maGVWbzN2UXFCekVfamxLM013X3pKWVJIYWRkdjBtVlE0N0tfaXIxc1RCOA?oc=5",
+            "published": "2026-12-08T08:55:09+03:00",
+            "tier": "T1"
+          }
+        ],
+        "origin": "llm"
+      },
+      {
+        "event_type": "MAKRO_SEKTOR",
+        "direction": "OLUMSUZ",
+        "severity": 4,
+        "confidence": 85,
+        "summary": "Faiz kararı öncesi BIST %4 değer kaybederek 13 ayın en düşük seviyesine geriledi.",
+        "source_count": 2,
+        "first_seen": "2026-12-08T15:25:00+03:00",
+        "trusted": true,
+        "evidence": [
+          {
+            "title": "Borsa İstanbul'da düşüş sürüyor: 13 ayın en düşük seviyesinde",
+            "source": "cumhuriyet.com.tr",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa0ZwUUFTVE04REpxWllHN2ExbHJKc0tnWEtySFczVTBScGhCZGxuTzZtaXNnaFE0enlMa3ltTnZoYmZqT0Q0UmhiMnNpR2NWQ3ZFMnJHZzNkNi02LTlTUDVkcWZ6amZ3SkFxYklWY3lJYnRIOTNGVmVCdHgtVFIxRjR0T0lnWEdPUi1HWnlfRERjbThjOEw0VlNlbGNBNlM2TG5sOEFLVktEUQ?oc=5",
+            "published": "2026-12-08T15:25:00+03:00",
+            "tier": "T2"
+          },
+          {
+            "title": "TCMB faiz kararı öncesi 32 ekonomistin 32’si \"sabit\" diyor: BIST %4 düştü",
+            "source": "tr.investing.com",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSlNCdy1oeEV3RVRNTG5OcXZmektCNUxvRmF0amJtbm02RDZ5dzdfZVFXVGV0bVgwMU1hcmtOdnJEZGlRM0J6Z3RvSnNrRjBpVGlZUm9OODhoSmNLT3JsQlpEV3lsbml5R3R6ZEc1STlBYWk4MndpcThqRkJGS2RRLUN6aGo1WW9zTEQ4bHZpeldWbjBlMVk4Nkpoc1FCQURYT3Myb0VrelZaVGFwM2hkS1pSTlBWc05SRkp0X3lBUV9kOUxfbkdLWmRB?oc=5",
+            "published": "2026-12-08T17:17:12+03:00",
+            "tier": "T2"
+          }
+        ],
+        "origin": "llm"
+      }
+    ],
+    "summary": "TCMB rezervlerinde üç haftalık düşüşün ardından yükseliş gerçekleşmesi bekleniyor."
   },
   "gemini": {
     "tarih": "2026-12-08",
