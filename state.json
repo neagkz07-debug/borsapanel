@@ -6,7 +6,7 @@
     "ozet_gun": "2026-12-08"
   },
   "son_calisma": {
-    "zaman": "2026-12-10T01:30:07+03:00",
+    "zaman": "2026-12-10T03:14:55+03:00",
     "mod": "open",
     "durum": "TAMAM",
     "kuru": false,
@@ -21,20 +21,20 @@
     "veri_bayat": true,
     "haber_ok": true,
     "yapay_zeka_ok": true,
-    "son_basarili": "2026-12-10T01:30:07+03:00"
+    "son_basarili": "2026-12-10T03:14:55+03:00"
   },
-  "haber_zamani": "2026-12-10T01:30:07+03:00",
+  "haber_zamani": "2026-12-10T03:14:55+03:00",
   "llm_ok": true,
   "pozisyon_durum": {},
   "cooldowns": {},
-  "guncelleme": "2026-12-10T01:30:07+03:00",
+  "guncelleme": "2026-12-10T03:14:55+03:00",
   "rejim": {
     "label": "RISK_OFF",
     "index": "XU030.IS",
     "close": 13415.0,
     "sma20": 14033.36,
     "sma50": 14360.43,
-    "usdtry_1d_pct": 0.07,
+    "usdtry_1d_pct": 0.02,
     "fx_shock": false,
     "available": true
   },
@@ -49,7 +49,7 @@
         "direction": "BELIRSIZ",
         "severity": 3,
         "confidence": 85,
-        "summary": "Borsa İstanbul takas süresinin T+1'e kısaltılmasına ilişkin hazırlık ve resmi açıklamalarda bulundu.",
+        "summary": "Borsa İstanbul'da takas süresinin T+1'e düşürülmesine yönelik hazırlık ve süreçlerin devam ettiği açıklandı.",
         "source_count": 3,
         "first_seen": "2026-12-09T19:53:12+03:00",
         "trusted": true,
@@ -62,11 +62,11 @@
             "tier": "T3"
           },
           {
-            "title": "Borsa İstanbul'dan takas süresinin kısaltılmasına dair açıklama",
-            "source": "aa.com.tr",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaTNZQWlsdDNvZVdYalFLWmpYN0oxRTNieFI4NHJKSG5zVjJoZkFiem40ZTJsY0pnYmFwMTdHSTJjanZKem95dDZ5THpncUl6N1BGYTVZd09IWGY4bEZXMlV4V1NMQ1d2UWVsa0ZlSE1uNTdMV1pnTkZNUW00cFpoZVJwN3hVckUzLWc4TXJjREJHWHhTQlJVaWxXV05uQ2FRUUh5UnJUTQ?oc=5",
-            "published": "2026-12-09T22:51:32+03:00",
-            "tier": "T1"
+            "title": "Borsa İstanbul'da T+1 takas süreci sürüyor",
+            "source": "uzmanpara.milliyet.com.tr",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSERGcVVTRlI1cFlhMjA3UVBWdFJjUzNLalZ3ZUZualR4TTRCUFhzLVRwUHU4elpfVEZxNkM3SVdCRGI0aVEtazhqQVlsQ2R2bkhNSU16WEsxTXRIZUxjU2ZPMk5sV0JIc3FaVUJuNFNYRi1tTzFhdVUtY3dRMURsUEVqVjh2QmR6RlU0U1dESE1GWG1qZFNLSA?oc=5",
+            "published": "2026-12-09T22:47:42+03:00",
+            "tier": "T2"
           },
           {
             "title": "Borsada T+1 hazırlığı! Takas süresi değişiyor!",
@@ -81,13 +81,20 @@
       {
         "event_type": "MAKRO_SEKTOR",
         "direction": "BELIRSIZ",
-        "severity": 3,
-        "confidence": 80,
-        "summary": "Piyasa ve iş dünyası TCMB'nin açıklayacağı faiz kararı ve olası faiz indirimi takvimine odaklandı.",
-        "source_count": 4,
-        "first_seen": "2026-12-09T04:22:06+03:00",
+        "severity": 2,
+        "confidence": 75,
+        "summary": "Piyasalarda TCMB'nin yaklaşan faiz kararı ve yabancı kurumların faiz indirimi takvimi tahminleri takip ediliyor.",
+        "source_count": 3,
+        "first_seen": "2026-12-08T10:08:00+03:00",
         "trusted": true,
         "evidence": [
+          {
+            "title": "Yabancı bankaların TCMB tahminleri değişti: Faiz indiriminde yeni tarih belli oldu",
+            "source": "cumhuriyet.com.tr",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLUVqTTYxYzk1OTBvb1dvUVV4Y3p5a3EtNUJjVTBadUxaZVRYMU8yTy1rb0lUa1phRkNlRS1oSjVZeTJFSWRySkFHVGFnRUlaRTFlTThsWnE5Vjc5eHdrejlPWXZFc3FGZURnWjVDajRlRVR4U3Q2Y1RkWmF5U1BtZUdYRGQ3QW5JUkY0WmpNeHZfeTU3VU5yd3BxVWdRSEI5TTd5T3dxQXQtSnQ0clNQQnFCUkVGazgzalFteWdiaXJBNVBhU3c?oc=5",
+            "published": "2026-12-08T10:08:00+03:00",
+            "tier": "T2"
+          },
           {
             "title": "Merkez Bankası faiz kararını açıklayacak: Beklentiler ne yönde?",
             "source": "bbc.com",
@@ -96,58 +103,17 @@
             "tier": "T3"
           },
           {
-            "title": "Coface Ekonomisti Seltem İyigün: TCMB faiz indirimini martta yapabilir",
-            "source": "ekonomim.com",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQjd2a1pkemtRSzVaanFQTjVPUFBmNW9NQ3otalJCdHhsWkd6OEJWUFplSlc0M1lyVy1YZi05MzdDM0w5Vi1ldFVVWVdtV2ZETjYwWGh5VmlFc2JvLUNZR3BnQWFzV2RJQlFZc2RMbTh3ZGtodzRQNlV5bWFOekVKZDJhZ0RtU2pWbk0ybHN2V0IwRldaOS1MMk1DQ2FDNU81MjF6U1lUaGVaQlY2b1B4aHR0ZHliTk0?oc=5",
-            "published": "2026-12-09T08:52:00+03:00",
-            "tier": "T1"
-          },
-          {
-            "title": "MÜSİAD üyeleri, TCMB Başkanı'na dert yandı: Şirketimizin 20 yılını kaybettik",
-            "source": "gazeteoksijen.com",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ1NOS0dDT3Y3Q1pyNzdlNkNuSTJ2bjR6MXFwdjZ0VndYQWJ5YlctWEZMWG9fbVFHZ2l1bkx0aExyU2hwc2RENl93czNIUHJ1eTVRUWlMSk5DRHdJM3EwRHFtOHJSamhDX0YtTmw0NjhaWWE3R3lJd2c5ak9WSkd1aVdFRW5jOXp2OWtWMzhxbHRBZUVKNHA3czliVEI5d3JYMTBoWGsyR0xEMEdLLWt2eHktUUo?oc=5",
-            "published": "2026-12-09T13:56:00+03:00",
-            "tier": "T3"
-          },
-          {
-            "title": "TCMB bugün karar veriyor: Faiz %36’da sabit mi kalacak, bankalar ucuz mu?",
-            "source": "tr.investing.com",
-            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNXVKdnpkWUtWb2VWWF91dUhmaGFhbjRBeTJHZjllY19GV0xibGNjRk9OR1JwVkUyLU9ScnZaQVVaLUd1MzZQYXJ3ekJPLWRiU1A5ZGo0UFRJRXctbWxXYlZEazJZeC0zMVYwdWdpZ3FvdTZsYmdVRDZUT1JkTzRoLTdqeExlamdTeDVhUUxKLTNZaTZjVEEzb1pxSnVPVjJmWUtmQ2dMRTR3VkFZV29TWXAwVmxLZzZ2NlBB?oc=5",
-            "published": "2026-12-10T01:27:18+03:00",
-            "tier": "T2"
-          }
-        ],
-        "origin": "llm"
-      },
-      {
-        "event_type": "MAKRO_SEKTOR",
-        "direction": "OLUMSUZ",
-        "severity": 2,
-        "confidence": 75,
-        "summary": "BIST 100 endeksi 13 ayın dip seviyesini test ettikten sonra sınırlı tepki alımı gerçekleştirdi.",
-        "source_count": 2,
-        "first_seen": "2026-12-08T15:25:00+03:00",
-        "trusted": true,
-        "evidence": [
-          {
-            "title": "Borsa İstanbul'da düşüş sürüyor: 13 ayın en düşük seviyesinde",
-            "source": "cumhuriyet.com.tr",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa0ZwUUFTVE04REpxWllHN2ExbHJKc0tnWEtySFczVTBScGhCZGxuTzZtaXNnaFE0enlMa3ltTnZoYmZqT0Q0UmhiMnNpR2NWQ3ZFMnJHZzNkNi02LTlTUDVkcWZ6amZ3SkFxYklWY3lJYnRIOTNGVmVCdHgtVFIxRjR0T0lnWEdPUi1HWnlfRERjbThjOEw0VlNlbGNBNlM2TG5sOEFLVktEUQ?oc=5",
-            "published": "2026-12-08T15:25:00+03:00",
-            "tier": "T2"
-          },
-          {
-            "title": "TCMB öncesi borsada tepki: BIST 100 %1 yükseldi, yapay zekâ hangilerini seçti?",
-            "source": "tr.investing.com",
-            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWEV0VTREalZmeUhGWWRxSXA2Yk5xTU9GTWlLR0NjaTZMcm5yR2tHMHcyaEhwdlk0RmZIN3h2YmR4Qjh2NkRkc2dlRGlxcHh6OEVadlYtdjdodlFGVEFzUDRhWEFIdXBwcDF6ZG9wSHJ2TXkxZ1dVWGRPRkVubURpUmJuSlM0WVcxVDVmY1Fpa0hoQUZlb19mVlpsaVBHWDExSFpZd2s3S2ZKTWVXN0FZVmhKRnowTXBfQnVjdU96RUZfQ0k?oc=5",
-            "published": "2026-12-09T15:24:09+03:00",
+            "title": "BIST 100 günü yükselişle tamamladı! Fed'in faiz kararı belli oldu; Gözler TCMB’nin faiz kararında",
+            "source": "uzmanpara.milliyet.com.tr",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRTN1cHgyaW5TLUx3VEFRYXNEU2M0YjRBcVREYlgxbVlaMnlKVlZ2Wm42MlFvdHVyQUJNbWdaRjZnWGdvUHFNbFFyMllzeEFSN3AyNnFHYjJ5SWE4c0d2QVZRc0RSWElVWDRBTzJVLVM2SVFmalJneVlVVjIzV0NCU1F4WXI2WWVGTlAtRjRwMXd1MGMyV0NMVWZFRVhKUzh5eGhKdEd4dEs3Y2pFWjlzU082T3pSQnh6S1ZsRGxzcXl2QWpQ?oc=5",
+            "published": "2026-12-09T18:32:00+03:00",
             "tier": "T2"
           }
         ],
         "origin": "llm"
       }
     ],
-    "summary": "Borsa İstanbul takas süresinin T+1'e kısaltılmasına ilişkin hazırlık ve resmi açıklamalarda bulundu."
+    "summary": "Borsa İstanbul'da takas süresinin T+1'e düşürülmesine yönelik hazırlık ve süreçlerin devam ettiği açıklandı."
   },
   "gemini": {
     "tarih": "2026-12-08",
