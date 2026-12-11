@@ -6,14 +6,14 @@
     "ozet_gun": "2026-12-08"
   },
   "son_calisma": {
-    "zaman": "2026-12-10T03:14:55+03:00",
+    "zaman": "2026-12-11T03:15:27+03:00",
     "mod": "open",
     "durum": "TAMAM",
     "kuru": false,
     "uyarilar": [
-      "Veri güncel değil (son bar 2026-12-08, beklenen 2026-12-09)."
+      "Veri güncel değil (son bar 2026-12-09, beklenen 2026-12-10)."
     ],
-    "son_bar": "2026-12-08"
+    "son_bar": "2026-12-09"
   },
   "saglik": {
     "ardisik_hata": 0,
@@ -21,20 +21,20 @@
     "veri_bayat": true,
     "haber_ok": true,
     "yapay_zeka_ok": true,
-    "son_basarili": "2026-12-10T03:14:55+03:00"
+    "son_basarili": "2026-12-11T03:15:27+03:00"
   },
-  "haber_zamani": "2026-12-10T03:14:55+03:00",
+  "haber_zamani": "2026-12-11T03:15:27+03:00",
   "llm_ok": true,
   "pozisyon_durum": {},
   "cooldowns": {},
-  "guncelleme": "2026-12-10T03:14:55+03:00",
+  "guncelleme": "2026-12-11T03:15:27+03:00",
   "rejim": {
     "label": "RISK_OFF",
     "index": "XU030.IS",
-    "close": 13415.0,
-    "sma20": 14033.36,
-    "sma50": 14360.43,
-    "usdtry_1d_pct": 0.02,
+    "close": 13626.3,
+    "sma20": 13982.46,
+    "sma50": 14327.68,
+    "usdtry_1d_pct": 0.31,
     "fx_shock": false,
     "available": true
   },
@@ -46,33 +46,67 @@
     "events": [
       {
         "event_type": "OPERASYONEL",
-        "direction": "BELIRSIZ",
+        "direction": "OLUMLU",
         "severity": 3,
         "confidence": 85,
-        "summary": "Borsa İstanbul'da takas süresinin T+1'e düşürülmesine yönelik hazırlık ve süreçlerin devam ettiği açıklandı.",
+        "summary": "Borsa İstanbul, takas süresini T+1'e düşürme konusunda AB ile paralel takvimi hedeflediğini duyurdu.",
         "source_count": 3,
-        "first_seen": "2026-12-09T19:53:12+03:00",
-        "trusted": true,
+        "first_seen": "2026-12-09T22:46:00+03:00",
+        "trusted": false,
         "evidence": [
           {
-            "title": "Borsa İstanbul'dan yatırımcıları ilgilendiren T+1 takas açıklaması",
-            "source": "gzt.com",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRFAxbmRUUW52dlpzNkk1MURQUHdiQTg5bzV3bXRObFU2bTV5cGxJWGdXMTVFVTI5RmducDBvMG16YVFWTU5wYkt5Vi1RUmJVRDFIY0tVSDI3SzJIdno1cXl4SjJBa3NzZURxT3RlNXVSMnU3V2FoQV9FeGplNk9xOHpfZ2g3OUh5V3R1ME1wZGJrQVRYNERLRndrZll6RGcxY0E?oc=5",
-            "published": "2026-12-09T19:53:12+03:00",
+            "title": "Borsa İstanbul'dan takas süresinin kısaltılmasına dair açıklama",
+            "source": "memurlar.net",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMFB6VEpoY2RvNWR6RmpXYXBtTVp5T2pjOEhKT3RjNnhLVjFHamViZjFwSjcwdHFsUS0yNlhreTI3cFNrUHB6cW1mdzg5QmhPdDRQWE5hTm9nNlI0ZVpqenNhWkk2T1ZCMXNfYkNxWnVMNWZMRmhXSzM1dGlGNlFnSS1maFJ6WjVmenFMN3dobTZCMHZUV1hyQ2tRZzVackNKbHNpbHUzUUtTWUXSAbMBQVVfeXFMTUZONDd2M3Q1bkVsUk5nbGNucl84N2gyMW1mak1BNU5Ha2xCcXl0dEtLbG1DTk83YXkxMktvVnZIU3E2OHhsYmcyOWZrdDVUQlU4MTRpS3R1V2cza2dVRHVpYzRlVGUxWUtYNHpnMTlrR1JINjlaelZ0Q2Z0RGhRREZFa3NSY3V4TFBhU1lsNDRTWTBENk5lVFpfVDc4YWtlazVuUWFxZlRMUDJYd0hxUUpnMkE?oc=5",
+            "published": "2026-12-09T22:46:00+03:00",
             "tier": "T3"
           },
           {
-            "title": "Borsa İstanbul'da T+1 takas süreci sürüyor",
-            "source": "uzmanpara.milliyet.com.tr",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSERGcVVTRlI1cFlhMjA3UVBWdFJjUzNLalZ3ZUZualR4TTRCUFhzLVRwUHU4elpfVEZxNkM3SVdCRGI0aVEtazhqQVlsQ2R2bkhNSU16WEsxTXRIZUxjU2ZPMk5sV0JIc3FaVUJuNFNYRi1tTzFhdVUtY3dRMURsUEVqVjh2QmR6RlU0U1dESE1GWG1qZFNLSA?oc=5",
-            "published": "2026-12-09T22:47:42+03:00",
-            "tier": "T2"
+            "title": "Borsa İstanbul, T+1 takasta AB ile aynı tarihi hedefliyor",
+            "source": "patronlardunyasi.com",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUU5sODlDTVlpUUh0MFM3NnhTRTYyZjFxaXg4TjVIWlpCY1JNOVl3ZVRvNHVtUmpyVEp5SF9iOWxQQUdlZjdsTXdlNGdpMXlnempfcHRQb215QnUyWGh2cDNZSHNwM21NWWVqcmRQZ2pocjIxZjR5MTVzaXNWOEwyUDBDWk5UZUZEbHB4cWtrUEU1QkU5QkxRQ3hWRzNZZWg4ZG5FckhLVEdlbWlJb0t6OEVPTWdEcHBtb0YzWUVYQU40X0V0cVFNZnY0dHdIdw?oc=5",
+            "published": "2026-12-09T23:22:28+03:00",
+            "tier": "T3"
           },
           {
-            "title": "Borsada T+1 hazırlığı! Takas süresi değişiyor!",
-            "source": "cnnturk.com",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWHZ1RnRCbzZoSW5KS1VxNkNiejdxS1RRdDBoWEZJekUyaFk0NlpaMGtvVTIwWlBYd0tYa21meEp6ZWtWVFc0TUJGa2ZoWUFWVmJPWXNxREt3Mk9DMTdGR0psWUtuTWtmb1VpQ0hXbXRZZXpRdkQzMFhzY21RVlNoN1U0RWZzS1lENEJSSVFMNFhqWjNY?oc=5",
-            "published": "2026-12-09T23:17:39+03:00",
+            "title": "Borsa İstanbul'dan 'T+1' takas açıklaması",
+            "source": "sozcu.com.tr",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xSThGNmhIRlBzaWIwb1hsR19nNHpIVENNd3h6OTV2MjZqTXFEakVaYU13LTRja2xzeG9BUWs2X1ktVEJObUdTRWdpN0g2eHdrb3RJYm9qYkhEbUozNWVRRUdYQUpMbllIS29hRkRYampCTERmdWkyTjJmM2E?oc=5",
+            "published": "2026-12-10T11:48:45+03:00",
+            "tier": "T2"
+          }
+        ],
+        "origin": "llm"
+      },
+      {
+        "event_type": "MAKRO_SEKTOR",
+        "direction": "OLUMLU",
+        "severity": 3,
+        "confidence": 90,
+        "summary": "TCMB, bankaların TL mevduat payı hedeflerinde geçici esneklik ve komisyon esaslarında güncelleme sağladı.",
+        "source_count": 3,
+        "first_seen": "2026-12-10T06:26:40+03:00",
+        "trusted": true,
+        "evidence": [
+          {
+            "title": "TCMB’den bankalara TL payı hedefinde geçici esneklik",
+            "source": "bloomberght.com",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOGlOWHItZTJJa3BvalUtVGJndllDc1dVS0wyQWZQeTRMUURtMVJEenItQVcxdkQ0dlhuam5ucExMbTJ4S1lMa3RtOUx1RnhvMFpTb1p4cHh5LWl1N3YwbktzY3p2cDhNSENpM1R0QXRTeWNuY18yM09qZkpQWWQxZkN3dEpUS1VFUUtFeENETlk?oc=5",
+            "published": "2026-12-10T06:26:40+03:00",
+            "tier": "T1"
+          },
+          {
+            "title": "TCMB’den bankalara TL payı hedefinde 100 baz puan esneklik",
+            "source": "paratic.com",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb19mV0JrNWppeGRwTkIzNDhTX2pUb3IyYWJac1l4ajZoaS1MNzllQkZ1NWlqTU0tYlpOb3ROQkhHWGFJb21XRE1tbXlKTnBNaXFDR1hvZmRFVVBwaWNZR001YWp5eE9ER1NFYlpqQ0xTMU9BbThYdGhqc0IwTXF6TEMxSGg?oc=5",
+            "published": "2026-12-10T12:15:45+03:00",
+            "tier": "T3"
+          },
+          {
+            "title": "TCMB Komisyon Esaslarını Güncelledi: TL Mevduat Hedeflerinde Esneklik ve Matrah Değişti",
+            "source": "paraanaliz.com",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPakRXQVpPUG1GRkh4TlUzemRfQUxBd2Z0dUg3TDZ2Ti1idVRMOTE2aVlBTWtGTzdibUJDRzNCcWlOcy04RE1Fb1l2b0d6NjFPT3dUWGxqbVNOUy1MUDFQSjJlellLYURaMzRHS3JCcmN3TmxqZzNLTzJIV3IxeVE5RDlYMlBLSW1xVjFfQ0Z4SXhxSWc2S3BkYk5sdHgycUxGSmFScFA0ZC03Nm5SaWdqLV9pVGNfVjA?oc=5",
+            "published": "2026-12-10T09:41:31+03:00",
             "tier": "T2"
           }
         ],
@@ -81,46 +115,51 @@
       {
         "event_type": "MAKRO_SEKTOR",
         "direction": "BELIRSIZ",
-        "severity": 2,
+        "severity": 3,
         "confidence": 75,
-        "summary": "Piyasalarda TCMB'nin yaklaşan faiz kararı ve yabancı kurumların faiz indirimi takvimi tahminleri takip ediliyor.",
-        "source_count": 3,
-        "first_seen": "2026-12-08T10:08:00+03:00",
+        "summary": "Merkez Bankası yılın son faiz kararını açıkladı.",
+        "source_count": 1,
+        "first_seen": "2026-12-10T14:00:00+03:00",
         "trusted": true,
         "evidence": [
           {
-            "title": "Yabancı bankaların TCMB tahminleri değişti: Faiz indiriminde yeni tarih belli oldu",
-            "source": "cumhuriyet.com.tr",
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLUVqTTYxYzk1OTBvb1dvUVV4Y3p5a3EtNUJjVTBadUxaZVRYMU8yTy1rb0lUa1phRkNlRS1oSjVZeTJFSWRySkFHVGFnRUlaRTFlTThsWnE5Vjc5eHdrejlPWXZFc3FGZURnWjVDajRlRVR4U3Q2Y1RkWmF5U1BtZUdYRGQ3QW5JUkY0WmpNeHZfeTU3VU5yd3BxVWdRSEI5TTd5T3dxQXQtSnQ0clNQQnFCUkVGazgzalFteWdiaXJBNVBhU3c?oc=5",
-            "published": "2026-12-08T10:08:00+03:00",
-            "tier": "T2"
-          },
+            "title": "Yılın son faiz kararı açıklandı",
+            "source": "trthaber.com",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPekRabWl6cmgwZjhVZUFDd1BERWlRemlieUgzU3hFMDlyMGNRdzMtb3BUazNFME1TTVJ4MG9palYtd1k1aW9sRVQ0MGEtUGVwRWRpNUc2YS1uNlNiaW1QSDFuTEdoNjkxTWF6MUdPbzIzVXlwWllra3Ftc3plc2RKTmlCeUFEVnc2WEE?oc=5",
+            "published": "2026-12-10T14:00:00+03:00",
+            "tier": "T1"
+          }
+        ],
+        "origin": "llm"
+      },
+      {
+        "event_type": "MAKRO_SEKTOR",
+        "direction": "OLUMLU",
+        "severity": 3,
+        "confidence": 85,
+        "summary": "TCMB'nin swap hariç net rezervleri toparlanarak artıya geçti.",
+        "source_count": 1,
+        "first_seen": "2026-12-10T14:40:14+03:00",
+        "trusted": true,
+        "evidence": [
           {
-            "title": "Merkez Bankası faiz kararını açıklayacak: Beklentiler ne yönde?",
-            "source": "bbc.com",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1EaHBrMDJqcHZBbXpLOHVDaUtTMjQtR19oN2FVNEJGc0QxN1pwa1dHUE00bzJkZncwYklrZ3NqSWZVZ01YaEU0RUdVTUNlY2R0Y0dxVGN4S2hQOGJ6SUHSAWNBVV95cUxNemNaTXkxTThqdEhuQU9Od2l6WTA0Ym1EWmRDNHR1MlZ3TGgxM1JnUlNxV3hjZk95WHpPZ2ctOU5XZk5qMDZrV2E4YVluMzJDRDNobFJidkFNRS1aVzR0c2VUQjQ?oc=5",
-            "published": "2026-12-09T04:22:06+03:00",
-            "tier": "T3"
-          },
-          {
-            "title": "BIST 100 günü yükselişle tamamladı! Fed'in faiz kararı belli oldu; Gözler TCMB’nin faiz kararında",
-            "source": "uzmanpara.milliyet.com.tr",
-            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRTN1cHgyaW5TLUx3VEFRYXNEU2M0YjRBcVREYlgxbVlaMnlKVlZ2Wm42MlFvdHVyQUJNbWdaRjZnWGdvUHFNbFFyMllzeEFSN3AyNnFHYjJ5SWE4c0d2QVZRc0RSWElVWDRBTzJVLVM2SVFmalJneVlVVjIzV0NCU1F4WXI2WWVGTlAtRjRwMXd1MGMyV0NMVWZFRVhKUzh5eGhKdEd4dEs3Y2pFWjlzU082T3pSQnh6S1ZsRGxzcXl2QWpQ?oc=5",
-            "published": "2026-12-09T18:32:00+03:00",
-            "tier": "T2"
+            "title": "TCMB'nin swap hariç net rezervi artıya geçti",
+            "source": "bloomberght.com",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GMFYzR19nUVkyc29PaEZCdkNVY3FfdjUxWFRuaWtiZTMtQlI5UnZaRmNQRjZSbDZzcndBVjc3MkVjTHlpS1FlMFg1RWMzb2hweU1BTUJfVWZSMUZfUm04VQ?oc=5",
+            "published": "2026-12-10T14:40:14+03:00",
+            "tier": "T1"
           }
         ],
         "origin": "llm"
       }
     ],
-    "summary": "Borsa İstanbul'da takas süresinin T+1'e düşürülmesine yönelik hazırlık ve süreçlerin devam ettiği açıklandı."
+    "summary": "Borsa İstanbul, takas süresini T+1'e düşürme konusunda AB ile paralel takvimi hedeflediğini duyurdu."
   },
   "gemini": {
     "tarih": "2026-12-08",
     "grounding": 1
   },
   "makro": [
-    "10 Aralık: TCMB PPK faiz kararı",
     "17 Aralık: PPK toplantı özeti",
     "18 Aralık: 2027 Para Politikası Metni"
   ],
