@@ -6,35 +6,33 @@
     "ozet_gun": "2026-12-08"
   },
   "son_calisma": {
-    "zaman": "2026-12-11T03:15:27+03:00",
+    "zaman": "2026-12-11T05:47:05+03:00",
     "mod": "open",
     "durum": "TAMAM",
     "kuru": false,
-    "uyarilar": [
-      "Veri güncel değil (son bar 2026-12-09, beklenen 2026-12-10)."
-    ],
-    "son_bar": "2026-12-09"
+    "uyarilar": [],
+    "son_bar": "2026-12-10"
   },
   "saglik": {
     "ardisik_hata": 0,
     "veri_eksik": [],
-    "veri_bayat": true,
+    "veri_bayat": false,
     "haber_ok": true,
     "yapay_zeka_ok": true,
-    "son_basarili": "2026-12-11T03:15:27+03:00"
+    "son_basarili": "2026-12-11T05:47:05+03:00"
   },
-  "haber_zamani": "2026-12-11T03:15:27+03:00",
+  "haber_zamani": "2026-12-11T05:47:05+03:00",
   "llm_ok": true,
   "pozisyon_durum": {},
   "cooldowns": {},
-  "guncelleme": "2026-12-11T03:15:27+03:00",
+  "guncelleme": "2026-12-11T05:47:05+03:00",
   "rejim": {
     "label": "RISK_OFF",
     "index": "XU030.IS",
-    "close": 13626.3,
-    "sma20": 13982.46,
-    "sma50": 14327.68,
-    "usdtry_1d_pct": 0.31,
+    "close": 13652.9,
+    "sma20": 13924.34,
+    "sma50": 14303.89,
+    "usdtry_1d_pct": 0.39,
     "fx_shock": false,
     "available": true
   },
@@ -47,9 +45,9 @@
       {
         "event_type": "OPERASYONEL",
         "direction": "OLUMLU",
-        "severity": 3,
+        "severity": 2,
         "confidence": 85,
-        "summary": "Borsa İstanbul, takas süresini T+1'e düşürme konusunda AB ile paralel takvimi hedeflediğini duyurdu.",
+        "summary": "Borsa İstanbul, T+1 takas süresine geçişte AB ile aynı takvimi hedeflediğini duyurdu.",
         "source_count": 3,
         "first_seen": "2026-12-09T22:46:00+03:00",
         "trusted": false,
@@ -83,7 +81,7 @@
         "direction": "OLUMLU",
         "severity": 3,
         "confidence": 90,
-        "summary": "TCMB, bankaların TL mevduat payı hedeflerinde geçici esneklik ve komisyon esaslarında güncelleme sağladı.",
+        "summary": "TCMB, bankaların TL mevduat payı hedeflerinde geçici esneklik sağladı ve komisyon esaslarını güncelledi.",
         "source_count": 3,
         "first_seen": "2026-12-10T06:26:40+03:00",
         "trusted": true,
@@ -115,9 +113,29 @@
       {
         "event_type": "MAKRO_SEKTOR",
         "direction": "BELIRSIZ",
+        "severity": 2,
+        "confidence": 70,
+        "summary": "JPMorgan yayımladığı raporda Borsa İstanbul, asgari ücret ve makro göstergelere dair tahminlerini paylaştı.",
+        "source_count": 1,
+        "first_seen": "2026-12-10T13:03:33+03:00",
+        "trusted": false,
+        "evidence": [
+          {
+            "title": "JPMorgan'dan Türkiye 2027 raporu: Asgari ücret, Made in EU, Borsa İstanbul tahminleri",
+            "source": "cnbce.com",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV2lPUlNGcTZuRDFhSmRBNTJ3djBxckNtdVdERU1pMmVLMXNmRVlJT1Y2S25fanNwazFycDNRYVJWMDhGQlNCY2JDZ0JQUGluTU95cjNuZ0M0T2pMUTA5RFp5cUxfVlo4cnI1UjlRYkt3M3NySGRTWTJQeHFJTFlFOVJFWFUwX01CZWk5d0VDVURZMFVRWURFbGV0ME5LXzl3Slo1ZEVXVEtsczdVOGhLWk9RSWRvTmQ2N1pz?oc=5",
+            "published": "2026-12-10T13:03:33+03:00",
+            "tier": "T2"
+          }
+        ],
+        "origin": "llm"
+      },
+      {
+        "event_type": "MAKRO_SEKTOR",
+        "direction": "BELIRSIZ",
         "severity": 3,
-        "confidence": 75,
-        "summary": "Merkez Bankası yılın son faiz kararını açıkladı.",
+        "confidence": 80,
+        "summary": "Merkez Bankası yılın son politika faizi kararını kamuoyuna açıkladı.",
         "source_count": 1,
         "first_seen": "2026-12-10T14:00:00+03:00",
         "trusted": true,
@@ -136,8 +154,8 @@
         "event_type": "MAKRO_SEKTOR",
         "direction": "OLUMLU",
         "severity": 3,
-        "confidence": 85,
-        "summary": "TCMB'nin swap hariç net rezervleri toparlanarak artıya geçti.",
+        "confidence": 90,
+        "summary": "TCMB'nin swap hariç net uluslararası rezervleri yeniden artı seviyeye yükseldi.",
         "source_count": 1,
         "first_seen": "2026-12-10T14:40:14+03:00",
         "trusted": true,
@@ -153,7 +171,7 @@
         "origin": "llm"
       }
     ],
-    "summary": "Borsa İstanbul, takas süresini T+1'e düşürme konusunda AB ile paralel takvimi hedeflediğini duyurdu."
+    "summary": "Borsa İstanbul, T+1 takas süresine geçişte AB ile aynı takvimi hedeflediğini duyurdu."
   },
   "gemini": {
     "tarih": "2026-12-08",
