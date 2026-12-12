@@ -6,12 +6,9 @@
     "ozet_gun": "2026-12-08"
   },
   "son_calisma": {
-    "zaman": "2026-12-11T05:47:05+03:00",
+    "zaman": "2026-12-12T03:33:45+03:00",
     "mod": "open",
-    "durum": "TAMAM",
-    "kuru": false,
-    "uyarilar": [],
-    "son_bar": "2026-12-10"
+    "durum": "ATLANDI_TATIL"
   },
   "saglik": {
     "ardisik_hata": 0,
