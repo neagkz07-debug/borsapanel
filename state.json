@@ -6,9 +6,12 @@
     "ozet_gun": "2026-12-08"
   },
   "son_calisma": {
-    "zaman": "2026-12-12T05:40:44+03:00",
+    "zaman": "2026-12-15T06:42:57+03:00",
     "mod": "open",
-    "durum": "ATLANDI_TATIL"
+    "durum": "TAMAM",
+    "kuru": false,
+    "uyarilar": [],
+    "son_bar": "2026-12-14"
   },
   "saglik": {
     "ardisik_hata": 0,
@@ -16,20 +19,20 @@
     "veri_bayat": false,
     "haber_ok": true,
     "yapay_zeka_ok": true,
-    "son_basarili": "2026-12-11T05:47:05+03:00"
+    "son_basarili": "2026-12-15T06:42:57+03:00"
   },
-  "haber_zamani": "2026-12-11T05:47:05+03:00",
+  "haber_zamani": "2026-12-15T06:42:57+03:00",
   "llm_ok": true,
   "pozisyon_durum": {},
   "cooldowns": {},
-  "guncelleme": "2026-12-11T05:47:05+03:00",
+  "guncelleme": "2026-12-15T06:42:57+03:00",
   "rejim": {
     "label": "RISK_OFF",
     "index": "XU030.IS",
-    "close": 13652.9,
-    "sma20": 13924.34,
-    "sma50": 14303.89,
-    "usdtry_1d_pct": 0.39,
+    "close": 13708.7,
+    "sma20": 13805.02,
+    "sma50": 14241.41,
+    "usdtry_1d_pct": 0.07,
     "fx_shock": false,
     "available": true
   },
@@ -40,135 +43,67 @@
   "haber_genel": {
     "events": [
       {
-        "event_type": "OPERASYONEL",
+        "event_type": "MAKRO_SEKTOR",
         "direction": "OLUMLU",
         "severity": 2,
         "confidence": 85,
-        "summary": "Borsa İstanbul, T+1 takas süresine geçişte AB ile aynı takvimi hedeflediğini duyurdu.",
-        "source_count": 3,
-        "first_seen": "2026-12-09T22:46:00+03:00",
+        "summary": "TCMB rezervlerinde 4,2 milyar dolarlık yükseliş kaydedildiği hesaplandı.",
+        "source_count": 1,
+        "first_seen": "2026-12-14T15:08:13+03:00",
         "trusted": false,
         "evidence": [
           {
-            "title": "Borsa İstanbul'dan takas süresinin kısaltılmasına dair açıklama",
-            "source": "memurlar.net",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMFB6VEpoY2RvNWR6RmpXYXBtTVp5T2pjOEhKT3RjNnhLVjFHamViZjFwSjcwdHFsUS0yNlhreTI3cFNrUHB6cW1mdzg5QmhPdDRQWE5hTm9nNlI0ZVpqenNhWkk2T1ZCMXNfYkNxWnVMNWZMRmhXSzM1dGlGNlFnSS1maFJ6WjVmenFMN3dobTZCMHZUV1hyQ2tRZzVackNKbHNpbHUzUUtTWUXSAbMBQVVfeXFMTUZONDd2M3Q1bkVsUk5nbGNucl84N2gyMW1mak1BNU5Ha2xCcXl0dEtLbG1DTk83YXkxMktvVnZIU3E2OHhsYmcyOWZrdDVUQlU4MTRpS3R1V2cza2dVRHVpYzRlVGUxWUtYNHpnMTlrR1JINjlaelZ0Q2Z0RGhRREZFa3NSY3V4TFBhU1lsNDRTWTBENk5lVFpfVDc4YWtlazVuUWFxZlRMUDJYd0hxUUpnMkE?oc=5",
-            "published": "2026-12-09T22:46:00+03:00",
+            "title": "Merkez Bankası rezervlerinde 4,2 milyar dolar yükseliş hesaplandı",
+            "source": "haber.doviz.com",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObVhseFI1aFRrT0lpT2Qydm42cV9FNTVUMGp1dUpZWjVWZ1pzQlRQUVNYQU9DOWR6VXROenNINUhhQ1RvMFhqaWNCaHNUcW9RV2hndTk3S3VORzg1RU9nd1lSVWlBcjByRDJ6OExpM3BTOS1kdHJBc3Rnd1FPeWFIdS1RS2YxcFlRY0RwU2wyMHQtaUZiNXIxbnZDalA5MmlZandrR252eGRyMldOeVJSVWFn0gG6AUFVX3lxTE1mYTZvdklqYVpRdk9aMC10OHJCQV9rZkpSM2tMeFZNeHA0djZRczNteF9zb0lDR055R1BadkdZLUtONGNzWUZrZGw2Mm0zUVNjd2wwc2MxN2k5akVXQUNBUGRpOVB2SmJUcFB0VFg3WFlvdjNaeGNsN1NtN3pReTdMdkJWVzB6aXlBbFM2Uk5QOVBrSjJreDdZeHRMTzlDczNkbkxjUll6aUNKdHZHLUpMYVZBaHlzb2NCZw?oc=5",
+            "published": "2026-12-14T15:08:13+03:00",
             "tier": "T3"
-          },
-          {
-            "title": "Borsa İstanbul, T+1 takasta AB ile aynı tarihi hedefliyor",
-            "source": "patronlardunyasi.com",
-            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUU5sODlDTVlpUUh0MFM3NnhTRTYyZjFxaXg4TjVIWlpCY1JNOVl3ZVRvNHVtUmpyVEp5SF9iOWxQQUdlZjdsTXdlNGdpMXlnempfcHRQb215QnUyWGh2cDNZSHNwM21NWWVqcmRQZ2pocjIxZjR5MTVzaXNWOEwyUDBDWk5UZUZEbHB4cWtrUEU1QkU5QkxRQ3hWRzNZZWg4ZG5FckhLVEdlbWlJb0t6OEVPTWdEcHBtb0YzWUVYQU40X0V0cVFNZnY0dHdIdw?oc=5",
-            "published": "2026-12-09T23:22:28+03:00",
-            "tier": "T3"
-          },
-          {
-            "title": "Borsa İstanbul'dan 'T+1' takas açıklaması",
-            "source": "sozcu.com.tr",
-            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xSThGNmhIRlBzaWIwb1hsR19nNHpIVENNd3h6OTV2MjZqTXFEakVaYU13LTRja2xzeG9BUWs2X1ktVEJObUdTRWdpN0g2eHdrb3RJYm9qYkhEbUozNWVRRUdYQUpMbllIS29hRkRYampCTERmdWkyTjJmM2E?oc=5",
-            "published": "2026-12-10T11:48:45+03:00",
-            "tier": "T2"
           }
         ],
         "origin": "llm"
       },
       {
         "event_type": "MAKRO_SEKTOR",
-        "direction": "OLUMLU",
-        "severity": 3,
-        "confidence": 90,
-        "summary": "TCMB, bankaların TL mevduat payı hedeflerinde geçici esneklik sağladı ve komisyon esaslarını güncelledi.",
-        "source_count": 3,
-        "first_seen": "2026-12-10T06:26:40+03:00",
-        "trusted": true,
-        "evidence": [
-          {
-            "title": "TCMB’den bankalara TL payı hedefinde geçici esneklik",
-            "source": "bloomberght.com",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOGlOWHItZTJJa3BvalUtVGJndllDc1dVS0wyQWZQeTRMUURtMVJEenItQVcxdkQ0dlhuam5ucExMbTJ4S1lMa3RtOUx1RnhvMFpTb1p4cHh5LWl1N3YwbktzY3p2cDhNSENpM1R0QXRTeWNuY18yM09qZkpQWWQxZkN3dEpUS1VFUUtFeENETlk?oc=5",
-            "published": "2026-12-10T06:26:40+03:00",
-            "tier": "T1"
-          },
-          {
-            "title": "TCMB’den bankalara TL payı hedefinde 100 baz puan esneklik",
-            "source": "paratic.com",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb19mV0JrNWppeGRwTkIzNDhTX2pUb3IyYWJac1l4ajZoaS1MNzllQkZ1NWlqTU0tYlpOb3ROQkhHWGFJb21XRE1tbXlKTnBNaXFDR1hvZmRFVVBwaWNZR001YWp5eE9ER1NFYlpqQ0xTMU9BbThYdGhqc0IwTXF6TEMxSGg?oc=5",
-            "published": "2026-12-10T12:15:45+03:00",
-            "tier": "T3"
-          },
-          {
-            "title": "TCMB Komisyon Esaslarını Güncelledi: TL Mevduat Hedeflerinde Esneklik ve Matrah Değişti",
-            "source": "paraanaliz.com",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPakRXQVpPUG1GRkh4TlUzemRfQUxBd2Z0dUg3TDZ2Ti1idVRMOTE2aVlBTWtGTzdibUJDRzNCcWlOcy04RE1Fb1l2b0d6NjFPT3dUWGxqbVNOUy1MUDFQSjJlellLYURaMzRHS3JCcmN3TmxqZzNLTzJIV3IxeVE5RDlYMlBLSW1xVjFfQ0Z4SXhxSWc2S3BkYk5sdHgycUxGSmFScFA0ZC03Nm5SaWdqLV9pVGNfVjA?oc=5",
-            "published": "2026-12-10T09:41:31+03:00",
-            "tier": "T2"
-          }
-        ],
-        "origin": "llm"
-      },
-      {
-        "event_type": "MAKRO_SEKTOR",
-        "direction": "BELIRSIZ",
+        "direction": "OLUMSUZ",
         "severity": 2,
-        "confidence": 70,
-        "summary": "JPMorgan yayımladığı raporda Borsa İstanbul, asgari ücret ve makro göstergelere dair tahminlerini paylaştı.",
+        "confidence": 85,
+        "summary": "Fitch, Türkiye için büyüme tahminini yüzde 2,5 seviyesine indirdi.",
         "source_count": 1,
-        "first_seen": "2026-12-10T13:03:33+03:00",
+        "first_seen": "2026-12-14T20:24:31+03:00",
         "trusted": false,
         "evidence": [
           {
-            "title": "JPMorgan'dan Türkiye 2027 raporu: Asgari ücret, Made in EU, Borsa İstanbul tahminleri",
-            "source": "cnbce.com",
-            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV2lPUlNGcTZuRDFhSmRBNTJ3djBxckNtdVdERU1pMmVLMXNmRVlJT1Y2S25fanNwazFycDNRYVJWMDhGQlNCY2JDZ0JQUGluTU95cjNuZ0M0T2pMUTA5RFp5cUxfVlo4cnI1UjlRYkt3M3NySGRTWTJQeHFJTFlFOVJFWFUwX01CZWk5d0VDVURZMFVRWURFbGV0ME5LXzl3Slo1ZEVXVEtsczdVOGhLWk9RSWRvTmQ2N1pz?oc=5",
-            "published": "2026-12-10T13:03:33+03:00",
+            "title": "TCMB frene bastı, Fitch büyümeyi %2,5’e indirdi: Borsa için kritik hafta",
+            "source": "tr.investing.com",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS1BFNldZUmNwR0NnZnl4OHo2ZlRudWV2SUZkam5McnZ1SVhlUXV1UkRHMUlGeFNrRDVZdWRTN0dSUTBTcGFfNDZ0a2JlRjBuZUVCOXB5MnZRcUREU3V6ZGQ0NHlHODVadDRubmhkWEx6SXpxTk5YeDdDMkwtU2lyZGhXaDBRakdHbEpjRVIxR3NmTjZvM2VnOFpJTVpRTzFkSUtEdGpTb0NTekRfLURkT1B3V0FBX0NH?oc=5",
+            "published": "2026-12-14T20:24:31+03:00",
             "tier": "T2"
           }
         ],
         "origin": "llm"
       },
       {
-        "event_type": "MAKRO_SEKTOR",
-        "direction": "BELIRSIZ",
+        "event_type": "KREDI_BORC",
+        "direction": "OLUMSUZ",
         "severity": 3,
-        "confidence": 80,
-        "summary": "Merkez Bankası yılın son politika faizi kararını kamuoyuna açıkladı.",
+        "confidence": 95,
+        "summary": "Borsa İstanbul, Fair Finansman'ın 8 borçlanma aracını Gözaltı Pazarı'na aldı, 5'ini kottan çıkardı.",
         "source_count": 1,
-        "first_seen": "2026-12-10T14:00:00+03:00",
-        "trusted": true,
+        "first_seen": "2026-12-14T18:09:07+03:00",
+        "trusted": false,
         "evidence": [
           {
-            "title": "Yılın son faiz kararı açıklandı",
-            "source": "trthaber.com",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPekRabWl6cmgwZjhVZUFDd1BERWlRemlieUgzU3hFMDlyMGNRdzMtb3BUazNFME1TTVJ4MG9palYtd1k1aW9sRVQ0MGEtUGVwRWRpNUc2YS1uNlNiaW1QSDFuTEdoNjkxTWF6MUdPbzIzVXlwWllra3Ftc3plc2RKTmlCeUFEVnc2WEE?oc=5",
-            "published": "2026-12-10T14:00:00+03:00",
-            "tier": "T1"
-          }
-        ],
-        "origin": "llm"
-      },
-      {
-        "event_type": "MAKRO_SEKTOR",
-        "direction": "OLUMLU",
-        "severity": 3,
-        "confidence": 90,
-        "summary": "TCMB'nin swap hariç net uluslararası rezervleri yeniden artı seviyeye yükseldi.",
-        "source_count": 1,
-        "first_seen": "2026-12-10T14:40:14+03:00",
-        "trusted": true,
-        "evidence": [
-          {
-            "title": "TCMB'nin swap hariç net rezervi artıya geçti",
-            "source": "bloomberght.com",
-            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GMFYzR19nUVkyc29PaEZCdkNVY3FfdjUxWFRuaWtiZTMtQlI5UnZaRmNQRjZSbDZzcndBVjc3MkVjTHlpS1FlMFg1RWMzb2hweU1BTUJfVWZSMUZfUm04VQ?oc=5",
-            "published": "2026-12-10T14:40:14+03:00",
-            "tier": "T1"
+            "title": "Borsa İstanbul'dan Fair Finansman kararı: 8 borçlanma aracı Gözaltı Pazarı'na alındı, 5'i kottan çıkarıldı",
+            "source": "foreks.com",
+            "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPejd3aExzM2ZDOEdjSmhkcUUxWDFZcUItZEJHM29pLWJjS0RhdkhEdmdpaTM4a19GcUtFNkM5OHV6VWZXTU00bmZnd1Z6dUsyeEdtWW1hdDFYRkhfbUlLOEdiLTF4eU12SDVpRllXN1dyUEdMNEYxdEVQSFRKVlNWNHJ2R3l4aWlNNXFfRHJTYWJmaDhqUnhRcThQam5LU242QlppWFBBTGdyUGpVeHUzVDE4ZmV3cEMxdmo3aVQzYnpTRzNzbmJtdFk1SmtnZ1lyQ1NocHVrdG1ON0lRekJ4UGFKMUNxZzJ2UzdyU2VDdk0wam1Xc1k4RlR1eHZVZWZIQlpmOE56NFZZNmFTNHVRbUFEUQ?oc=5",
+            "published": "2026-12-14T18:09:07+03:00",
+            "tier": "T2"
           }
         ],
         "origin": "llm"
       }
     ],
-    "summary": "Borsa İstanbul, T+1 takas süresine geçişte AB ile aynı takvimi hedeflediğini duyurdu."
+    "summary": "TCMB rezervlerinde 4,2 milyar dolarlık yükseliş kaydedildiği hesaplandı."
   },
   "gemini": {
     "tarih": "2026-12-08",
