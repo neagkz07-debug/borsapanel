@@ -395,11 +395,13 @@
       },
       "veto": "REJIM",
       "sonuc": {
-        "durum": "BEKLIYOR",
-        "gun_sayisi": 1,
+        "durum": "TAMAM",
+        "gun_sayisi": 5,
         "giris_acilis": 247.8,
         "g1": 1.69,
-        "max_lehte": 2.8,
+        "g3": 11.38,
+        "g5": 8.66,
+        "max_lehte": 13.3,
         "max_aleyhte": -1.57,
         "first_hit": "YOK"
       }
@@ -419,6 +421,35 @@
         "event_type": null,
         "severity": null,
         "source_count": null
+      },
+      "veto": "REJIM",
+      "sonuc": {
+        "durum": "TAMAM",
+        "gun_sayisi": 5,
+        "giris_acilis": 250.5,
+        "g1": 1.9,
+        "g3": 8.68,
+        "g5": 11.18,
+        "max_lehte": 12.18,
+        "max_aleyhte": 0.0,
+        "first_hit": "YOK"
+      }
+    },
+    {
+      "id": "2026-12-16-THYAO-TREND",
+      "tarih": "2026-12-16",
+      "symbol": "THYAO",
+      "tur": "TREND",
+      "ref_fiyat": 327.75,
+      "stop": 307.86,
+      "hedef": 367.52,
+      "rr": null,
+      "rejim": "RISK_OFF",
+      "skor": 3,
+      "haber": {
+        "event_type": "DIGER",
+        "severity": 2,
+        "source_count": 2
       },
       "veto": "REJIM",
       "sonuc": {

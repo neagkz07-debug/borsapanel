@@ -3,101 +3,320 @@
     "hata_gun": "2026-10-26",
     "haber": [],
     "pazartesi_gun": "2026-10-26",
-    "ozet_gun": "2026-12-08"
+    "ozet_gun": "2026-12-16"
   },
   "son_calisma": {
-    "zaman": "2026-12-16T07:28:00+03:00",
-    "mod": "open",
+    "zaman": "2026-12-16T20:59:41+03:00",
+    "mod": "close",
     "durum": "TAMAM",
     "kuru": false,
     "uyarilar": [
-      "Veri güncel değil (son bar 2026-12-14, beklenen 2026-12-15)."
+      "Arama doğrulaması kullanılamadı (ücretsiz katmanda kapalı olabilir); atlandı [ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on]"
     ],
-    "son_bar": "2026-12-14"
+    "son_bar": "2026-12-16"
   },
   "saglik": {
     "ardisik_hata": 0,
     "veri_eksik": [],
-    "veri_bayat": true,
+    "veri_bayat": false,
     "haber_ok": true,
     "yapay_zeka_ok": true,
-    "son_basarili": "2026-12-16T07:28:00+03:00"
+    "son_basarili": "2026-12-16T20:59:41+03:00"
   },
-  "haber_zamani": "2026-12-16T07:28:00+03:00",
+  "haber_zamani": "2026-12-16T20:59:41+03:00",
   "llm_ok": true,
   "pozisyon_durum": {},
   "cooldowns": {},
-  "guncelleme": "2026-12-16T07:28:00+03:00",
+  "guncelleme": "2026-12-16T20:59:41+03:00",
   "rejim": {
     "label": "RISK_OFF",
     "index": "XU030.IS",
-    "close": 13708.7,
-    "sma20": 13805.02,
-    "sma50": 14241.41,
-    "usdtry_1d_pct": 0.21,
+    "close": 13458.2,
+    "sma20": 13712.53,
+    "sma50": 14168.19,
+    "usdtry_1d_pct": 0.22,
     "fx_shock": false,
     "available": true
   },
   "pozisyonlar": [],
   "adaylar": [],
-  "izleme": [],
-  "haber": {},
+  "izleme": [
+    {
+      "symbol": "THYAO",
+      "type": "TREND",
+      "action": "BEKLE",
+      "close": 327.75,
+      "score": 3,
+      "sector": "HAVACILIK",
+      "entry_zone": [
+        324.47,
+        329.39
+      ],
+      "stop_loss": 307.86,
+      "target_price": 367.52,
+      "lot": null,
+      "risk_tl": null,
+      "notional": null,
+      "net_rr": null,
+      "reason": "Piyasa rejimi RISK_OFF",
+      "veto_kind": "REJIM"
+    }
+  ],
+  "haber": {
+    "AEFES": {
+      "sentiment": "NOTR",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "MAKRO_SEKTOR",
+          "direction": "OLUMSUZ",
+          "severity": 2,
+          "confidence": 60,
+          "summary": "S&P'nin şirketlere yönelik 2027 uyarısı haberi yer aldı.",
+          "source_count": 1,
+          "first_seen": "2026-12-15T14:36:24+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "S&P'den borsa devlerine 2027 uyarısı! Arçelik, Sasa ve...",
+              "source": "hisse.net",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbmxxTmtrbWtWSU5OeGMzMVFNZW5EdE9XcU9wZWxWSExmTGgzdDY3Y05yZ2FJTmhRYWl5cURoNENLR2FhVEg3akwzRWZzSVE2cVBmWWdLUG44SlJPRkJlcUw0bXlIMDQ0azJ2YVUxUHYwZnhmdDBoRXhnNmhqVHFmNlJ3c0pBLXRUTm9fRmFrdUtzclBNY0swNGVzb0lrc085NVZLODllZDRSMzM5QnNpR3R2c0hTQjFp0gG-AUFVX3lxTE8wM053UkpHb3E1N2JYSzJXQTdud3hIX0licndnVFlUOEV3dVFHZmVsbTBFRk9jWWIyV2M0R0tDOHNoZTJZVzNocElpZG14YjhrMzFUbGZzU2hKSnczUlg3eGVZMGZFVGhYN2twMy1rSHo5MzREaGRUYlVZb0N2czJQdHpLMDBQWDVxbXYwTFZ3clFWejZKZzNUaEM0RTlqM1ZCQ2FwM0lhZjAzWGlkR1haNEJXbkJ6elJieFJpQ0E?oc=5",
+              "published": "2026-12-15T14:36:24+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": true,
+      "summary": "S&P tarafından 2027 vadeli uyarı yapıldığına dair basında çıkan haberler.",
+      "confidence": null
+    },
+    "ASELS": {
+      "sentiment": "NOTR",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "DIGER",
+          "direction": "BELIRSIZ",
+          "severity": 2,
+          "confidence": 65,
+          "summary": "Ak Yatırım ve TEB üzerinden kurumsal hisse satışları bildirildi.",
+          "source_count": 1,
+          "first_seen": "2026-12-15T22:40:15+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Aselsan (ASELS) Hisselerinde Kurumsal Satışlar: Ak Yatırım Ve TEB",
+              "source": "finanshatti.com",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcTNDVGl0T1htOFEtdlVZTmJKZHVqemFXbzA5QjQwYXRBclI0TFZOWkJ2R3YxVG9XdnRYSTdud0JOM1dTOVd2WTQ4azFvbk9GU09mRXh0c09ZVU1sWFhuejd1aHZhS01MZmE5cmxKYkU0RnlEWXNJNExXVFVWX21pZzZCMVBpMllpcV9USG1hdmtZU1pBZjVZ?oc=5",
+              "published": "2026-12-15T22:40:15+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        },
+        {
+          "event_type": "KAR_BILANCO",
+          "direction": "OLUMLU",
+          "severity": 2,
+          "confidence": 75,
+          "summary": "Güçlü bilanço sonuçlarının piyasa değerine olumlu yansıdığı belirtildi.",
+          "source_count": 1,
+          "first_seen": "2026-12-16T07:13:48+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Güçlü bilanço Aselsan’ı zirveye taşıdı: Holding devlerini geride bıraktı",
+              "source": "ekonomimanset.com.tr",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY2FhTUluVFdpdlFpdkVNQ0k1WUg1TDZWdmx2U2JtY3B0aTVPbUVidEZrTXlNUkdkTDNvNUJkY2w4NVkwdllZSmNkdl9BcUJUc1dRRktFc0pFd3VuN3FfRzFwMWcyNVUyczNJNkVhem5GbFcxaXY5dDhMbHlkU1F1UUFwYUl4aTh4M29MZWZEM3pYbk1XZ0FwNmQzVnh1aGZNcmkyS3dpcw?oc=5",
+              "published": "2026-12-16T07:13:48+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": false,
+      "summary": "Ak Yatırım ve TEB üzerinden kurumsal hisse satışları bildirildi.",
+      "confidence": null
+    },
+    "ENKAI": {
+      "sentiment": "NOTR",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "YONETIM_ORTAKLIK",
+          "direction": "OLUMLU",
+          "severity": 2,
+          "confidence": 85,
+          "summary": "Mehmet Sinan Tara şirket hisselerinde alım gerçekleştirdiğini açıkladı.",
+          "source_count": 2,
+          "first_seen": "2026-12-16T09:13:08+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Mehmet Sinan Tara’dan Enka İnşaat’ta (ENKAI) hisse alış açıklaması",
+              "source": "rotaborsa.com",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeXRKYTBHUEV0SHprVlZ5V1FyR1VGdnFMSHRUcllLX3FHVWRvVmZURWJwYmZIazFwbEphelFJWWtPMEpfZ1ExVWd4VEs4MkFiT3pKbThrdWtiMjRVb2JNU0RFdHR4SEFlSkNOQnE0VUZqUjBqekZmZjd2bkxNZkljR2w4a3ZKSzFkWVBQZUpDeXRyNjQ?oc=5",
+              "published": "2026-12-16T09:13:08+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Enka İnşaat (ENKAI): Mehmet Sinan Tara'dan Önemli Hisse Alımı",
+              "source": "finanshatti.com",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbGJKeGZsbGtLRVc1NG9jRHhLRng2WWU0T1k1QnRxR2wtTm44NlhGWUhoRmdrUVF5MWN3ckxZVnNjMlJrM0hxLTdEcl9NZ2lOdjQwTlNmazJzUDZTaHNpajFOVWlNY1ljY0JpSE1mMk9Ic3BlVm5URHZyX3dDS0hnV05udW1IUW9jdmZlcXNReUotUQ?oc=5",
+              "published": "2026-12-16T09:23:51+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": false,
+      "summary": "Mehmet Sinan Tara şirket hisselerinde alım gerçekleştirdiğini açıkladı.",
+      "confidence": null
+    },
+    "GARAN": {
+      "sentiment": "NOTR",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "DIGER",
+          "direction": "OLUMLU",
+          "severity": 2,
+          "confidence": 85,
+          "summary": "Garanti Bankası pay geri alımına ilişkin açıklamada bulundu.",
+          "source_count": 1,
+          "first_seen": "2026-12-16T18:56:57+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Garanti Bankası’ndan (GARAN) geri alım açıklaması",
+              "source": "rotaborsa.com",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1fT2psaS0wX09qNGo4d0NOT2xNVkFhbU1RSHlmZEFTREc3b3hOZzFlY21ncEhZOXQ5ek83dU1ueENDZG9ZVUhBZ0lTWHhabXBXMEV0bWdZLXlsOFRxZ2Y4TW9SX2t1ZXd5bkdudE5JOWJobWM0bWdfcTMwQVA?oc=5",
+              "published": "2026-12-16T18:56:57+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": false,
+      "summary": "Garanti Bankası pay geri alımına ilişkin açıklamada bulundu.",
+      "confidence": null
+    },
+    "THYAO": {
+      "sentiment": "NOTR",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "DIGER",
+          "direction": "OLUMLU",
+          "severity": 2,
+          "confidence": 75,
+          "summary": "Bank of America'nın THY paylarında alım yaparak payını artırdığı bildirildi.",
+          "source_count": 2,
+          "first_seen": "2026-12-16T09:23:40+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "BofA Türk Hava Yolları (THYAO) Hisselerinde Payını Artırdı",
+              "source": "finanshatti.com",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wQTQ2UkJyUTFvbHc4NHp4QXVqREs1YXU0eFF6c1hySFZrUjA3SS1yZGdiNTN6aTNIRWdTM0lETXFQTjB4S21nWDkxNzhQV3lrVDkxbDk2SGZjMDN5MU1ZQjdIT29KMzlWTXZDRg?oc=5",
+              "published": "2026-12-16T09:23:40+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Bank of America'dan Türk Hava Yolları hisselerinde dev alım",
+              "source": "hisse.net",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUHRvemNtTl9Vb1lxMXFZWjN3NVhXRnAxeFVSYzJ6U3ZubVBUSHR2cy0tYzBMS01kN3phZ1FFcW1FZlJKTnlubUxyMGQ4RS1Qa3lBY29UZzltWDJfUlR5ck9EZ29xS21rVXhWek9aUEtuWVZUZTRPUy1EeTNUTktweFUtMzljUF9rYlFtYmgtQmdXaUt4NkJZck5n0gGfAUFVX3lxTE9DcGlodDVicG1iSkdxSFpDbjItVHFZdlBveC1IV1B2d3VxaGFnT3hLenNtQ2Q5c09nRkVGZzEySENjM1RibVh1TGxCY1hmenFVX2tZLTlmbHNQOVZhUDhPQTlMT0dlTTd3VWQxUEZnY1RNbmpjOXkxQjJhNW9RSmRvLXZwZ0dFN0VLOUVYeFE5MjBKd3k5OGRHYmhKUlhCWQ?oc=5",
+              "published": "2026-12-16T09:29:09+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": false,
+      "summary": "Bank of America'nın THY paylarında alım yaparak payını artırdığı bildirildi.",
+      "confidence": null
+    },
+    "TTKOM": {
+      "sentiment": "NOTR",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "KREDI_BORC",
+          "direction": "BELIRSIZ",
+          "severity": 2,
+          "confidence": 70,
+          "summary": "Türk Telekom için kredi derecelendirme raporu açıklandı.",
+          "source_count": 1,
+          "first_seen": "2026-12-16T11:21:49+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Türk Telekom'un derecelendirme raporu açıklandı! 10...",
+              "source": "hisse.net",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcjBraE5YU3F4RXdYS3BiNHZkNXZkSVlEMzEyaGVnNDR1bk11TUxndXJzTmgxYmhJTkhwb1FUWms5QnJsdU9LUlpQOGgzRnZaM0ZKZWM5Xzd5VnBvME15ZTFraW9NbWEyZkxMdms2WmVwMk1mdzhzbWhXcGlGdm9JNWFvTnYxQWQyT2dQaGdmaFNnYTVNOWMxUTNYZHZLZzFEWTNBSjlNczXSAa4BQVVfeXFMT1RiVVE3aHpTaW1lNEZTRmF5clBtU3JiWU9VQTd6UC1Qek5nZks0NmtCUXl4NmYzMEJhZ1lraXhBTkZmR29SSS1RY2d2NEJGMEMtQjYzLVpKNXRHcno5THN6QlZrRDJZZFYzeWswRnc1cVBaRXVaWXZWclptQVJZMkp3c2J2cDFLWWZVQ25VS0k1TWo4WGVWc0VfR2RDdnNCYnJVUU9HaHlZdmFNYmFR?oc=5",
+              "published": "2026-12-16T11:21:49+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": false,
+      "summary": "Türk Telekom için kredi derecelendirme raporu açıklandı.",
+      "confidence": null
+    },
+    "TUPRS": {
+      "sentiment": "NOTR",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "MAKRO_SEKTOR",
+          "direction": "OLUMLU",
+          "severity": 2,
+          "confidence": 70,
+          "summary": "Akaryakıtta ÖTV düzenlemesinin pompa fiyatını değiştirmeden uygulanması hisseyi destekledi.",
+          "source_count": 1,
+          "first_seen": "2026-12-16T14:26:37+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Akaryakıtta ÖTV Pompa Fiyatını Değiştirmeden Arttı, Tüpraş Hissesi Yükseldi",
+              "source": "t.co",
+              "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9mcC05bXJjU0I4c3JPY016N21jaWZDWnZoZUJtYUVrWE0tWERRYlk0eXB2OFhzTUQ4OVJn?oc=5",
+              "published": "2026-12-16T14:26:37+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": false,
+      "summary": "Akaryakıtta ÖTV düzenlemesinin pompa fiyatını değiştirmeden uygulanması hisseyi destekledi.",
+      "confidence": null
+    }
+  },
   "haber_genel": {
     "events": [
-      {
-        "event_type": "MAKRO_SEKTOR",
-        "direction": "OLUMLU",
-        "severity": 2,
-        "confidence": 85,
-        "summary": "TCMB toplam rezervlerinde üst üste ikinci haftada da yükseliş hesaplandı.",
-        "source_count": 2,
-        "first_seen": "2026-12-14T15:03:40+03:00",
-        "trusted": false,
-        "evidence": [
-          {
-            "title": "Merkez Bankası rezervleri yeniden artış yolunda: Üst üste ikinci haftalık yükseliş hesaplandı",
-            "source": "cnbce.com",
-            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOd0FNMjY5N2dFRU9VOTRhRGlteDdsd2FCU3dwVElVSXIzdXkzQk1mZXNwZVd6eHJ1TkJxV094V1cwTFZfZFB2bVpiQzVUd3pERkhUTlRlUGNBQXBZb3hUalRyNzdScVh0cUxCcVFLQU5aNzROY0ZnY0RmQWttbS1oeGdfbW1YcEdwcmFubmh2am9TTVNpTjByMGNNWnZZV1I3NktfRS15SWFFNVNLX3BuTTJ2dWQ0NVJleFYwLTMwNGo0VFZ5WVdWNF9n?oc=5",
-            "published": "2026-12-14T15:03:40+03:00",
-            "tier": "T2"
-          },
-          {
-            "title": "Merkez Bankası rezervleri belli oldu",
-            "source": "gozlemgazetesi.com",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCY0hFSUFHR1hSVVRIS0ZrM1pUVkhpYlQtUEtPQkw5NE1uSFh1c0U5Rk9zcV9CTFZKU3NSY2NXUkVZdTUwSTdodmhEcHBtOXczOE5raXNVY19GUDRtYmlTSWVEbmNqdFRoOWFfT2FPT1BJVDk1YXRDUkRjRFQ4UQ?oc=5",
-            "published": "2026-12-16T02:54:22+03:00",
-            "tier": "T3"
-          }
-        ],
-        "origin": "llm"
-      },
-      {
-        "event_type": "MAKRO_SEKTOR",
-        "direction": "OLUMSUZ",
-        "severity": 3,
-        "confidence": 85,
-        "summary": "Fitch, Türkiye için büyüme tahminini yüzde 2,5 seviyesine indirdi.",
-        "source_count": 1,
-        "first_seen": "2026-12-14T20:24:31+03:00",
-        "trusted": false,
-        "evidence": [
-          {
-            "title": "TCMB frene bastı, Fitch büyümeyi %2,5’e indirdi: Borsa için kritik hafta",
-            "source": "tr.investing.com",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS1BFNldZUmNwR0NnZnl4OHo2ZlRudWV2SUZkam5McnZ1SVhlUXV1UkRHMUlGeFNrRDVZdWRTN0dSUTBTcGFfNDZ0a2JlRjBuZUVCOXB5MnZRcUREU3V6ZGQ0NHlHODVadDRubmhkWEx6SXpxTk5YeDdDMkwtU2lyZGhXaDBRakdHbEpjRVIxR3NmTjZvM2VnOFpJTVpRTzFkSUtEdGpTb0NTekRfLURkT1B3V0FBX0NH?oc=5",
-            "published": "2026-12-14T20:24:31+03:00",
-            "tier": "T2"
-          }
-        ],
-        "origin": "llm"
-      },
       {
         "event_type": "MAKRO_SEKTOR",
         "direction": "BELIRSIZ",
         "severity": 3,
         "confidence": 90,
-        "summary": "TCMB, kredi büyümesine bağlı zorunlu karşılık uygulamalarının süresini uzattı.",
-        "source_count": 2,
+        "summary": "TCMB, kredi büyümesine dayalı zorunlu karşılık düzenlemesini uzattı.",
+        "source_count": 1,
         "first_seen": "2026-12-16T00:40:26+03:00",
         "trusted": true,
         "evidence": [
@@ -107,42 +326,49 @@
             "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS080T1QxZTRmNlFwQW9qeDhRbWpyaVF1aTNBOWVfX2N4OGkxQlNPVzl6SkVDZHl6eFNISzRCcjl1V0xtQTRxRTZ6N19pbVBkR2MwMERvcnAzVklOSUZoQ3VTUVhtZEwyOW9PRklQRlBUNkMtV1BKUXZLbU9WWXc1M01SSTd5S1RaaV9DNkVERWZfd1NrWXV1UjRBMUpzMUpLeDRldQ?oc=5",
             "published": "2026-12-16T00:40:26+03:00",
             "tier": "T1"
-          },
-          {
-            "title": "TCMB, zorunlu karşılık uygulamasının süresini uzattı",
-            "source": "haberturk.com",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWGl3Zl8wWWxleHdvdDJpMlI4a0xNSkdtUEx2NUdQbGpvQ2l3eWtoWVZyTm5KMGVQLVM4UkJKa2RxaEtyUktPNkYtVGdDckNhTVp1WmlxbXFjLWlOUmZGejREN19Fb2Z3eTgwWm5EUDMtamJhSUtJUnZKZjNVQ1R1OGp6bERnOXdBbFZ4WmIzTWFMcjhwY3RFWQ?oc=5",
-            "published": "2026-12-16T01:24:11+03:00",
-            "tier": "T2"
           }
         ],
         "origin": "llm"
       },
       {
-        "event_type": "DIGER",
-        "direction": "OLUMSUZ",
+        "event_type": "MAKRO_SEKTOR",
+        "direction": "BELIRSIZ",
         "severity": 2,
         "confidence": 85,
-        "summary": "Borsa İstanbul, tedbir yönetimi kapsamında dört hissede açığa satış ve kredili işlem yasağı uyguladı.",
-        "source_count": 1,
-        "first_seen": "2026-12-15T18:48:08+03:00",
-        "trusted": false,
+        "summary": "TCMB Başkanı Karahan, Türkiye Bankalar Birliği yönetimiyle toplantı gerçekleştirdi.",
+        "source_count": 3,
+        "first_seen": "2026-12-16T14:58:21+03:00",
+        "trusted": true,
         "evidence": [
           {
-            "title": "Borsa İstanbul duyurdu: 4 hisseye açığa satış ve kredili işlem yasağı",
-            "source": "cnbce.com",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNDRwQkJjNlo4N2Nlc29SWnZkNXJsQnUwVkloby0wNmpvZHd2emhXbmU4OEhXRk5iRkRlN3k5Yld1WVB4VGZ5YkVjSjlscnRpb3A0MDktS3BwVmt5MTVlU0dQQU0tSWpKQTNoX1ZMYmZIQ1VtSkl2TmUtdnhFUGdwa0xhRktqd1gwQ3JtSHlPV0FCYllBRS1yeGVXN1JKMXVtakk2NHRn?oc=5",
-            "published": "2026-12-15T18:48:08+03:00",
+            "title": "TCMB Başkanı Karahan banka yöneticileriyle buluştu",
+            "source": "bloomberght.com",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNazVsWm9sMWcwenNpWjRvWWg0RmhkM0dEMkI3NmtqSWxraU5kX2ZPNjlBY0ZFdE10V0tuZ3o5M1ppcnFxT2hXSk5Pemc4cVhiMVlrZUJ2aG8zcjNkem92N2R5YklHTzF5b0FMMW5KZ1Y4a09RU0VUUjRWRUZjcUV6UW9RSmIwY3EtQmdqQlMzQQ?oc=5",
+            "published": "2026-12-16T14:58:21+03:00",
+            "tier": "T1"
+          },
+          {
+            "title": "TCMB Başkanı Karahan, Bankalar Birliği Yönetim Kurulu üyeleriyle bir araya geldi",
+            "source": "uzmanpara.milliyet.com.tr",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRmVGTkVZbWctZ0pjNzJHX3pDN3dNVER3Uk9PTTZubHVudEI1MTFsQXZacEhMOGtVZ2ZCMzFhUkY2cnRLYUpwRmVuVVkwUnBxVHlLZ2pHclc0UkVXY3RlSnR2NUxhaEhPNWl0bmlQSDk0a251NDBJMURmUmFnb3B6aEg1VENVQjhkVUtlQkVvY0RGMThhdUZnTlNMVHVua3Q4bHFJYlQtWWtFWGVmbUdDR2Z2ZE56OHhRTUpjX004T3ZOeTRkSGRPN0lJOA?oc=5",
+            "published": "2026-12-16T15:36:00+03:00",
+            "tier": "T2"
+          },
+          {
+            "title": "TCMB Başkanı Fatih Karahan, TBB yönetimiyle bir araya geldi",
+            "source": "cnnturk.com",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYmZjWDFDczFUNnRGUkxjY014Rmt4aHN0NWY0VGFzeENnODE0b0ZNSWlUMWFSMlNXbWFsREZHSUE2SmVGYWYyX2F5bk1laXg1MzJoZkZLYm5fZ1BVYmN6bGI2cXlRaTJYV0xGZUdNeEMwQXQtdGtPSWoxdVREY25ObXZlQTlXMVZkbGstMHVTWmlZT2tab1FrX2VoQVBad0U?oc=5",
+            "published": "2026-12-16T16:37:02+03:00",
             "tier": "T2"
           }
         ],
         "origin": "llm"
       }
     ],
-    "summary": "TCMB toplam rezervlerinde üst üste ikinci haftada da yükseliş hesaplandı."
+    "summary": "TCMB, kredi büyümesine dayalı zorunlu karşılık düzenlemesini uzattı."
   },
   "gemini": {
-    "tarih": "2026-12-08",
+    "tarih": "2026-12-16",
     "grounding": 1
   },
   "makro": [
@@ -150,33 +376,33 @@
     "18 Aralık: 2027 Para Politikası Metni"
   ],
   "skor_karti": {
-    "toplam_kayit": 15,
-    "tamamlanan": 13,
+    "toplam_kayit": 16,
+    "tamamlanan": 15,
     "hepsi": {
-      "n": 13,
-      "g1_ort": -0.83,
-      "g3_ort": -1.48,
-      "g5_ort": -1.3,
-      "g5_pozitif_oran": 38.5,
+      "n": 15,
+      "g1_ort": -0.48,
+      "g3_ort": 0.05,
+      "g5_ort": 0.2,
+      "g5_pozitif_oran": 46.7,
       "hedef": 0,
       "stop": 2,
       "belirsiz": 0,
-      "yok": 11,
+      "yok": 13,
       "hedef_orani": 0.0
     },
     "alinabilir": {
       "n": 0
     },
     "veto_edilen": {
-      "n": 13,
-      "g1_ort": -0.83,
-      "g3_ort": -1.48,
-      "g5_ort": -1.3,
-      "g5_pozitif_oran": 38.5,
+      "n": 15,
+      "g1_ort": -0.48,
+      "g3_ort": 0.05,
+      "g5_ort": 0.2,
+      "g5_pozitif_oran": 46.7,
       "hedef": 0,
       "stop": 2,
       "belirsiz": 0,
-      "yok": 11,
+      "yok": 13,
       "hedef_orani": 0.0
     },
     "tur": {
@@ -195,15 +421,15 @@
         "n": 0
       },
       "RISK_OFF": {
-        "n": 13,
-        "g1_ort": -0.83,
-        "g3_ort": -1.48,
-        "g5_ort": -1.3,
-        "g5_pozitif_oran": 38.5,
+        "n": 15,
+        "g1_ort": -0.48,
+        "g3_ort": 0.05,
+        "g5_ort": 0.2,
+        "g5_pozitif_oran": 46.7,
         "hedef": 0,
         "stop": 2,
         "belirsiz": 0,
-        "yok": 11,
+        "yok": 13,
         "hedef_orani": 0.0
       }
     },
