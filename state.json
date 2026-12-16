@@ -6,7 +6,7 @@
     "ozet_gun": "2026-12-08"
   },
   "son_calisma": {
-    "zaman": "2026-12-16T05:58:06+03:00",
+    "zaman": "2026-12-16T07:28:00+03:00",
     "mod": "open",
     "durum": "TAMAM",
     "kuru": false,
@@ -21,20 +21,20 @@
     "veri_bayat": true,
     "haber_ok": true,
     "yapay_zeka_ok": true,
-    "son_basarili": "2026-12-16T05:58:06+03:00"
+    "son_basarili": "2026-12-16T07:28:00+03:00"
   },
-  "haber_zamani": "2026-12-16T05:58:06+03:00",
+  "haber_zamani": "2026-12-16T07:28:00+03:00",
   "llm_ok": true,
   "pozisyon_durum": {},
   "cooldowns": {},
-  "guncelleme": "2026-12-16T05:58:06+03:00",
+  "guncelleme": "2026-12-16T07:28:00+03:00",
   "rejim": {
     "label": "RISK_OFF",
     "index": "XU030.IS",
     "close": 13708.7,
     "sma20": 13805.02,
     "sma50": 14241.41,
-    "usdtry_1d_pct": 0.22,
+    "usdtry_1d_pct": 0.21,
     "fx_shock": false,
     "available": true
   },
@@ -49,16 +49,23 @@
         "direction": "OLUMLU",
         "severity": 2,
         "confidence": 85,
-        "summary": "TCMB rezervlerinde 4,2 milyar dolarlık artış hesaplandı.",
-        "source_count": 1,
-        "first_seen": "2026-12-14T15:08:13+03:00",
+        "summary": "TCMB toplam rezervlerinde üst üste ikinci haftada da yükseliş hesaplandı.",
+        "source_count": 2,
+        "first_seen": "2026-12-14T15:03:40+03:00",
         "trusted": false,
         "evidence": [
           {
-            "title": "Merkez Bankası rezervlerinde 4,2 milyar dolar yükseliş hesaplandı",
-            "source": "haber.doviz.com",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObVhseFI1aFRrT0lpT2Qydm42cV9FNTVUMGp1dUpZWjVWZ1pzQlRQUVNYQU9DOWR6VXROenNINUhhQ1RvMFhqaWNCaHNUcW9RV2hndTk3S3VORzg1RU9nd1lSVWlBcjByRDJ6OExpM3BTOS1kdHJBc3Rnd1FPeWFIdS1RS2YxcFlRY0RwU2wyMHQtaUZiNXIxbnZDalA5MmlZandrR252eGRyMldOeVJSVWFn0gG6AUFVX3lxTE1mYTZvdklqYVpRdk9aMC10OHJCQV9rZkpSM2tMeFZNeHA0djZRczNteF9zb0lDR055R1BadkdZLUtONGNzWUZrZGw2Mm0zUVNjd2wwc2MxN2k5akVXQUNBUGRpOVB2SmJUcFB0VFg3WFlvdjNaeGNsN1NtN3pReTdMdkJWVzB6aXlBbFM2Uk5QOVBrSjJreDdZeHRMTzlDczNkbkxjUll6aUNKdHZHLUpMYVZBaHlzb2NCZw?oc=5",
-            "published": "2026-12-14T15:08:13+03:00",
+            "title": "Merkez Bankası rezervleri yeniden artış yolunda: Üst üste ikinci haftalık yükseliş hesaplandı",
+            "source": "cnbce.com",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOd0FNMjY5N2dFRU9VOTRhRGlteDdsd2FCU3dwVElVSXIzdXkzQk1mZXNwZVd6eHJ1TkJxV094V1cwTFZfZFB2bVpiQzVUd3pERkhUTlRlUGNBQXBZb3hUalRyNzdScVh0cUxCcVFLQU5aNzROY0ZnY0RmQWttbS1oeGdfbW1YcEdwcmFubmh2am9TTVNpTjByMGNNWnZZV1I3NktfRS15SWFFNVNLX3BuTTJ2dWQ0NVJleFYwLTMwNGo0VFZ5WVdWNF9n?oc=5",
+            "published": "2026-12-14T15:03:40+03:00",
+            "tier": "T2"
+          },
+          {
+            "title": "Merkez Bankası rezervleri belli oldu",
+            "source": "gozlemgazetesi.com",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCY0hFSUFHR1hSVVRIS0ZrM1pUVkhpYlQtUEtPQkw5NE1uSFh1c0U5Rk9zcV9CTFZKU3NSY2NXUkVZdTUwSTdodmhEcHBtOXczOE5raXNVY19GUDRtYmlTSWVEbmNqdFRoOWFfT2FPT1BJVDk1YXRDUkRjRFQ4UQ?oc=5",
+            "published": "2026-12-16T02:54:22+03:00",
             "tier": "T3"
           }
         ],
@@ -68,8 +75,8 @@
         "event_type": "MAKRO_SEKTOR",
         "direction": "OLUMSUZ",
         "severity": 3,
-        "confidence": 80,
-        "summary": "Fitch, Türkiye için ekonomik büyüme tahminini yüzde 2,5 seviyesine düşürdü.",
+        "confidence": 85,
+        "summary": "Fitch, Türkiye için büyüme tahminini yüzde 2,5 seviyesine indirdi.",
         "source_count": 1,
         "first_seen": "2026-12-14T20:24:31+03:00",
         "trusted": false,
@@ -85,39 +92,12 @@
         "origin": "llm"
       },
       {
-        "event_type": "DIGER",
-        "direction": "OLUMSUZ",
-        "severity": 2,
-        "confidence": 80,
-        "summary": "Borsa İstanbul tarafından 4 hisseye kredili işlem ve açığa satış yasağı tedbiri getirildi.",
-        "source_count": 2,
-        "first_seen": "2026-12-15T18:48:08+03:00",
-        "trusted": false,
-        "evidence": [
-          {
-            "title": "Borsa İstanbul duyurdu: 4 hisseye açığa satış ve kredili işlem yasağı",
-            "source": "cnbce.com",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNDRwQkJjNlo4N2Nlc29SWnZkNXJsQnUwVkloby0wNmpvZHd2emhXbmU4OEhXRk5iRkRlN3k5Yld1WVB4VGZ5YkVjSjlscnRpb3A0MDktS3BwVmt5MTVlU0dQQU0tSWpKQTNoX1ZMYmZIQ1VtSkl2TmUtdnhFUGdwa0xhRktqd1gwQ3JtSHlPV0FCYllBRS1yeGVXN1JKMXVtakk2NHRn?oc=5",
-            "published": "2026-12-15T18:48:08+03:00",
-            "tier": "T2"
-          },
-          {
-            "title": "Borsa İstanbul'dan dört hisseye bir ay süreyle tedbir",
-            "source": "ekoturk.com",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc1E2d3NDcWFXOTZDek9Yb2xhTDZkWmRyZ1hzNl9uVnB5am1yaE93Zy1DLS1NSXYyMWx3b3dUZmo0aTJ1OElsUVpqS2Jwbko3N1YtZ2RpWkdmVUphaXBXNzVPcXhITzV1ZG00SG5GRDFJVW5vbnNCSHh0ZGxmWXY0dWt2cVBPMU5WNkE?oc=5",
-            "published": "2026-12-16T00:13:10+03:00",
-            "tier": "T3"
-          }
-        ],
-        "origin": "llm"
-      },
-      {
         "event_type": "MAKRO_SEKTOR",
         "direction": "BELIRSIZ",
         "severity": 3,
-        "confidence": 85,
-        "summary": "TCMB, kredi ve KMH büyümesine bağlı zorunlu karşılık uygulamalarını 2028 yılına kadar uzattı.",
-        "source_count": 3,
+        "confidence": 90,
+        "summary": "TCMB, kredi büyümesine bağlı zorunlu karşılık uygulamalarının süresini uzattı.",
+        "source_count": 2,
         "first_seen": "2026-12-16T00:40:26+03:00",
         "trusted": true,
         "evidence": [
@@ -129,13 +109,6 @@
             "tier": "T1"
           },
           {
-            "title": "TCMB, kredi ve KMH büyümesine bağlı zorunlu karşılık uygulamalarını 2028'e uzattı",
-            "source": "foreks.com",
-            "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbEsySER2c1BVVkdHZk5uLTJpcklxQTFBYzFjaGYzcnpSSko5cEFFeDNVQ0hTSDNiSW54cFpuYmRXcl9SSkRINlpRQmxpZEhWcHZZUldxMzFfU3JXSVBwRTE0Nll0OHdSa21XN0hXMUxiV2hfNUxOT2lkTnV6TWFsZjh2NjVRVTlzN2NDdV9KLWpvWDBHdzZYMXpyVHhDVkxDRnFUaks5MTNTWlYteFhlRzhZdW1KYWpJWDBwVDd2SVJPYVpCR2tvbzNBZXRZczFjak11Vi1mZFByOXBmM0xrRE1raGJzZzlmUHY4Vy1FTGZFTDQ?oc=5",
-            "published": "2026-12-16T01:04:36+03:00",
-            "tier": "T2"
-          },
-          {
             "title": "TCMB, zorunlu karşılık uygulamasının süresini uzattı",
             "source": "haberturk.com",
             "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWGl3Zl8wWWxleHdvdDJpMlI4a0xNSkdtUEx2NUdQbGpvQ2l3eWtoWVZyTm5KMGVQLVM4UkJKa2RxaEtyUktPNkYtVGdDckNhTVp1WmlxbXFjLWlOUmZGejREN19Fb2Z3eTgwWm5EUDMtamJhSUtJUnZKZjNVQ1R1OGp6bERnOXdBbFZ4WmIzTWFMcjhwY3RFWQ?oc=5",
@@ -144,9 +117,29 @@
           }
         ],
         "origin": "llm"
+      },
+      {
+        "event_type": "DIGER",
+        "direction": "OLUMSUZ",
+        "severity": 2,
+        "confidence": 85,
+        "summary": "Borsa İstanbul, tedbir yönetimi kapsamında dört hissede açığa satış ve kredili işlem yasağı uyguladı.",
+        "source_count": 1,
+        "first_seen": "2026-12-15T18:48:08+03:00",
+        "trusted": false,
+        "evidence": [
+          {
+            "title": "Borsa İstanbul duyurdu: 4 hisseye açığa satış ve kredili işlem yasağı",
+            "source": "cnbce.com",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNDRwQkJjNlo4N2Nlc29SWnZkNXJsQnUwVkloby0wNmpvZHd2emhXbmU4OEhXRk5iRkRlN3k5Yld1WVB4VGZ5YkVjSjlscnRpb3A0MDktS3BwVmt5MTVlU0dQQU0tSWpKQTNoX1ZMYmZIQ1VtSkl2TmUtdnhFUGdwa0xhRktqd1gwQ3JtSHlPV0FCYllBRS1yeGVXN1JKMXVtakk2NHRn?oc=5",
+            "published": "2026-12-15T18:48:08+03:00",
+            "tier": "T2"
+          }
+        ],
+        "origin": "llm"
       }
     ],
-    "summary": "TCMB rezervlerinde 4,2 milyar dolarlık artış hesaplandı."
+    "summary": "TCMB toplam rezervlerinde üst üste ikinci haftada da yükseliş hesaplandı."
   },
   "gemini": {
     "tarih": "2026-12-08",
