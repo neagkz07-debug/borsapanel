@@ -6,7 +6,7 @@
     "ozet_gun": "2026-12-16"
   },
   "son_calisma": {
-    "zaman": "2026-12-16T20:59:41+03:00",
+    "zaman": "2026-12-16T22:32:31+03:00",
     "mod": "close",
     "durum": "TAMAM",
     "kuru": false,
@@ -21,13 +21,13 @@
     "veri_bayat": false,
     "haber_ok": true,
     "yapay_zeka_ok": true,
-    "son_basarili": "2026-12-16T20:59:41+03:00"
+    "son_basarili": "2026-12-16T22:32:31+03:00"
   },
-  "haber_zamani": "2026-12-16T20:59:41+03:00",
+  "haber_zamani": "2026-12-16T22:32:31+03:00",
   "llm_ok": true,
   "pozisyon_durum": {},
   "cooldowns": {},
-  "guncelleme": "2026-12-16T20:59:41+03:00",
+  "guncelleme": "2026-12-16T22:32:31+03:00",
   "rejim": {
     "label": "RISK_OFF",
     "index": "XU030.IS",
@@ -68,11 +68,11 @@
       "risk_flag": false,
       "events": [
         {
-          "event_type": "MAKRO_SEKTOR",
+          "event_type": "DIGER",
           "direction": "OLUMSUZ",
           "severity": 2,
-          "confidence": 60,
-          "summary": "S&P'nin şirketlere yönelik 2027 uyarısı haberi yer aldı.",
+          "confidence": 70,
+          "summary": "S&P, Anadolu Efes'in de aralarında bulunduğu borsa devleri için 2027 uyarısı yayımladı.",
           "source_count": 1,
           "first_seen": "2026-12-15T14:36:24+03:00",
           "trusted": false,
@@ -90,7 +90,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": true,
-      "summary": "S&P tarafından 2027 vadeli uyarı yapıldığına dair basında çıkan haberler.",
+      "summary": "S&P tarafından 2027 yılına ilişkin risk uyarısı yapılması.",
       "confidence": null
     },
     "ASELS": {
@@ -99,39 +99,33 @@
       "events": [
         {
           "event_type": "DIGER",
-          "direction": "BELIRSIZ",
-          "severity": 2,
-          "confidence": 65,
-          "summary": "Ak Yatırım ve TEB üzerinden kurumsal hisse satışları bildirildi.",
-          "source_count": 1,
-          "first_seen": "2026-12-15T22:40:15+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Aselsan (ASELS) Hisselerinde Kurumsal Satışlar: Ak Yatırım Ve TEB",
-              "source": "finanshatti.com",
-              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcTNDVGl0T1htOFEtdlVZTmJKZHVqemFXbzA5QjQwYXRBclI0TFZOWkJ2R3YxVG9XdnRYSTdud0JOM1dTOVd2WTQ4azFvbk9GU09mRXh0c09ZVU1sWFhuejd1aHZhS01MZmE5cmxKYkU0RnlEWXNJNExXVFVWX21pZzZCMVBpMllpcV9USG1hdmtZU1pBZjVZ?oc=5",
-              "published": "2026-12-15T22:40:15+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        },
-        {
-          "event_type": "KAR_BILANCO",
           "direction": "OLUMLU",
           "severity": 2,
-          "confidence": 75,
-          "summary": "Güçlü bilanço sonuçlarının piyasa değerine olumlu yansıdığı belirtildi.",
-          "source_count": 1,
-          "first_seen": "2026-12-16T07:13:48+03:00",
+          "confidence": 80,
+          "summary": "Aselsan'ın piyasa değeri Koç Holding'i 3'e, Sabancı Holding'i 10'a katlayarak rekor seviyeye ulaştı.",
+          "source_count": 3,
+          "first_seen": "2026-12-16T07:53:00+03:00",
           "trusted": false,
           "evidence": [
             {
-              "title": "Güçlü bilanço Aselsan’ı zirveye taşıdı: Holding devlerini geride bıraktı",
-              "source": "ekonomimanset.com.tr",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY2FhTUluVFdpdlFpdkVNQ0k1WUg1TDZWdmx2U2JtY3B0aTVPbUVidEZrTXlNUkdkTDNvNUJkY2w4NVkwdllZSmNkdl9BcUJUc1dRRktFc0pFd3VuN3FfRzFwMWcyNVUyczNJNkVhem5GbFcxaXY5dDhMbHlkU1F1UUFwYUl4aTh4M29MZWZEM3pYbk1XZ0FwNmQzVnh1aGZNcmkyS3dpcw?oc=5",
-              "published": "2026-12-16T07:13:48+03:00",
+              "title": "Aselsan'ın piyasa değeri Koç'un 3, Sabancı'nın 10 katı oldu",
+              "source": "egealternatif.com",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWkRKckg3NWFNZXlfREZ3RTBHdjFXREV2ajZ0Wi1MV3o2NWJJT1R5dkdERFVOT1Z4YVpvM0ZOYWR6eTh3U3lrZW5SeHRiOFJCQlFqZldueVRWczJ2RnpkUlV1aE0wNEh2a0dWY2FyUEFrZGhWRW9uQmhKUEctSnhxM2tfby1WLVhvUUx3amlweGktcVRSdjNZNzJzeGhqelJrdjk1cw?oc=5",
+              "published": "2026-12-16T07:53:00+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Aselsan borsada devleri geride bıraktı! Koç Holding'i 3'e, Sabancı'yı 10'a katladı",
+              "source": "turkiyedeisdunyasi.com",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWkZza1hqdms4NnVyWGNGQkF2clVCejNQNGM2TFp5TzN1bTd0LVpGWW44eHlyMFRHWE1xNVQ1cmpIWk5FMXRTWFBBVWlwTHFhbW8xR3p4OEZtVG8ydE9jNWNWbVFWYUNKSkV0ZVdYeFprd1Y3N1ZabVdtMHZrMUdqUF82b3BhaW9vZ3lRUFFOLTJQQ2NqbEk4WGwxWDFnYko0VFVvbFdhcnloSXFGZVl2LWlEWWNLVnhLUXdGbQ?oc=5",
+              "published": "2026-12-16T09:49:22+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Aselsan, Koç'u 3'e Sabancı'yı 10'a katladı",
+              "source": "memurlar.net",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQUNCeFhlbnBhMnlYdE5rQmkwUXRpbk8xcXludzRsYk5NZmNxUTVNVlAxaVBiZlY1VVVVR09qUDFMWGRJaW10YWN0dzBHSy14QkZoRVZJaXU0UlIwcktCMFluQk1iRTN5Sm80RC1LNkt1UjJibXh1Q1ZHN2pGVFFBcG5hUjI5T3pucy0tSUY4V1g5Q3FULWfSAZYBQVVfeXFMTUFDQnhYZW5wYTJ5WHROa0JpMFF0aW5PMXF5bnc0bGJOTWZjcVE1TVZQMWlQYmZWNVVVVUdPalAxTFhkSWltdGFjdHcwR0steEJGaEVWSWl1NFJSMHJLQjBZbkJNYkUzeUpvNEQtSzZLdVIyYm14dUNWRzdqRlRRQXBuYVIyOU96bnMtLUlGOFdYOUNxVC1n?oc=5",
+              "published": "2026-12-16T14:37:00+03:00",
               "tier": "T3"
             }
           ],
@@ -140,7 +134,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "Ak Yatırım ve TEB üzerinden kurumsal hisse satışları bildirildi.",
+      "summary": "Aselsan'ın piyasa değeri Koç Holding'i 3'e, Sabancı Holding'i 10'a katlayarak rekor seviyeye ulaştı.",
       "confidence": null
     },
     "ENKAI": {
@@ -152,7 +146,7 @@
           "direction": "OLUMLU",
           "severity": 2,
           "confidence": 85,
-          "summary": "Mehmet Sinan Tara şirket hisselerinde alım gerçekleştirdiğini açıkladı.",
+          "summary": "Mehmet Sinan Tara, Enka İnşaat paylarında alım gerçekleştirdiğini bildirdi.",
           "source_count": 2,
           "first_seen": "2026-12-16T09:13:08+03:00",
           "trusted": false,
@@ -177,7 +171,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "Mehmet Sinan Tara şirket hisselerinde alım gerçekleştirdiğini açıkladı.",
+      "summary": "Mehmet Sinan Tara, Enka İnşaat paylarında alım gerçekleştirdiğini bildirdi.",
       "confidence": null
     },
     "GARAN": {
@@ -185,7 +179,7 @@
       "risk_flag": false,
       "events": [
         {
-          "event_type": "DIGER",
+          "event_type": "YONETIM_ORTAKLIK",
           "direction": "OLUMLU",
           "severity": 2,
           "confidence": 85,
@@ -215,12 +209,12 @@
       "risk_flag": false,
       "events": [
         {
-          "event_type": "DIGER",
+          "event_type": "YONETIM_ORTAKLIK",
           "direction": "OLUMLU",
           "severity": 2,
           "confidence": 75,
-          "summary": "Bank of America'nın THY paylarında alım yaparak payını artırdığı bildirildi.",
-          "source_count": 2,
+          "summary": "Bank of America, Türk Hava Yolları hisselerinde payını artırdı.",
+          "source_count": 1,
           "first_seen": "2026-12-16T09:23:40+03:00",
           "trusted": false,
           "evidence": [
@@ -230,12 +224,49 @@
               "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wQTQ2UkJyUTFvbHc4NHp4QXVqREs1YXU0eFF6c1hySFZrUjA3SS1yZGdiNTN6aTNIRWdTM0lETXFQTjB4S21nWDkxNzhQV3lrVDkxbDk2SGZjMDN5MU1ZQjdIT29KMzlWTXZDRg?oc=5",
               "published": "2026-12-16T09:23:40+03:00",
               "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": false,
+      "summary": "Bank of America, Türk Hava Yolları hisselerinde payını artırdı.",
+      "confidence": null
+    },
+    "TOASO": {
+      "sentiment": "NOTR",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "DIGER",
+          "direction": "OLUMLU",
+          "severity": 2,
+          "confidence": 80,
+          "summary": "HSBC, Tofaş hissesi için hedef fiyatını 70 TL artırarak yukarı yönlü revize etti.",
+          "source_count": 3,
+          "first_seen": "2026-12-16T14:45:39+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "HSBC, Tofaş Otomobil (TOASO) hisseleri için yeni hedef fiyatını açıkladı",
+              "source": "rotaborsa.com",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT0hvYWwybDVMT2VCUEtrSkF6VmxzOF9qN0U0WVdwYVFLdmt4WE92LThMLS1HT1FVMTZBX0RzemdESHJ6VDVFRlJqaGY5cnlRMGNYMk9HbDk1Z0tQcE1fLWxvYzNVd3hMMHNXLUVueDdBR1NZQ3VadDRZYzV4VnFzajU2eTlzczdjeHlnem1wQzR5SlpQUzFwMFNB?oc=5",
+              "published": "2026-12-16T14:45:39+03:00",
+              "tier": "T3"
             },
             {
-              "title": "Bank of America'dan Türk Hava Yolları hisselerinde dev alım",
+              "title": "Yabancı banka Tofaş hisselerinde fiyatı yukarı çekti",
               "source": "hisse.net",
-              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUHRvemNtTl9Vb1lxMXFZWjN3NVhXRnAxeFVSYzJ6U3ZubVBUSHR2cy0tYzBMS01kN3phZ1FFcW1FZlJKTnlubUxyMGQ4RS1Qa3lBY29UZzltWDJfUlR5ck9EZ29xS21rVXhWek9aUEtuWVZUZTRPUy1EeTNUTktweFUtMzljUF9rYlFtYmgtQmdXaUt4NkJZck5n0gGfAUFVX3lxTE9DcGlodDVicG1iSkdxSFpDbjItVHFZdlBveC1IV1B2d3VxaGFnT3hLenNtQ2Q5c09nRkVGZzEySENjM1RibVh1TGxCY1hmenFVX2tZLTlmbHNQOVZhUDhPQTlMT0dlTTd3VWQxUEZnY1RNbmpjOXkxQjJhNW9RSmRvLXZwZ0dFN0VLOUVYeFE5MjBKd3k5OGRHYmhKUlhCWQ?oc=5",
-              "published": "2026-12-16T09:29:09+03:00",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQREhfZ192dGRxUkNsNlRHX01ZVjJNb0llTVNhc3ZBaFdTQVZMeER5SjdVTm9ITl9YcEV2eDVRMjVQWGJJTl81NTVJdFg5OG5jYzhmdXNBNnRaaGo1aDQ1bTJzYnpqYzU3RWNIc2ZkQldGN1UyaTY3bjJScEpqZktydS1Fd0U5cVFpSUJfYW8xZUPSAZYBQVVfeXFMTU52cjNyN2N3MllXYS1CYkZBdXRVczhDdGowY05qOUtvVktWN1VIR2ZnajQ2alVyX09JR2tjM1AzZ2lxbE5BSFVnZHQ3bkUyVGQ1VU1EbFF2dnhqempGWjNfMURPWGI5WDJiVVltUm84VWI1bzBzajV4NWlDWTh1cy1fZVZUUXdEcnJPcC1UXzNORHBwRWVR?oc=5",
+              "published": "2026-12-16T15:10:26+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "HSBC'den Tofaş Hissesi İçin 70 Liralık Hedef Fiyat Artışı",
+              "source": "paraninyonu.com.tr",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX2dPb1Vnc2hreGVWdmNUQlVRd2daNnhsV2huOU5QSGxQODctTVhJSjI3VzNhWkw4RGpEY2p4V0VOdUczSGpTdXBlLWNiTUVlZnJkeEtWRDZBZkhjYWpvNGh6X2JheGlLd2R2Z04yMk1vUTZnRmZIZHBTUTlwZlYwd3lyazU5UVhSQWh5ZmtGQ2wyY2JodV9KVFdfOGI?oc=5",
+              "published": "2026-12-16T18:35:00+03:00",
               "tier": "T3"
             }
           ],
@@ -244,7 +275,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "Bank of America'nın THY paylarında alım yaparak payını artırdığı bildirildi.",
+      "summary": "HSBC, Tofaş hissesi için hedef fiyatını 70 TL artırarak yukarı yönlü revize etti.",
       "confidence": null
     },
     "TTKOM": {
@@ -252,11 +283,11 @@
       "risk_flag": false,
       "events": [
         {
-          "event_type": "KREDI_BORC",
+          "event_type": "DIGER",
           "direction": "BELIRSIZ",
           "severity": 2,
           "confidence": 70,
-          "summary": "Türk Telekom için kredi derecelendirme raporu açıklandı.",
+          "summary": "Türk Telekom'un kurumsal derecelendirme raporu açıklandı.",
           "source_count": 1,
           "first_seen": "2026-12-16T11:21:49+03:00",
           "trusted": false,
@@ -274,7 +305,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "Türk Telekom için kredi derecelendirme raporu açıklandı.",
+      "summary": "Türk Telekom'un kurumsal derecelendirme raporu açıklandı.",
       "confidence": null
     },
     "TUPRS": {
@@ -283,10 +314,10 @@
       "events": [
         {
           "event_type": "MAKRO_SEKTOR",
-          "direction": "OLUMLU",
+          "direction": "BELIRSIZ",
           "severity": 2,
           "confidence": 70,
-          "summary": "Akaryakıtta ÖTV düzenlemesinin pompa fiyatını değiştirmeden uygulanması hisseyi destekledi.",
+          "summary": "Akaryakıtta ÖTV artışı pompa fiyatına yansıtılmadan gerçekleşti, hisse primlendi.",
           "source_count": 1,
           "first_seen": "2026-12-16T14:26:37+03:00",
           "trusted": false,
@@ -304,7 +335,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "Akaryakıtta ÖTV düzenlemesinin pompa fiyatını değiştirmeden uygulanması hisseyi destekledi.",
+      "summary": "Akaryakıtta ÖTV artışı pompa fiyatına yansıtılmadan gerçekleşti, hisse primlendi.",
       "confidence": null
     }
   },
@@ -314,18 +345,18 @@
         "event_type": "MAKRO_SEKTOR",
         "direction": "BELIRSIZ",
         "severity": 3,
-        "confidence": 90,
-        "summary": "TCMB, kredi büyümesine dayalı zorunlu karşılık düzenlemesini uzattı.",
+        "confidence": 85,
+        "summary": "TCMB, kredi ve KMH limit büyümesine dayalı zorunlu karşılık uygulamasının süresini uzattı.",
         "source_count": 1,
-        "first_seen": "2026-12-16T00:40:26+03:00",
-        "trusted": true,
+        "first_seen": "2026-12-16T01:46:18+03:00",
+        "trusted": false,
         "evidence": [
           {
-            "title": "TCMB, kredi büyümesine bağlı zorunlu karşılık uygulamalarını uzattı",
-            "source": "bloomberght.com",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS080T1QxZTRmNlFwQW9qeDhRbWpyaVF1aTNBOWVfX2N4OGkxQlNPVzl6SkVDZHl6eFNISzRCcjl1V0xtQTRxRTZ6N19pbVBkR2MwMERvcnAzVklOSUZoQ3VTUVhtZEwyOW9PRklQRlBUNkMtV1BKUXZLbU9WWXc1M01SSTd5S1RaaV9DNkVERWZfd1NrWXV1UjRBMUpzMUpLeDRldQ?oc=5",
-            "published": "2026-12-16T00:40:26+03:00",
-            "tier": "T1"
+            "title": "TCMB, kredi ve KMH limit büyümesine dayalı zorunlu karşılık uygulamalarının süresini uzattı",
+            "source": "hurriyet.com.tr",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeGdMRENaVTJEXzA5MXp0SlZYQUthY213bm1kdGI5SzA3NGdmMHZZOE9hZGZHYkl1U2VuVkdkT19pejQ1eXdRTDVDNXJaMGM2NHk4RzllUkFyd18zVjNTMnoxMm1xMVdHOVZOTnF6MDZZV1VQU1NNYnNKMWlaNDlkeW9wQ1JaSmVoMk9aZlY4N3Z3ckZTSThfdGxSZzRUYmhhT0VSeER6OEp4d05tVEdqVEtpeTRFTlBVREU4UXhRbGFwUDdnbWd2R2Voa2xlTnM?oc=5",
+            "published": "2026-12-16T01:46:18+03:00",
+            "tier": "T2"
           }
         ],
         "origin": "llm"
@@ -334,8 +365,8 @@
         "event_type": "MAKRO_SEKTOR",
         "direction": "BELIRSIZ",
         "severity": 2,
-        "confidence": 85,
-        "summary": "TCMB Başkanı Karahan, Türkiye Bankalar Birliği yönetimiyle toplantı gerçekleştirdi.",
+        "confidence": 80,
+        "summary": "TCMB Başkanı Karahan, TBB Yönetim Kurulu ve banka yöneticileriyle bir araya geldi.",
         "source_count": 3,
         "first_seen": "2026-12-16T14:58:21+03:00",
         "trusted": true,
@@ -365,11 +396,11 @@
         "origin": "llm"
       }
     ],
-    "summary": "TCMB, kredi büyümesine dayalı zorunlu karşılık düzenlemesini uzattı."
+    "summary": "TCMB, kredi ve KMH limit büyümesine dayalı zorunlu karşılık uygulamasının süresini uzattı."
   },
   "gemini": {
     "tarih": "2026-12-16",
-    "grounding": 1
+    "grounding": 2
   },
   "makro": [
     "17 Aralık: PPK toplantı özeti",
