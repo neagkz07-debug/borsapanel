@@ -6,33 +6,35 @@
     "ozet_gun": "2026-12-08"
   },
   "son_calisma": {
-    "zaman": "2026-12-15T09:53:42+03:00",
+    "zaman": "2026-12-16T05:58:06+03:00",
     "mod": "open",
     "durum": "TAMAM",
     "kuru": false,
-    "uyarilar": [],
+    "uyarilar": [
+      "Veri güncel değil (son bar 2026-12-14, beklenen 2026-12-15)."
+    ],
     "son_bar": "2026-12-14"
   },
   "saglik": {
     "ardisik_hata": 0,
     "veri_eksik": [],
-    "veri_bayat": false,
+    "veri_bayat": true,
     "haber_ok": true,
     "yapay_zeka_ok": true,
-    "son_basarili": "2026-12-15T09:53:42+03:00"
+    "son_basarili": "2026-12-16T05:58:06+03:00"
   },
-  "haber_zamani": "2026-12-15T09:53:42+03:00",
+  "haber_zamani": "2026-12-16T05:58:06+03:00",
   "llm_ok": true,
   "pozisyon_durum": {},
   "cooldowns": {},
-  "guncelleme": "2026-12-15T09:53:42+03:00",
+  "guncelleme": "2026-12-16T05:58:06+03:00",
   "rejim": {
     "label": "RISK_OFF",
     "index": "XU030.IS",
     "close": 13708.7,
     "sma20": 13805.02,
     "sma50": 14241.41,
-    "usdtry_1d_pct": 0.1,
+    "usdtry_1d_pct": 0.22,
     "fx_shock": false,
     "available": true
   },
@@ -44,73 +46,13 @@
     "events": [
       {
         "event_type": "MAKRO_SEKTOR",
-        "direction": "BELIRSIZ",
-        "severity": 2,
-        "confidence": 75,
-        "summary": "17 kurum TCMB için faiz indirim zamanlamasına dair beklentilerini paylaştı.",
-        "source_count": 1,
-        "first_seen": "2026-12-13T12:54:00+03:00",
-        "trusted": true,
-        "evidence": [
-          {
-            "title": "17 kurumdan TCMB için faiz öngörüsü: İndirimler ne zaman başlayacak?",
-            "source": "ekonomim.com",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWnRfWkV1WHl3MVBPYnliYnFZOU9LNUQzNmdjd3JNeDNUVU1BX3RLMTl1c0g4TmJ6RzViSmYwTWRiempYYi1hYV9vcF9jMW1oRHB6ZGxvWE5UbEZVeDJIemNwQjBtQzJRQzZKMER0YzltVkttS3dPRHF1YjN5WE03VnB3dkp2M0pJQzRQcmY5OGZESnlidHg5ekVlRkRSRDdjb0hfcVl5UFBRdnA3RGtTTDJXWQ?oc=5",
-            "published": "2026-12-13T12:54:00+03:00",
-            "tier": "T1"
-          }
-        ],
-        "origin": "llm"
-      },
-      {
-        "event_type": "DIGER",
-        "direction": "OLUMSUZ",
-        "severity": 3,
-        "confidence": 90,
-        "summary": "Borsa İstanbul tarafından 12 hisse senedine bir ay süreyle işlem kısıtlaması ve tedbir uygulandı.",
-        "source_count": 1,
-        "first_seen": "2026-12-13T13:19:56+03:00",
-        "trusted": false,
-        "evidence": [
-          {
-            "title": "Borsa İstanbul duyurdu: 12 hisseye tedbir geldi! Bir ay boyunca işlem kısıtlaması",
-            "source": "cnbce.com",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPN3hmWGJtWkVMUEFMd29faTdvU3V3cVdhaHlNS3FmOGdWYWhucm1qbjRKa2hDcDlpcjhtM1JCLUhsaFJfM1o2VTM5eEFzMUtsTGk5ZG54NDFCUXJWaFpMZXlzM2xTaklpYXdOU1paSThLOW9kSWo3T1dMWGkxaGJwaXF3SERwTkJSNjdYS19BQjB5Z3dxYzd3dHBzTmFXYVdJenA0SVZfaFFKcjFudXpOS25HcWs?oc=5",
-            "published": "2026-12-13T13:19:56+03:00",
-            "tier": "T2"
-          }
-        ],
-        "origin": "llm"
-      },
-      {
-        "event_type": "MAKRO_SEKTOR",
-        "direction": "OLUMSUZ",
-        "severity": 2,
-        "confidence": 65,
-        "summary": "Eski TCMB Başkanı Törüner döviz rezervlerinde ilerleyen dönemde sıkıntı yaşanabileceği uyarısında bulundu.",
-        "source_count": 1,
-        "first_seen": "2026-12-13T19:55:00+03:00",
-        "trusted": true,
-        "evidence": [
-          {
-            "title": "Eski TCMB Başkanı Yaman Törüner: Döviz rezervlerinde sıkıntıyla karşılaşabiliriz",
-            "source": "ekonomim.com",
-            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWHh4Rzd3d2owMlozUVM0ei1LY21QRERxbGhSSUdCSTZseU5wWTlwc0w4QUdyVFAwTWJJRTJfTEhaM3VpSm5OV2J2Ni1YaUt3Rl9nQURjX0tvZC1LZ1Vxb091ODFxYnFVOU9SX01FcENjV1dUbXJ3QWVaTEFQeE5IeTdkN3BZZXcxOGtEQTB1RjB2TV91d0Q2N19vLUNjdFhCWXdUS2sxRmY2MEY4Rm16cWdrSl9OelFMT3d1VlNBLWNHbG5R?oc=5",
-            "published": "2026-12-13T19:55:00+03:00",
-            "tier": "T1"
-          }
-        ],
-        "origin": "llm"
-      },
-      {
-        "event_type": "MAKRO_SEKTOR",
         "direction": "OLUMLU",
-        "severity": 3,
+        "severity": 2,
         "confidence": 85,
-        "summary": "TCMB rezervlerinde 4,2 milyar dolarlık artışla toparlanma ve son bir ayın zirvesi bekleniyor.",
-        "source_count": 2,
+        "summary": "TCMB rezervlerinde 4,2 milyar dolarlık artış hesaplandı.",
+        "source_count": 1,
         "first_seen": "2026-12-14T15:08:13+03:00",
-        "trusted": true,
+        "trusted": false,
         "evidence": [
           {
             "title": "Merkez Bankası rezervlerinde 4,2 milyar dolar yükseliş hesaplandı",
@@ -118,33 +60,6 @@
             "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObVhseFI1aFRrT0lpT2Qydm42cV9FNTVUMGp1dUpZWjVWZ1pzQlRQUVNYQU9DOWR6VXROenNINUhhQ1RvMFhqaWNCaHNUcW9RV2hndTk3S3VORzg1RU9nd1lSVWlBcjByRDJ6OExpM3BTOS1kdHJBc3Rnd1FPeWFIdS1RS2YxcFlRY0RwU2wyMHQtaUZiNXIxbnZDalA5MmlZandrR252eGRyMldOeVJSVWFn0gG6AUFVX3lxTE1mYTZvdklqYVpRdk9aMC10OHJCQV9rZkpSM2tMeFZNeHA0djZRczNteF9zb0lDR055R1BadkdZLUtONGNzWUZrZGw2Mm0zUVNjd2wwc2MxN2k5akVXQUNBUGRpOVB2SmJUcFB0VFg3WFlvdjNaeGNsN1NtN3pReTdMdkJWVzB6aXlBbFM2Uk5QOVBrSjJreDdZeHRMTzlDczNkbkxjUll6aUNKdHZHLUpMYVZBaHlzb2NCZw?oc=5",
             "published": "2026-12-14T15:08:13+03:00",
             "tier": "T3"
-          },
-          {
-            "title": "TCMB rezervlerinde toparlanma sinyali: Son bir ayın zirvesi bekleniyor",
-            "source": "ekonomim.com",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbGlfa3k2VlpRN0xXbTU0WW5fbDAzcENYNTR6WF9WbktFTzl4bFFVYU12QmpNWnctRFlIUDNGM3lzdFVuUWRraHo3cnVvYWZpWFpoSEtxRFV3THpLbnozaFBSQ0RHaFlfcFQ2RUNLZDhZT3ZKYnFWQUQzSVdTWUZhNy1BNHlTcjlVZkVrLVhWcDcwZzRHR0tRa3A1WWhuVE9sMU05UVpMYk9WYVRUUURsX2RzMkxBenM?oc=5",
-            "published": "2026-12-14T15:14:00+03:00",
-            "tier": "T1"
-          }
-        ],
-        "origin": "llm"
-      },
-      {
-        "event_type": "KREDI_BORC",
-        "direction": "OLUMSUZ",
-        "severity": 3,
-        "confidence": 95,
-        "summary": "Borsa İstanbul, Fair Finansman'ın 8 borçlanma aracını Gözaltı Pazarı'na aldı, 5'ini kottan çıkardı.",
-        "source_count": 1,
-        "first_seen": "2026-12-14T18:09:07+03:00",
-        "trusted": false,
-        "evidence": [
-          {
-            "title": "Borsa İstanbul'dan Fair Finansman kararı: 8 borçlanma aracı Gözaltı Pazarı'na alındı, 5'i kottan çıkarıldı",
-            "source": "foreks.com",
-            "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPejd3aExzM2ZDOEdjSmhkcUUxWDFZcUItZEJHM29pLWJjS0RhdkhEdmdpaTM4a19GcUtFNkM5OHV6VWZXTU00bmZnd1Z6dUsyeEdtWW1hdDFYRkhfbUlLOEdiLTF4eU12SDVpRllXN1dyUEdMNEYxdEVQSFRKVlNWNHJ2R3l4aWlNNXFfRHJTYWJmaDhqUnhRcThQam5LU242QlppWFBBTGdyUGpVeHUzVDE4ZmV3cEMxdmo3aVQzYnpTRzNzbmJtdFk1SmtnZ1lyQ1NocHVrdG1ON0lRekJ4UGFKMUNxZzJ2UzdyU2VDdk0wam1Xc1k4RlR1eHZVZWZIQlpmOE56NFZZNmFTNHVRbUFEUQ?oc=5",
-            "published": "2026-12-14T18:09:07+03:00",
-            "tier": "T2"
           }
         ],
         "origin": "llm"
@@ -153,8 +68,8 @@
         "event_type": "MAKRO_SEKTOR",
         "direction": "OLUMSUZ",
         "severity": 3,
-        "confidence": 85,
-        "summary": "Fitch Türkiye büyüme tahminini %2,5'e düşürdü; TCMB sıkı duruşunu koruyor.",
+        "confidence": 80,
+        "summary": "Fitch, Türkiye için ekonomik büyüme tahminini yüzde 2,5 seviyesine düşürdü.",
         "source_count": 1,
         "first_seen": "2026-12-14T20:24:31+03:00",
         "trusted": false,
@@ -168,9 +83,70 @@
           }
         ],
         "origin": "llm"
+      },
+      {
+        "event_type": "DIGER",
+        "direction": "OLUMSUZ",
+        "severity": 2,
+        "confidence": 80,
+        "summary": "Borsa İstanbul tarafından 4 hisseye kredili işlem ve açığa satış yasağı tedbiri getirildi.",
+        "source_count": 2,
+        "first_seen": "2026-12-15T18:48:08+03:00",
+        "trusted": false,
+        "evidence": [
+          {
+            "title": "Borsa İstanbul duyurdu: 4 hisseye açığa satış ve kredili işlem yasağı",
+            "source": "cnbce.com",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNDRwQkJjNlo4N2Nlc29SWnZkNXJsQnUwVkloby0wNmpvZHd2emhXbmU4OEhXRk5iRkRlN3k5Yld1WVB4VGZ5YkVjSjlscnRpb3A0MDktS3BwVmt5MTVlU0dQQU0tSWpKQTNoX1ZMYmZIQ1VtSkl2TmUtdnhFUGdwa0xhRktqd1gwQ3JtSHlPV0FCYllBRS1yeGVXN1JKMXVtakk2NHRn?oc=5",
+            "published": "2026-12-15T18:48:08+03:00",
+            "tier": "T2"
+          },
+          {
+            "title": "Borsa İstanbul'dan dört hisseye bir ay süreyle tedbir",
+            "source": "ekoturk.com",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc1E2d3NDcWFXOTZDek9Yb2xhTDZkWmRyZ1hzNl9uVnB5am1yaE93Zy1DLS1NSXYyMWx3b3dUZmo0aTJ1OElsUVpqS2Jwbko3N1YtZ2RpWkdmVUphaXBXNzVPcXhITzV1ZG00SG5GRDFJVW5vbnNCSHh0ZGxmWXY0dWt2cVBPMU5WNkE?oc=5",
+            "published": "2026-12-16T00:13:10+03:00",
+            "tier": "T3"
+          }
+        ],
+        "origin": "llm"
+      },
+      {
+        "event_type": "MAKRO_SEKTOR",
+        "direction": "BELIRSIZ",
+        "severity": 3,
+        "confidence": 85,
+        "summary": "TCMB, kredi ve KMH büyümesine bağlı zorunlu karşılık uygulamalarını 2028 yılına kadar uzattı.",
+        "source_count": 3,
+        "first_seen": "2026-12-16T00:40:26+03:00",
+        "trusted": true,
+        "evidence": [
+          {
+            "title": "TCMB, kredi büyümesine bağlı zorunlu karşılık uygulamalarını uzattı",
+            "source": "bloomberght.com",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS080T1QxZTRmNlFwQW9qeDhRbWpyaVF1aTNBOWVfX2N4OGkxQlNPVzl6SkVDZHl6eFNISzRCcjl1V0xtQTRxRTZ6N19pbVBkR2MwMERvcnAzVklOSUZoQ3VTUVhtZEwyOW9PRklQRlBUNkMtV1BKUXZLbU9WWXc1M01SSTd5S1RaaV9DNkVERWZfd1NrWXV1UjRBMUpzMUpLeDRldQ?oc=5",
+            "published": "2026-12-16T00:40:26+03:00",
+            "tier": "T1"
+          },
+          {
+            "title": "TCMB, kredi ve KMH büyümesine bağlı zorunlu karşılık uygulamalarını 2028'e uzattı",
+            "source": "foreks.com",
+            "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbEsySER2c1BVVkdHZk5uLTJpcklxQTFBYzFjaGYzcnpSSko5cEFFeDNVQ0hTSDNiSW54cFpuYmRXcl9SSkRINlpRQmxpZEhWcHZZUldxMzFfU3JXSVBwRTE0Nll0OHdSa21XN0hXMUxiV2hfNUxOT2lkTnV6TWFsZjh2NjVRVTlzN2NDdV9KLWpvWDBHdzZYMXpyVHhDVkxDRnFUaks5MTNTWlYteFhlRzhZdW1KYWpJWDBwVDd2SVJPYVpCR2tvbzNBZXRZczFjak11Vi1mZFByOXBmM0xrRE1raGJzZzlmUHY4Vy1FTGZFTDQ?oc=5",
+            "published": "2026-12-16T01:04:36+03:00",
+            "tier": "T2"
+          },
+          {
+            "title": "TCMB, zorunlu karşılık uygulamasının süresini uzattı",
+            "source": "haberturk.com",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWGl3Zl8wWWxleHdvdDJpMlI4a0xNSkdtUEx2NUdQbGpvQ2l3eWtoWVZyTm5KMGVQLVM4UkJKa2RxaEtyUktPNkYtVGdDckNhTVp1WmlxbXFjLWlOUmZGejREN19Fb2Z3eTgwWm5EUDMtamJhSUtJUnZKZjNVQ1R1OGp6bERnOXdBbFZ4WmIzTWFMcjhwY3RFWQ?oc=5",
+            "published": "2026-12-16T01:24:11+03:00",
+            "tier": "T2"
+          }
+        ],
+        "origin": "llm"
       }
     ],
-    "summary": "17 kurum TCMB için faiz indirim zamanlamasına dair beklentilerini paylaştı."
+    "summary": "TCMB rezervlerinde 4,2 milyar dolarlık artış hesaplandı."
   },
   "gemini": {
     "tarih": "2026-12-08",
