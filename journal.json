@@ -454,7 +454,12 @@
       "veto": "REJIM",
       "sonuc": {
         "durum": "BEKLIYOR",
-        "gun_sayisi": 0
+        "gun_sayisi": 1,
+        "giris_acilis": 327.5,
+        "g1": 1.07,
+        "max_lehte": 1.76,
+        "max_aleyhte": -0.31,
+        "first_hit": "YOK"
       }
     }
   ]
