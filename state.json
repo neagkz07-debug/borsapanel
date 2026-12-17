@@ -6,7 +6,7 @@
     "ozet_gun": "2026-12-17"
   },
   "son_calisma": {
-    "zaman": "2026-12-17T18:55:41+03:00",
+    "zaman": "2026-12-17T22:46:00+03:00",
     "mod": "close",
     "durum": "TAMAM",
     "kuru": false,
@@ -19,20 +19,20 @@
     "veri_bayat": false,
     "haber_ok": true,
     "yapay_zeka_ok": true,
-    "son_basarili": "2026-12-17T18:55:41+03:00"
+    "son_basarili": "2026-12-17T22:46:00+03:00"
   },
-  "haber_zamani": "2026-12-17T18:55:41+03:00",
+  "haber_zamani": "2026-12-17T22:46:00+03:00",
   "llm_ok": true,
   "pozisyon_durum": {},
   "cooldowns": {},
-  "guncelleme": "2026-12-17T18:55:41+03:00",
+  "guncelleme": "2026-12-17T22:46:00+03:00",
   "rejim": {
     "label": "RISK_OFF",
     "index": "XU030.IS",
     "close": 13711.58,
     "sma20": 13683.11,
     "sma50": 14142.14,
-    "usdtry_1d_pct": 0.13,
+    "usdtry_1d_pct": 0.12,
     "fx_shock": false,
     "available": true
   },
@@ -48,8 +48,8 @@
           "event_type": "DIGER",
           "direction": "OLUMLU",
           "severity": 2,
-          "confidence": 80,
-          "summary": "BIST 100 endeksinde yabancı payı en çok artan hisse Akbank oldu.",
+          "confidence": 75,
+          "summary": "BIST 100 genelinde yabancı yatırımcı payı en çok artan hisse Akbank oldu.",
           "source_count": 1,
           "first_seen": "2026-12-17T09:39:00+03:00",
           "trusted": false,
@@ -67,65 +67,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "BIST 100 endeksinde yabancı payı en çok artan hisse Akbank oldu.",
-      "confidence": null
-    },
-    "ASELS": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "DIGER",
-          "direction": "OLUMLU",
-          "severity": 2,
-          "confidence": 85,
-          "summary": "Güçlü bilanço sonrası piyasa değerinde büyük holdingleri geride bırakarak zirveye yerleşti.",
-          "source_count": 5,
-          "first_seen": "2026-12-16T07:13:48+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Güçlü bilanço Aselsan’ı zirveye taşıdı: Holding devlerini geride bıraktı",
-              "source": "ekonomimanset.com.tr",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY2FhTUluVFdpdlFpdkVNQ0k1WUg1TDZWdmx2U2JtY3B0aTVPbUVidEZrTXlNUkdkTDNvNUJkY2w4NVkwdllZSmNkdl9BcUJUc1dRRktFc0pFd3VuN3FfRzFwMWcyNVUyczNJNkVhem5GbFcxaXY5dDhMbHlkU1F1UUFwYUl4aTh4M29MZWZEM3pYbk1XZ0FwNmQzVnh1aGZNcmkyS3dpcw?oc=5",
-              "published": "2026-12-16T07:13:48+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "Aselsan'ın piyasa değeri Koç'un 3, Sabancı'nın 10 katı oldu",
-              "source": "egealternatif.com",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWkRKckg3NWFNZXlfREZ3RTBHdjFXREV2ajZ0Wi1MV3o2NWJJT1R5dkdERFVOT1Z4YVpvM0ZOYWR6eTh3U3lrZW5SeHRiOFJCQlFqZldueVRWczJ2RnpkUlV1aE0wNEh2a0dWY2FyUEFrZGhWRW9uQmhKUEctSnhxM2tfby1WLVhvUUx3amlweGktcVRSdjNZNzJzeGhqelJrdjk1cw?oc=5",
-              "published": "2026-12-16T07:53:00+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "Aselsan borsada devleri geride bıraktı! Koç Holding'i 3'e, Sabancı'yı 10'a katladı",
-              "source": "turkiyedeisdunyasi.com",
-              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWkZza1hqdms4NnVyWGNGQkF2clVCejNQNGM2TFp5TzN1bTd0LVpGWW44eHlyMFRHWE1xNVQ1cmpIWk5FMXRTWFBBVWlwTHFhbW8xR3p4OEZtVG8ydE9jNWNWbVFWYUNKSkV0ZVdYeFprd1Y3N1ZabVdtMHZrMUdqUF82b3BhaW9vZ3lRUFFOLTJQQ2NqbEk4WGwxWDFnYko0VFVvbFdhcnloSXFGZVl2LWlEWWNLVnhLUXdGbQ?oc=5",
-              "published": "2026-12-16T09:49:22+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "Aselsan piyasa değerinde devleri geride bıraktı: Koç Holding'i 3'e, Sabancı'yı 10'a katladı",
-              "source": "anadoluekspres.com.tr",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaEhPR2dQSk4xQ0xyaFFXRXNlS0hZQktqU3J0a3MzWFZCbWR4d3REcEZMZkR4QjJROTFHWkdKb2RQbWpCdW41SjFVTUZ4Mm9xWDdMOUFzWGtPc013MGtEaEpPYzU3OFMyM3VGUVhOZm1zTm43dmhjZElWdEx4M0REdDFwWnFyWlBfaXVyVThlWDFocHc0TE1Jd0tiWkpxX0FkT1IzZGI0dFVfN1Y0d2NxUDBveUJITjItb1ZR?oc=5",
-              "published": "2026-12-17T01:00:05+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "Aselsan, Koç'u 3'e Sabancı'yı 10'a katladı",
-              "source": "memurlar.net",
-              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQUNCeFhlbnBhMnlYdE5rQmkwUXRpbk8xcXludzRsYk5NZmNxUTVNVlAxaVBiZlY1VVVVR09qUDFMWGRJaW10YWN0dzBHSy14QkZoRVZJaXU0UlIwcktCMFluQk1iRTN5Sm80RC1LNkt1UjJibXh1Q1ZHN2pGVFFBcG5hUjI5T3pucy0tSUY4V1g5Q3FULWfSAZYBQVVfeXFMTUFDQnhYZW5wYTJ5WHROa0JpMFF0aW5PMXF5bnc0bGJOTWZjcVE1TVZQMWlQYmZWNVVVVUdPalAxTFhkSWltdGFjdHcwR0steEJGaEVWSWl1NFJSMHJLQjBZbkJNYkUzeUpvNEQtSzZLdVIyYm14dUNWRzdqRlRRQXBuYVIyOU96bnMtLUlGOFdYOUNxVC1n?oc=5",
-              "published": "2026-12-16T14:37:00+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "Güçlü bilanço sonrası piyasa değerinde büyük holdingleri geride bırakarak zirveye yerleşti.",
+      "summary": "BIST 100 genelinde yabancı yatırımcı payı en çok artan hisse Akbank oldu.",
       "confidence": null
     },
     "ASTOR": {
@@ -137,7 +79,7 @@
           "direction": "OLUMSUZ",
           "severity": 2,
           "confidence": 80,
-          "summary": "Astor Enerji için hedef fiyat aşağı yönlü revize edildi.",
+          "summary": "Aracı kurum raporunda Astor Enerji için hedef fiyat aşağı yönlü revize edildi.",
           "source_count": 1,
           "first_seen": "2026-12-17T15:42:52+03:00",
           "trusted": false,
@@ -155,7 +97,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": true,
-      "summary": "Aracı kurum tarafından hedef fiyat düşürüldü.",
+      "summary": "Aracı kurum analizinde hedef fiyatın düşürülmesi satış baskısı riski yaratabilir.",
       "confidence": null
     },
     "ENKAI": {
@@ -167,7 +109,7 @@
           "direction": "OLUMLU",
           "severity": 2,
           "confidence": 90,
-          "summary": "Mehmet Sinan Tara, Enka İnşaat paylarında hisse alımı gerçekleştirdiğini açıkladı.",
+          "summary": "Yönetim Kurulu Başkanı Mehmet Sinan Tara şirket paylarında alım gerçekleştirdi.",
           "source_count": 2,
           "first_seen": "2026-12-16T09:23:51+03:00",
           "trusted": false,
@@ -192,7 +134,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "Mehmet Sinan Tara, Enka İnşaat paylarında hisse alımı gerçekleştirdiğini açıkladı.",
+      "summary": "Yönetim Kurulu Başkanı Mehmet Sinan Tara şirket paylarında alım gerçekleştirdi.",
       "confidence": null
     },
     "GARAN": {
@@ -204,8 +146,8 @@
           "direction": "OLUMLU",
           "severity": 2,
           "confidence": 90,
-          "summary": "Garanti Bankası pay geri alımına ilişkin açıklamada bulundu.",
-          "source_count": 1,
+          "summary": "Garanti Bankası pay geri alım işlemlerine ilişkin detayları açıkladı.",
+          "source_count": 3,
           "first_seen": "2026-12-16T18:56:57+03:00",
           "trusted": false,
           "evidence": [
@@ -215,35 +157,19 @@
               "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1fT2psaS0wX09qNGo4d0NOT2xNVkFhbU1RSHlmZEFTREc3b3hOZzFlY21ncEhZOXQ5ek83dU1ueENDZG9ZVUhBZ0lTWHhabXBXMEV0bWdZLXlsOFRxZ2Y4TW9SX2t1ZXd5bkdudE5JOWJobWM0bWdfcTMwQVA?oc=5",
               "published": "2026-12-16T18:56:57+03:00",
               "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "Garanti Bankası pay geri alımına ilişkin açıklamada bulundu.",
-      "confidence": null
-    },
-    "ISCTR": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "DIGER",
-          "direction": "OLUMSUZ",
-          "severity": 2,
-          "confidence": 75,
-          "summary": "Hisseden 161,6 milyon TL tutarında para çıkışı gerçekleşti.",
-          "source_count": 1,
-          "first_seen": "2026-12-17T15:33:34+03:00",
-          "trusted": false,
-          "evidence": [
+            },
             {
-              "title": "İş Bankası’ndan (ISCTR) 161,6 milyon TL’lik çıkış, YKBNK’de para girişi",
-              "source": "paratic.com",
-              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUXV1TUVnWUU3a0ZiNGl2TlY0LVNmSnBoMXgzQzJJSW9ibm1ZSU9TWGR4T3RLSy1WX1FaNzBZYmhfN19taV82TkxIX213X1JsWm5DWmVRMmE1VXZURVRMeElZVlhLem5YZ2RsRU1RUHpONXhtMExUUWg1OWd6QUFPLTFZdzQ0S1d3TWFqMWJMRQ?oc=5",
-              "published": "2026-12-17T15:33:34+03:00",
+              "title": "Garanti Bankası'ndan (GARAN) geri alım açıklaması",
+              "source": "iscihaber.net",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaW45eF9GaC1QQUFOb0ZvMDE4a0gxN2R4c2lVQ3JuMUt2Q01MNFF6aDlfaVVNb2lZeXhIMlhnY2hVeUVDcUVfb0wtOFh4SWxXZWtfX1NBcEJIZTdwcTUzRTJxemQ0S0pCd0R2LVBUSFJ1RTlaWFhPVFdjVUlVSVdudzBNOUczUnZ0UnBGbHhyNXM?oc=5",
+              "published": "2026-12-17T19:30:51+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Garanti Bankası (GARAN) Pay Geri Alımı Detayları",
+              "source": "finanshatti.com",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42YUQ1NVg4TjU4SVI2bWVLT1VMQXJIUTU5Y04yTGxJamdzYkd0cWlMZE5CRHRIeWs4YXpEekdZbENPcXhhbEwtWEpiU01lQWxJNG9MVDllUy1FaGYwYlZvdlhBSUlSSWJxcTBIS1hlb3FSVnR1ZURONg?oc=5",
+              "published": "2026-12-17T19:38:44+03:00",
               "tier": "T3"
             }
           ],
@@ -252,63 +178,13 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "Hisseden 161,6 milyon TL tutarında para çıkışı gerçekleşti.",
-      "confidence": null
-    },
-    "SAHOL": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "YONETIM_ORTAKLIK",
-          "direction": "OLUMLU",
-          "severity": 2,
-          "confidence": 85,
-          "summary": "SPK, Sabancı Holding'in yönetim kurulu üye adayına onay verdi.",
-          "source_count": 1,
-          "first_seen": "2026-12-16T20:04:26+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "SPK'dan Sabancı Holding'in adayına yeşil ışık!",
-              "source": "hisse.net",
-              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObC1VWGtTVDlDMzdNcWIzNklGajRJRFpfVlVoUjdYR0RnOTJ3MGJXWVVvdmhFdWVIa3J6YVVSTG8ybzZvd0FQQjlBRDhJczFVZEJJOC1kY3daeTEzZy1ENGg2cTRNTXd4ei1XbGVnMG9aUVE5NEdlMEQxQ3kwQXBabjJoRkkxRUHSAYwBQVVfeXFMT2NYLTVzNDY1VXNjSHdlVk1fRURTX2V3cEZ2RG5WaS1GOFEySEsxUHprNU9iX1F2RHhiUkFtTDhJUHhDb1l6NnktRENVNExieVp4YkIxdzNvN21fakpXUU5yNVFZR3VJLTNPX3djcFNUdDBZczkxZUttX1M1WF9yNU5yVnpFM3dwdzZCQVo?oc=5",
-              "published": "2026-12-16T20:04:26+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "SPK, Sabancı Holding'in yönetim kurulu üye adayına onay verdi.",
+      "summary": "Garanti Bankası pay geri alım işlemlerine ilişkin detayları açıkladı.",
       "confidence": null
     },
     "SISE": {
       "sentiment": "NOTR",
       "risk_flag": false,
       "events": [
-        {
-          "event_type": "OPERASYONEL",
-          "direction": "OLUMLU",
-          "severity": 2,
-          "confidence": 85,
-          "summary": "Şişecam yeni şirket kurulumu ve kısmi bölünme işlemlerine ilişkin açıklamada bulundu.",
-          "source_count": 1,
-          "first_seen": "2026-12-15T21:29:35+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Şişecam’dan (SISE) yeni şirket hamlesi ve kısmi bölünme duyurusu",
-              "source": "rotaborsa.com",
-              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd3pKdkdTRmpTZm9nZ1RyN29HUkctRWNtYmx1ZlZQNDF6d2RMNnJOVnljLS1ncTIzVzBQblZZQ1Yxa3dBSnp6QTE3MWZnMTBDRzYwS1RxdTgtRktzdVkwQU43WTV5enNwaXlrVlV5NV9QZ2Y1RGhsZWN1OUZtT0RHS0FXcEd0SkRNbS1hVw?oc=5",
-              "published": "2026-12-15T21:29:35+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        },
         {
           "event_type": "DIGER",
           "direction": "OLUMLU",
@@ -332,44 +208,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "Şişecam yeni şirket kurulumu ve kısmi bölünme işlemlerine ilişkin açıklamada bulundu.",
-      "confidence": null
-    },
-    "THYAO": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "YONETIM_ORTAKLIK",
-          "direction": "OLUMLU",
-          "severity": 2,
-          "confidence": 85,
-          "summary": "Bank of America, Türk Hava Yolları hisselerinde pay artırdı.",
-          "source_count": 2,
-          "first_seen": "2026-12-16T09:23:40+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "BofA Türk Hava Yolları (THYAO) Hisselerinde Payını Artırdı",
-              "source": "finanshatti.com",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wQTQ2UkJyUTFvbHc4NHp4QXVqREs1YXU0eFF6c1hySFZrUjA3SS1yZGdiNTN6aTNIRWdTM0lETXFQTjB4S21nWDkxNzhQV3lrVDkxbDk2SGZjMDN5MU1ZQjdIT29KMzlWTXZDRg?oc=5",
-              "published": "2026-12-16T09:23:40+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "Bank of America'dan Türk Hava Yolları hisselerinde dev alım",
-              "source": "hisse.net",
-              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUHRvemNtTl9Vb1lxMXFZWjN3NVhXRnAxeFVSYzJ6U3ZubVBUSHR2cy0tYzBMS01kN3phZ1FFcW1FZlJKTnlubUxyMGQ4RS1Qa3lBY29UZzltWDJfUlR5ck9EZ29xS21rVXhWek9aUEtuWVZUZTRPUy1EeTNUTktweFUtMzljUF9rYlFtYmgtQmdXaUt4NkJZck5n0gGfAUFVX3lxTE9DcGlodDVicG1iSkdxSFpDbjItVHFZdlBveC1IV1B2d3VxaGFnT3hLenNtQ2Q5c09nRkVGZzEySENjM1RibVh1TGxCY1hmenFVX2tZLTlmbHNQOVZhUDhPQTlMT0dlTTd3VWQxUEZnY1RNbmpjOXkxQjJhNW9RSmRvLXZwZ0dFN0VLOUVYeFE5MjBKd3k5OGRHYmhKUlhCWQ?oc=5",
-              "published": "2026-12-16T09:29:09+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "Bank of America, Türk Hava Yolları hisselerinde pay artırdı.",
+      "summary": "Şişecam'ın kurumsal yönetim derecelendirme notu açıklandı.",
       "confidence": null
     },
     "TOASO": {
@@ -381,7 +220,7 @@
           "direction": "OLUMLU",
           "severity": 2,
           "confidence": 80,
-          "summary": "HSBC, Tofaş için hedef fiyatını yukarı yönlü revize etti.",
+          "summary": "HSBC Tofaş için hedef fiyatını yukarı yönlü güncelledi.",
           "source_count": 3,
           "first_seen": "2026-12-16T14:45:39+03:00",
           "trusted": false,
@@ -414,8 +253,8 @@
           "event_type": "DIGER",
           "direction": "OLUMSUZ",
           "severity": 2,
-          "confidence": 80,
-          "summary": "BIST 100 genelinde yabancı payı en çok azalan hisse senedi Tofaş oldu.",
+          "confidence": 75,
+          "summary": "BIST 100 içerisinde yabancı payı en çok azalan hisse Tofaş oldu.",
           "source_count": 1,
           "first_seen": "2026-12-17T09:39:00+03:00",
           "trusted": false,
@@ -433,7 +272,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": true,
-      "summary": "BIST 100 genelinde yabancı payı en çok azalan hisse oldu.",
+      "summary": "BIST 100 genelinde yabancı takas payının en çok azaldığı hisse olması çıkış riskini işaret ediyor.",
       "confidence": null
     },
     "TRALT": {
@@ -445,7 +284,7 @@
           "direction": "OLUMLU",
           "severity": 2,
           "confidence": 90,
-          "summary": "Türk Altın İşletmeleri GES anlaşması sürecini tamamladığını açıkladı.",
+          "summary": "Türk Altın İşletmeleri güneş enerjisi santrali (GES) anlaşmalarını tamamladığını duyurdu.",
           "source_count": 2,
           "first_seen": "2026-12-17T18:18:37+03:00",
           "trusted": false,
@@ -470,37 +309,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "Türk Altın İşletmeleri GES anlaşması sürecini tamamladığını açıkladı.",
-      "confidence": null
-    },
-    "TTKOM": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "DIGER",
-          "direction": "OLUMLU",
-          "severity": 2,
-          "confidence": 80,
-          "summary": "Türk Telekom hakkında hazırlanan derecelendirme raporu açıklandı.",
-          "source_count": 1,
-          "first_seen": "2026-12-16T11:21:49+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Türk Telekom'un derecelendirme raporu açıklandı! 10...",
-              "source": "hisse.net",
-              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcjBraE5YU3F4RXdYS3BiNHZkNXZkSVlEMzEyaGVnNDR1bk11TUxndXJzTmgxYmhJTkhwb1FUWms5QnJsdU9LUlpQOGgzRnZaM0ZKZWM5Xzd5VnBvME15ZTFraW9NbWEyZkxMdms2WmVwMk1mdzhzbWhXcGlGdm9JNWFvTnYxQWQyT2dQaGdmaFNnYTVNOWMxUTNYZHZLZzFEWTNBSjlNczXSAa4BQVVfeXFMT1RiVVE3aHpTaW1lNEZTRmF5clBtU3JiWU9VQTd6UC1Qek5nZks0NmtCUXl4NmYzMEJhZ1lraXhBTkZmR29SSS1RY2d2NEJGMEMtQjYzLVpKNXRHcno5THN6QlZrRDJZZFYzeWswRnc1cVBaRXVaWXZWclptQVJZMkp3c2J2cDFLWWZVQ25VS0k1TWo4WGVWc0VfR2RDdnNCYnJVUU9HaHlZdmFNYmFR?oc=5",
-              "published": "2026-12-16T11:21:49+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "Türk Telekom hakkında hazırlanan derecelendirme raporu açıklandı.",
+      "summary": "Türk Altın İşletmeleri güneş enerjisi santrali (GES) anlaşmalarını tamamladığını duyurdu.",
       "confidence": null
     },
     "TUPRS": {
@@ -511,8 +320,8 @@
           "event_type": "MAKRO_SEKTOR",
           "direction": "OLUMLU",
           "severity": 2,
-          "confidence": 75,
-          "summary": "ÖTV düzenlemesinin pompa fiyatını etkilememesi Tüpraş hissesinde yükselişi destekledi.",
+          "confidence": 70,
+          "summary": "Akaryakıtta pompa fiyatını değiştirmeyen ÖTV artışı sonrası hissede yükseliş görüldü.",
           "source_count": 1,
           "first_seen": "2026-12-16T14:26:37+03:00",
           "trusted": false,
@@ -530,7 +339,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "ÖTV düzenlemesinin pompa fiyatını etkilememesi Tüpraş hissesinde yükselişi destekledi.",
+      "summary": "Akaryakıtta pompa fiyatını değiştirmeyen ÖTV artışı sonrası hissede yükseliş görüldü.",
       "confidence": null
     }
   },
@@ -538,14 +347,21 @@
     "events": [
       {
         "event_type": "MAKRO_SEKTOR",
-        "direction": "BELIRSIZ",
+        "direction": "OLUMLU",
         "severity": 3,
-        "confidence": 90,
-        "summary": "TCMB reeskont ve avans işlemlerinde uygulanacak faiz oranlarını yeniden belirledi.",
-        "source_count": 1,
-        "first_seen": "2026-12-17T00:19:00+03:00",
-        "trusted": false,
+        "confidence": 95,
+        "summary": "TCMB, reeskont ve avans faiz oranlarında indirime gitti.",
+        "source_count": 2,
+        "first_seen": "2026-12-17T00:11:44+03:00",
+        "trusted": true,
         "evidence": [
+          {
+            "title": "TCMB, reeskont ve avans faiz oranlarını düşürdü",
+            "source": "bloomberght.com",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeVB5c3pTa25UQWFvQ084c3IwV0FTZ1YyWjFEcVhpWkdjS0hyS29SU0g0V3I3TXF3a1AwbnpUbmFFU3lsdGNTek53Z3p3bzR2SW5LM3loMUdZcFV6YlJnUEpwV3BGQlZDMk1Wa2RxdDFEUms1SGNKenRIaXZqLVE4cnNFcFhXdWFCZ2c?oc=5",
+            "published": "2026-12-17T00:11:44+03:00",
+            "tier": "T1"
+          },
           {
             "title": "Son Dakika... TCMB reeskont ve avans faiz oranlarını yeniden belirledi",
             "source": "cumhuriyet.com.tr",
@@ -559,9 +375,9 @@
       {
         "event_type": "MAKRO_SEKTOR",
         "direction": "OLUMLU",
-        "severity": 3,
-        "confidence": 85,
-        "summary": "TCMB rezervleri 144,3 milyar dolara yükselirken, aralık ayı enflasyonunda gerileme öngörüldü.",
+        "severity": 2,
+        "confidence": 90,
+        "summary": "TCMB rezervleri toparlanma kaydederek 144,3 milyar dolara ulaştı.",
         "source_count": 3,
         "first_seen": "2026-12-17T14:46:00+03:00",
         "trusted": true,
@@ -574,44 +390,24 @@
             "tier": "T1"
           },
           {
-            "title": "TCMB: Aralıkta yıllık enflasyonun gerileyeceğini öngörüyoruz",
-            "source": "uzmanpara.milliyet.com.tr",
-            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOa1RyQk5ORXhjTVMzTGNhYlFVeG9YVEU0SWNxTUNzdkYtN05oV1JPMUhzU0VodlY1b1JIZ1NZN1ZvQkVUM0JkSHE2OTU1dEpmZ0M5T3VPTk1nYXJ5cnlHME1HNS0ybGg5eGozRzhiQldSUVhwRXdBUnNvR19qWEZyVDZHd0RSdzVXZ3dzREJUbWFrZ2xFYk1Ya2ZRMFFYLXVjSVZMREw3MkxXY2JyQTBuRXFOZ05YTlVrNVcw?oc=5",
-            "published": "2026-12-17T14:48:00+03:00",
-            "tier": "T2"
+            "title": "TCMB rezervlerinde toparlanma",
+            "source": "bloomberght.com",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QQm1xZ05JMmhfNkFJLURkS3FrX3NXejVLYUFwdkVuTlE1UGlXcFFLUXota3AyekxHcDU5bzF5cExlT1d3REtWdnNsUDFJbHJLY1Z4ei14YXFLeUVKUGlJYUtteXBzTEoteENSNFUyWFdBa0k?oc=5",
+            "published": "2026-12-17T14:46:58+03:00",
+            "tier": "T1"
           },
           {
-            "title": "Merkez Bankası Rezervleri İkinci Haftada da Yükseldi",
-            "source": "paraanaliz.com",
-            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcGdCdFRqc01LNEh6MndlandYdkdzVDJ1QXk5Vlc1S0VDM1Y1dEp1TFdKTGZXTXpNY1l3ZmZidmRxd3Z2UUNFX1A0dHJYMWRpTTNCd0JtRGNuVG1PdXlSWFUwQmp0UkVlMmZTVFQwd2NpYVdBOUtwYm8yVTBhN0Y2YTRXX2I0bDJVUmJsRlBvRk50Zw?oc=5",
-            "published": "2026-12-17T15:57:38+03:00",
+            "title": "TCMB rezervlerinde artış",
+            "source": "haberturk.com",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CV3RiNk84TkxzN21XR3V1R1RZU29xeXo5NnJoZW9MRWpkQ2NTbmJaREVGUmlEZDVwcThDVVhsX01zYlp5RHprb2Uyd3FaZVAta1BIYllaUDY2bFJnckpvbGZjYmdSUEgteWdISkFHQjFVekM0?oc=5",
+            "published": "2026-12-17T15:49:40+03:00",
             "tier": "T2"
-          }
-        ],
-        "origin": "llm"
-      },
-      {
-        "event_type": "MAKRO_SEKTOR",
-        "direction": "OLUMLU",
-        "severity": 2,
-        "confidence": 85,
-        "summary": "Yabancı yatırımcılar Borsa İstanbul'a 298,4 milyon dolarlık net giriş sağladı.",
-        "source_count": 1,
-        "first_seen": "2026-12-17T15:21:18+03:00",
-        "trusted": false,
-        "evidence": [
-          {
-            "title": "Yabancı yatırımcıdan Borsa İstanbul'a 298,4 milyon dolarlık giriş",
-            "source": "istanbulticaretgazetesi.com",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS2ZiQWx3a0JpNUxOajZCaW96TVZTWC1ocHRjRHJ4ci1qek9LcFRDTmFTQUZTTjVQcFRGUk82bFhVNDJaTUJSYWNIQ2tyWUVkdHFqdVp6S2tTckt5RmNRNWtHRVpZb3RvNDlVckV2Ni1vSG8xdzlnYmUteVp5WXFKcUtqV241NHBFUU5hNTVRYzFKWDFWQUM4MUlyeHJwN2JC?oc=5",
-            "published": "2026-12-17T15:21:18+03:00",
-            "tier": "T3"
           }
         ],
         "origin": "llm"
       }
     ],
-    "summary": "TCMB reeskont ve avans işlemlerinde uygulanacak faiz oranlarını yeniden belirledi."
+    "summary": "TCMB, reeskont ve avans faiz oranlarında indirime gitti."
   },
   "gemini": {
     "tarih": "2026-12-16",
