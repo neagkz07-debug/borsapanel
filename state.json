@@ -6,12 +6,12 @@
     "ozet_gun": "2026-12-17"
   },
   "son_calisma": {
-    "zaman": "2026-12-17T22:46:00+03:00",
-    "mod": "close",
+    "zaman": "2026-12-18T16:57:00+03:00",
+    "mod": "intraday",
     "durum": "TAMAM",
     "kuru": false,
     "uyarilar": [],
-    "son_bar": "2026-12-17"
+    "son_bar": "2026-12-18"
   },
   "saglik": {
     "ardisik_hata": 0,
@@ -19,20 +19,20 @@
     "veri_bayat": false,
     "haber_ok": true,
     "yapay_zeka_ok": true,
-    "son_basarili": "2026-12-17T22:46:00+03:00"
+    "son_basarili": "2026-12-18T16:57:00+03:00"
   },
   "haber_zamani": "2026-12-17T22:46:00+03:00",
   "llm_ok": true,
   "pozisyon_durum": {},
   "cooldowns": {},
-  "guncelleme": "2026-12-17T22:46:00+03:00",
+  "guncelleme": "2026-12-18T16:57:00+03:00",
   "rejim": {
     "label": "RISK_OFF",
     "index": "XU030.IS",
-    "close": 13711.58,
-    "sma20": 13683.11,
-    "sma50": 14142.14,
-    "usdtry_1d_pct": 0.12,
+    "close": 13892.95,
+    "sma20": 13679.9,
+    "sma50": 14117.25,
+    "usdtry_1d_pct": 0.31,
     "fx_shock": false,
     "available": true
   },
@@ -414,7 +414,6 @@
     "grounding": 2
   },
   "makro": [
-    "17 Aralık: PPK toplantı özeti",
     "18 Aralık: 2027 Para Politikası Metni"
   ],
   "skor_karti": {
