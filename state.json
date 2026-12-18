@@ -3,14 +3,16 @@
     "hata_gun": "2026-10-26",
     "haber": [],
     "pazartesi_gun": "2026-10-26",
-    "ozet_gun": "2026-12-17"
+    "ozet_gun": "2026-12-18"
   },
   "son_calisma": {
-    "zaman": "2026-12-18T16:57:00+03:00",
-    "mod": "intraday",
+    "zaman": "2026-12-18T22:47:05+03:00",
+    "mod": "close",
     "durum": "TAMAM",
     "kuru": false,
-    "uyarilar": [],
+    "uyarilar": [
+      "Arama doğrulaması kullanılamadı (ücretsiz katmanda kapalı olabilir); atlandı [ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on]"
+    ],
     "son_bar": "2026-12-18"
   },
   "saglik": {
@@ -19,26 +21,67 @@
     "veri_bayat": false,
     "haber_ok": true,
     "yapay_zeka_ok": true,
-    "son_basarili": "2026-12-18T16:57:00+03:00"
+    "son_basarili": "2026-12-18T22:47:05+03:00"
   },
-  "haber_zamani": "2026-12-17T22:46:00+03:00",
+  "haber_zamani": "2026-12-18T22:47:05+03:00",
   "llm_ok": true,
   "pozisyon_durum": {},
   "cooldowns": {},
-  "guncelleme": "2026-12-18T16:57:00+03:00",
+  "guncelleme": "2026-12-18T22:47:05+03:00",
   "rejim": {
     "label": "RISK_OFF",
     "index": "XU030.IS",
-    "close": 13892.95,
-    "sma20": 13679.9,
-    "sma50": 14117.25,
+    "close": 13918.55,
+    "sma20": 13681.18,
+    "sma50": 14117.76,
     "usdtry_1d_pct": 0.31,
     "fx_shock": false,
     "available": true
   },
   "pozisyonlar": [],
   "adaylar": [],
-  "izleme": [],
+  "izleme": [
+    {
+      "symbol": "GARAN",
+      "type": "TREND",
+      "action": "BEKLE",
+      "close": 139.8,
+      "score": 4,
+      "sector": "BANKA",
+      "entry_zone": [
+        138.4,
+        140.5
+      ],
+      "stop_loss": 131.88,
+      "target_price": 155.65,
+      "lot": null,
+      "risk_tl": null,
+      "notional": null,
+      "net_rr": null,
+      "reason": "Piyasa rejimi RISK_OFF",
+      "veto_kind": "REJIM"
+    },
+    {
+      "symbol": "PGSUS",
+      "type": "TREND",
+      "action": "BEKLE",
+      "close": 167.9,
+      "score": 3,
+      "sector": "HAVACILIK",
+      "entry_zone": [
+        166.22,
+        168.74
+      ],
+      "stop_loss": 156.44,
+      "target_price": 190.83,
+      "lot": null,
+      "risk_tl": null,
+      "notional": null,
+      "net_rr": null,
+      "reason": "Piyasa rejimi RISK_OFF",
+      "veto_kind": "REJIM"
+    }
+  ],
   "haber": {
     "AKBNK": {
       "sentiment": "NOTR",
@@ -49,7 +92,7 @@
           "direction": "OLUMLU",
           "severity": 2,
           "confidence": 75,
-          "summary": "BIST 100 genelinde yabancı yatırımcı payı en çok artan hisse Akbank oldu.",
+          "summary": "BIST 100'de yabancı payı en çok artan hisse Akbank oldu.",
           "source_count": 1,
           "first_seen": "2026-12-17T09:39:00+03:00",
           "trusted": false,
@@ -67,7 +110,37 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "BIST 100 genelinde yabancı yatırımcı payı en çok artan hisse Akbank oldu.",
+      "summary": "BIST 100'de yabancı payı en çok artan hisse Akbank oldu.",
+      "confidence": null
+    },
+    "ASELS": {
+      "sentiment": "NOTR",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "MAKRO_SEKTOR",
+          "direction": "OLUMLU",
+          "severity": 2,
+          "confidence": 70,
+          "summary": "Türkiye ile Mısır arasında savunma sanayii yol haritası imzalandı.",
+          "source_count": 1,
+          "first_seen": "2026-12-17T11:06:33+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Türkiye ile Mısır Savunma Yol Haritası İmzaladı, ASELSAN Hissesi Yerinde Saydı",
+              "source": "t.co",
+              "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1WN0RzN254Sjl0ZkdTenYyV0ZITDVZV0JzUEpXMW5YZjRlemFkcGdScWdlWGhRNHE3ZW84?oc=5",
+              "published": "2026-12-17T11:06:33+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": false,
+      "summary": "Türkiye ile Mısır arasında savunma sanayii yol haritası imzalandı.",
       "confidence": null
     },
     "ASTOR": {
@@ -78,8 +151,8 @@
           "event_type": "DIGER",
           "direction": "OLUMSUZ",
           "severity": 2,
-          "confidence": 80,
-          "summary": "Aracı kurum raporunda Astor Enerji için hedef fiyat aşağı yönlü revize edildi.",
+          "confidence": 75,
+          "summary": "Astor Enerji için hedef fiyat aşağı yönlü revize edildi.",
           "source_count": 1,
           "first_seen": "2026-12-17T15:42:52+03:00",
           "trusted": false,
@@ -93,39 +166,22 @@
             }
           ],
           "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": true,
-      "summary": "Aracı kurum analizinde hedef fiyatın düşürülmesi satış baskısı riski yaratabilir.",
-      "confidence": null
-    },
-    "ENKAI": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
+        },
         {
-          "event_type": "YONETIM_ORTAKLIK",
+          "event_type": "DIGER",
           "direction": "OLUMLU",
           "severity": 2,
-          "confidence": 90,
-          "summary": "Yönetim Kurulu Başkanı Mehmet Sinan Tara şirket paylarında alım gerçekleştirdi.",
-          "source_count": 2,
-          "first_seen": "2026-12-16T09:23:51+03:00",
+          "confidence": 70,
+          "summary": "Bank of America'nın alım listesinde Astor Enerji ilk sırada yer aldı.",
+          "source_count": 1,
+          "first_seen": "2026-12-17T22:47:38+03:00",
           "trusted": false,
           "evidence": [
             {
-              "title": "Enka İnşaat (ENKAI): Mehmet Sinan Tara'dan Önemli Hisse Alımı",
-              "source": "finanshatti.com",
-              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbGJKeGZsbGtLRVc1NG9jRHhLRng2WWU0T1k1QnRxR2wtTm44NlhGWUhoRmdrUVF5MWN3ckxZVnNjMlJrM0hxLTdEcl9NZ2lOdjQwTlNmazJzUDZTaHNpajFOVWlNY1ljY0JpSE1mMk9Ic3BlVm5URHZyX3dDS0hnV05udW1IUW9jdmZlcXNReUotUQ?oc=5",
-              "published": "2026-12-16T09:23:51+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "Mehmet Sinan Tara’dan Enka İnşaat’ta (ENKAI) hisse alış açıklaması",
-              "source": "rotaborsa.com",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ0h4eHV1Z09pdk5rNjEyZUNtN2NYSjRzVTMzWEFRMjVDOFdOdHl5QjE2c1pIc2pMdkt3VU5aUjkwSThCWkFNdkJfeDlIRHJmbVUwaGlQUGJlYTM4dzdvcWlpNkJFdXdQbFlsR3pQYlhacTQ0clJHaHZzcVF2T0xIMkxxak1wZkxqV2stckszRW52MVk?oc=5",
-              "published": "2026-12-17T09:16:20+03:00",
+              "title": "BofA 1,8 milyar TL’lik alım yaptı: ASTOR listenin başında",
+              "source": "paratic.com",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSU9oV0tCbVRKUk5DckhTT19CcWhBMHBzcUdBVVNjV0Itd0ZrRjVUUlVweElUZGJPbTVQd0hVSzQyc2t5RWoySzBIT0NhUEViU1V5Z2xwZDFsY0pIYkxjY2VQSXp6V3hNN0pZQzNMN09aTGZZWElKaENYS3A5RGhiNTNR?oc=5",
+              "published": "2026-12-17T22:47:38+03:00",
               "tier": "T3"
             }
           ],
@@ -133,8 +189,8 @@
         }
       ],
       "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "Yönetim Kurulu Başkanı Mehmet Sinan Tara şirket paylarında alım gerçekleştirdi.",
+      "llm_risk_flag": true,
+      "summary": "Aracı kurumlar tarafından hisse hedef fiyatının aşağı yönlü revize edilmesi.",
       "confidence": null
     },
     "GARAN": {
@@ -146,16 +202,16 @@
           "direction": "OLUMLU",
           "severity": 2,
           "confidence": 90,
-          "summary": "Garanti Bankası pay geri alım işlemlerine ilişkin detayları açıkladı.",
+          "summary": "Garanti Bankası 170 milyon TL tutarında pay geri alımına ilişkin açıklamada bulundu.",
           "source_count": 3,
-          "first_seen": "2026-12-16T18:56:57+03:00",
+          "first_seen": "2026-12-17T19:27:36+03:00",
           "trusted": false,
           "evidence": [
             {
               "title": "Garanti Bankası’ndan (GARAN) geri alım açıklaması",
               "source": "rotaborsa.com",
-              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1fT2psaS0wX09qNGo4d0NOT2xNVkFhbU1RSHlmZEFTREc3b3hOZzFlY21ncEhZOXQ5ek83dU1ueENDZG9ZVUhBZ0lTWHhabXBXMEV0bWdZLXlsOFRxZ2Y4TW9SX2t1ZXd5bkdudE5JOWJobWM0bWdfcTMwQVA?oc=5",
-              "published": "2026-12-16T18:56:57+03:00",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0ybW1qd2lGOEk0MEx4RnhCYXpxX0pLTnNJcmhtNzBnWTRGQUVfb3ZoSUV0aGVoTExONl82NHBpbHItUGMwbXhYWE9vOFBoUl90RzNQUW1QaWVvQmdrWTE0NF9QY0x1TGhWSGdrQXkxbTEzeFU3eXB5Nzk1a3E?oc=5",
+              "published": "2026-12-17T19:27:36+03:00",
               "tier": "T3"
             },
             {
@@ -163,6 +219,13 @@
               "source": "iscihaber.net",
               "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaW45eF9GaC1QQUFOb0ZvMDE4a0gxN2R4c2lVQ3JuMUt2Q01MNFF6aDlfaVVNb2lZeXhIMlhnY2hVeUVDcUVfb0wtOFh4SWxXZWtfX1NBcEJIZTdwcTUzRTJxemQ0S0pCd0R2LVBUSFJ1RTlaWFhPVFdjVUlVSVdudzBNOUczUnZ0UnBGbHhyNXM?oc=5",
               "published": "2026-12-17T19:30:51+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "GARAN: Garanti Bankası'ndan 170 Milyon TL'lik Geri Alım Açıklaması",
+              "source": "finanshatti.com",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdXlPVndzUlFzVFVpVHE4V1NxSkJaZ3BvTEN0dFVyTUZ1VlVxYnBPM2N3T1hfZ2ozZXU5YzJfbmpkc3BQOGVzTXhvZk5aVFB1OW5VODdYVl9wZWZBOGoxZWJUUlJYbU1GbS15QmV0aC00eloxeUpFcEU0cEg4S3F0S1NOQUNXWmFqT3k5MA?oc=5",
+              "published": "2026-12-18T19:08:09+03:00",
               "tier": "T3"
             },
             {
@@ -178,7 +241,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "Garanti Bankası pay geri alım işlemlerine ilişkin detayları açıkladı.",
+      "summary": "Garanti Bankası 170 milyon TL tutarında pay geri alımına ilişkin açıklamada bulundu.",
       "confidence": null
     },
     "SISE": {
@@ -186,20 +249,20 @@
       "risk_flag": false,
       "events": [
         {
-          "event_type": "DIGER",
+          "event_type": "OPERASYONEL",
           "direction": "OLUMLU",
           "severity": 2,
           "confidence": 85,
-          "summary": "Şişecam'ın kurumsal yönetim derecelendirme notu açıklandı.",
+          "summary": "Şişecam bir yurt dışı yatırım sürecini başarıyla tamamladığını duyurdu.",
           "source_count": 1,
-          "first_seen": "2026-12-16T16:21:58+03:00",
+          "first_seen": "2026-12-18T18:24:00+03:00",
           "trusted": false,
           "evidence": [
             {
-              "title": "Şişecam (SISE) kurumsal yönetim derecelendirme notu açıklandı",
+              "title": "Şişecam (SISE) bir yurt dışı yatırımını daha tamamladı",
               "source": "rotaborsa.com",
-              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU0NPVmEwWEhPZXpFZUFXOWp6Q2dlRFVpeWY3Y19HbjM3NTV3cDl3cFZyajFRb0ZIR0EteWdlUUgtam1rQ1IyS0xTbHFaTFhkUlY4TmIzVmREalh2VnIyR3g0RFFaN3JOVXZZN0s3MTFhS0RDSDNiYWxMVnpmWGJnbnJKREc1cndIODVzUQ?oc=5",
-              "published": "2026-12-16T16:21:58+03:00",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUDVQUnYydU92elFMM1ZuVXNwNEp5TWRaTTdHNU0wUVRUazY0Sjl4OE9vdVpmMm9QRElQbjgzU2ZUMnlzX1E0c3l0Z0lJVENOOVROYVZFWW5MWDhVZlU5NjZ1U2xKdmhqc3pwOGNvMG1LWk1vSWZ6clNHOHdKMmFPTw?oc=5",
+              "published": "2026-12-18T18:24:00+03:00",
               "tier": "T3"
             }
           ],
@@ -208,7 +271,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "Şişecam'ın kurumsal yönetim derecelendirme notu açıklandı.",
+      "summary": "Şişecam bir yurt dışı yatırım sürecini başarıyla tamamladığını duyurdu.",
       "confidence": null
     },
     "TOASO": {
@@ -217,44 +280,10 @@
       "events": [
         {
           "event_type": "DIGER",
-          "direction": "OLUMLU",
-          "severity": 2,
-          "confidence": 80,
-          "summary": "HSBC Tofaş için hedef fiyatını yukarı yönlü güncelledi.",
-          "source_count": 3,
-          "first_seen": "2026-12-16T14:45:39+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "HSBC, Tofaş Otomobil (TOASO) hisseleri için yeni hedef fiyatını açıkladı",
-              "source": "rotaborsa.com",
-              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT0hvYWwybDVMT2VCUEtrSkF6VmxzOF9qN0U0WVdwYVFLdmt4WE92LThMLS1HT1FVMTZBX0RzemdESHJ6VDVFRlJqaGY5cnlRMGNYMk9HbDk1Z0tQcE1fLWxvYzNVd3hMMHNXLUVueDdBR1NZQ3VadDRZYzV4VnFzajU2eTlzczdjeHlnem1wQzR5SlpQUzFwMFNB?oc=5",
-              "published": "2026-12-16T14:45:39+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "Yabancı banka Tofaş hisselerinde fiyatı yukarı çekti",
-              "source": "hisse.net",
-              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQREhfZ192dGRxUkNsNlRHX01ZVjJNb0llTVNhc3ZBaFdTQVZMeER5SjdVTm9ITl9YcEV2eDVRMjVQWGJJTl81NTVJdFg5OG5jYzhmdXNBNnRaaGo1aDQ1bTJzYnpqYzU3RWNIc2ZkQldGN1UyaTY3bjJScEpqZktydS1Fd0U5cVFpSUJfYW8xZUPSAZYBQVVfeXFMTU52cjNyN2N3MllXYS1CYkZBdXRVczhDdGowY05qOUtvVktWN1VIR2ZnajQ2alVyX09JR2tjM1AzZ2lxbE5BSFVnZHQ3bkUyVGQ1VU1EbFF2dnhqempGWjNfMURPWGI5WDJiVVltUm84VWI1bzBzajV4NWlDWTh1cy1fZVZUUXdEcnJPcC1UXzNORHBwRWVR?oc=5",
-              "published": "2026-12-16T15:10:26+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "HSBC'den Tofaş Hissesi İçin 70 Liralık Hedef Fiyat Artışı",
-              "source": "paraninyonu.com.tr",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX2dPb1Vnc2hreGVWdmNUQlVRd2daNnhsV2huOU5QSGxQODctTVhJSjI3VzNhWkw4RGpEY2p4V0VOdUczSGpTdXBlLWNiTUVlZnJkeEtWRDZBZkhjYWpvNGh6X2JheGlLd2R2Z04yMk1vUTZnRmZIZHBTUTlwZlYwd3lyazU5UVhSQWh5ZmtGQ2wyY2JodV9KVFdfOGI?oc=5",
-              "published": "2026-12-16T18:35:00+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        },
-        {
-          "event_type": "DIGER",
           "direction": "OLUMSUZ",
           "severity": 2,
           "confidence": 75,
-          "summary": "BIST 100 içerisinde yabancı payı en çok azalan hisse Tofaş oldu.",
+          "summary": "BIST 100 genelinde yabancı payı en çok azalan hisse senedi Tofaş oldu.",
           "source_count": 1,
           "first_seen": "2026-12-17T09:39:00+03:00",
           "trusted": false,
@@ -272,7 +301,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": true,
-      "summary": "BIST 100 genelinde yabancı takas payının en çok azaldığı hisse olması çıkış riskini işaret ediyor.",
+      "summary": "BIST 100 içinde yabancı yatırımcı payı en çok gerileyen hisse konumunda olması.",
       "confidence": null
     },
     "TRALT": {
@@ -283,8 +312,8 @@
           "event_type": "SOZLESME_SIPARIS",
           "direction": "OLUMLU",
           "severity": 2,
-          "confidence": 90,
-          "summary": "Türk Altın İşletmeleri güneş enerjisi santrali (GES) anlaşmalarını tamamladığını duyurdu.",
+          "confidence": 85,
+          "summary": "Türk Altın İşletmeleri GES (Güneş Enerjisi Santrali) anlaşmalarını tamamladığını açıkladı.",
           "source_count": 2,
           "first_seen": "2026-12-17T18:18:37+03:00",
           "trusted": false,
@@ -309,37 +338,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "Türk Altın İşletmeleri güneş enerjisi santrali (GES) anlaşmalarını tamamladığını duyurdu.",
-      "confidence": null
-    },
-    "TUPRS": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "MAKRO_SEKTOR",
-          "direction": "OLUMLU",
-          "severity": 2,
-          "confidence": 70,
-          "summary": "Akaryakıtta pompa fiyatını değiştirmeyen ÖTV artışı sonrası hissede yükseliş görüldü.",
-          "source_count": 1,
-          "first_seen": "2026-12-16T14:26:37+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Akaryakıtta ÖTV Pompa Fiyatını Değiştirmeden Arttı, Tüpraş Hissesi Yükseldi",
-              "source": "t.co",
-              "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9mcC05bXJjU0I4c3JPY016N21jaWZDWnZoZUJtYUVrWE0tWERRYlk0eXB2OFhzTUQ4OVJn?oc=5",
-              "published": "2026-12-16T14:26:37+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "Akaryakıtta pompa fiyatını değiştirmeyen ÖTV artışı sonrası hissede yükseliş görüldü.",
+      "summary": "Türk Altın İşletmeleri GES (Güneş Enerjisi Santrali) anlaşmalarını tamamladığını açıkladı.",
       "confidence": null
     }
   },
@@ -347,77 +346,77 @@
     "events": [
       {
         "event_type": "MAKRO_SEKTOR",
-        "direction": "OLUMLU",
+        "direction": "BELIRSIZ",
         "severity": 3,
-        "confidence": 95,
-        "summary": "TCMB, reeskont ve avans faiz oranlarında indirime gitti.",
-        "source_count": 2,
-        "first_seen": "2026-12-17T00:11:44+03:00",
+        "confidence": 85,
+        "summary": "TCMB bankacılık ücretleri, EFT/FAST komisyonları ve kredi kartı oranlarına yeni düzenleme getirdi.",
+        "source_count": 4,
+        "first_seen": "2026-12-18T00:43:00+03:00",
         "trusted": true,
         "evidence": [
           {
-            "title": "TCMB, reeskont ve avans faiz oranlarını düşürdü",
+            "title": "TCMB'den kredi kartı ve para transferi kararı: Yeni oranlar belli oldu",
+            "source": "sozcu.com.tr",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM3hSd3I4a2R4Y2FOcTdSLTk4UVZxRkp0TXBzTDdVSGE5OE1RSnNpWEZMeWlEYWVpejRrOGZSUkh0YUJiRk1Qcjd5NXBTS2l3WlZmcElWdF9LQmZMeGs1QWJza1hUTUNTTWRYQ2kxWi13ZEEyLVJKaFVGNjdPSHIwMTNURTREdklfVElrbjJRVWs0NFoxUmM1TTFLQ3owdGoxUFJrT9IBqgFBVV95cUxNSk5zYlNPcHlDMXdHMnJXUWpFOS1zd1lKUGdVb3VqLVNGQ0RiVTFtaUp3MWRVbU5BR3E0d211Ny1JbDBKb283NGN1V2p6SGZBcG8wdmJYRlIwOEwxRk1IV0M0LXNaNVNzUzdwT2g5YWlZSG9xV2lramU2ZVJBeFVjRE9xZ1NaUVNzMDlVYW1RVW5GQS1MdzZ3VnhEY1BIZTYxV3hjVUczcC1EZw?oc=5",
+            "published": "2026-12-18T00:43:00+03:00",
+            "tier": "T2"
+          },
+          {
+            "title": "TCMB'den bankacılık ücretlerine yeni düzenleme",
             "source": "bloomberght.com",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeVB5c3pTa25UQWFvQ084c3IwV0FTZ1YyWjFEcVhpWkdjS0hyS29SU0g0V3I3TXF3a1AwbnpUbmFFU3lsdGNTek53Z3p3bzR2SW5LM3loMUdZcFV6YlJnUEpwV3BGQlZDMk1Wa2RxdDFEUms1SGNKenRIaXZqLVE4cnNFcFhXdWFCZ2c?oc=5",
-            "published": "2026-12-17T00:11:44+03:00",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUGZQQmNvS2VHQUlmbnE5bVI5YWhiRldjbnBnUmpVUEJUcUtwWnJuYzJQQjBEOHdBeElQSHNHSlppWXJVREw5MmxqQkR5akZrZ1VteGRobk9HRVZCSnNpZEZsR0ZVMExweTBLeXBsTWpuVVlOczU5OTEwT0hySnZYTGcxbkh4bU5tTVE?oc=5",
+            "published": "2026-12-18T01:01:36+03:00",
             "tier": "T1"
           },
           {
-            "title": "Son Dakika... TCMB reeskont ve avans faiz oranlarını yeniden belirledi",
-            "source": "cumhuriyet.com.tr",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQnUyWThFS1d1UVlsd2JKMGs5VlBzUF9VQmlNd0ZNdlBGcDczRFUwN0EzMWtwbW5qRzZxMnRFdXNjUVhCcmp3UlhKVGpKMEdMbjlfUmh5TWpVb2hoX1dOa1gtYl94aUxkTFhCdFBmYW9OazRCeUdqaGNEXzZuT1o0MzRuLVVGNU9PMWUzaWdacUdKdGYwZHktbVV1T3gtNTIzN0o4bE1hZEdtcTRiRnE3dC1nSQ?oc=5",
-            "published": "2026-12-17T00:19:00+03:00",
+            "title": "Para transferlerinde yeni dönem: EFT ve FAST ücretleri değişiyor",
+            "source": "birgun.net",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaUcxVkw5LXpYS0V2SWFfSnVDQ0NRRF9YVWxwU2xIQ1Z0UVJROEpfaEhlUDdudlRRWDZ1YTQ2TzdLLTh1dzlEaHlVZDRXWlpsRDBEWU51WUk1X3BOS2V6MW9XYzlCUlZxTV9jeEhRUkJnT0Zia0xVRGpOU1ViX1J6LTJiUWhzUzY2cGwySzVneFIxZWY4VlptV0lvV082Qk9y?oc=5",
+            "published": "2026-12-18T13:08:00+03:00",
             "tier": "T2"
+          },
+          {
+            "title": "1 Ocak'tan itibaren değişecek | 2027 EFT ve FAST ücretleri belli oldu: Para transferi kaç TL olacak?",
+            "source": "evrensel.net",
+            "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPUGFSQjl6RXhyUDNUbTNtSnJ2OTUwc0ZYMTZvNWh6MUo3YVhMVnJ1UkZaOXVndlhUVXNwYWdHRFJmZU5SVUFGaTVkZGlkcS1zQlBfYlZGajAzeUVscHhVMlJ3ZWRQcEFaMkg2eUVsLW9xeTlsLVlqMmJraUlXbDVMT05ZM0ZmZVJUeWktdUxuMk1iRlNPREdJd2w2OS14X1MwWEtia0VRdmtFc2l6WkY0OXI2QU5UZWNBRDNBNjlNMnRGMGpiWllRYlZyOEVoU1dpX1hMSjJ1VXpjSVJLQWhobXJfeFE5RWZjQ1BMWDhObURfSk5UcHlLVjdFYmFBYXdmVXFhSGpJSVpEUVl4Wmo2ODRVbGxjbzhpaUZtR0YzVG1fZ2tRNGc?oc=5",
+            "published": "2026-12-18T13:49:00+03:00",
+            "tier": "T3"
           }
         ],
         "origin": "llm"
       },
       {
         "event_type": "MAKRO_SEKTOR",
-        "direction": "OLUMLU",
-        "severity": 2,
+        "direction": "BELIRSIZ",
+        "severity": 3,
         "confidence": 90,
-        "summary": "TCMB rezervleri toparlanma kaydederek 144,3 milyar dolara ulaştı.",
-        "source_count": 3,
-        "first_seen": "2026-12-17T14:46:00+03:00",
-        "trusted": true,
+        "summary": "TCMB 2027 Yılı Para Politikası metnini yayımlayarak ana çerçeveyi paylaştı.",
+        "source_count": 1,
+        "first_seen": "2026-12-18T21:22:00+03:00",
+        "trusted": false,
         "evidence": [
           {
-            "title": "Merkez Bankası rezervleri 144,3 milyar dolar oldu",
-            "source": "trthaber.com",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRV9ENVJCZU50SUt6NlB0TERhcWtDRlIySTZkX1p5dWtuUjZjeFBhTDcxVTEweDRTcGNfbDU5aXdjVzZPdHcxT3B3d3p0blpFSTRUaTNZRkpYZUhxYVVnam10ajVpM2h2OWRRajlzRTluZElVOG5vQ1A1RlI5eXo2WmNWVTJ4YWZWUGVBUE5kNVdmVHNGSWM0QTJHX0k3UUJL?oc=5",
-            "published": "2026-12-17T14:46:00+03:00",
-            "tier": "T1"
-          },
-          {
-            "title": "TCMB rezervlerinde toparlanma",
-            "source": "bloomberght.com",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QQm1xZ05JMmhfNkFJLURkS3FrX3NXejVLYUFwdkVuTlE1UGlXcFFLUXota3AyekxHcDU5bzF5cExlT1d3REtWdnNsUDFJbHJLY1Z4ei14YXFLeUVKUGlJYUtteXBzTEoteENSNFUyWFdBa0k?oc=5",
-            "published": "2026-12-17T14:46:58+03:00",
-            "tier": "T1"
-          },
-          {
-            "title": "TCMB rezervlerinde artış",
-            "source": "haberturk.com",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CV3RiNk84TkxzN21XR3V1R1RZU29xeXo5NnJoZW9MRWpkQ2NTbmJaREVGUmlEZDVwcThDVVhsX01zYlp5RHprb2Uyd3FaZVAta1BIYllaUDY2bFJnckpvbGZjYmdSUEgteWdISkFHQjFVekM0?oc=5",
-            "published": "2026-12-17T15:49:40+03:00",
+            "title": "TCMB 2027 Yılı Para Politikası'nı yayımladı",
+            "source": "bigpara.hurriyet.com.tr",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOHowWlFhZ2t2N21QbHhURlAwTGJsTUNrSTJscXE1cDlrRE42Rjd6azRPY09oajNXMU5KRXROQ19hQWRHTGVpaE1MdDRLQS15SlFwNl9EcXRVUURDYWVubWRxNFRwZEQwOW8wOXNBMWgyVElmUHRGXzk4bDdZUUFlbG1WeWE5U2ZRMS1iTlhPdjdpVEVDQVlnR3hSc2hXb1BQNl9CM3EtNzdqRzRmX01NRXhvNkI?oc=5",
+            "published": "2026-12-18T21:22:00+03:00",
             "tier": "T2"
           }
         ],
         "origin": "llm"
       }
     ],
-    "summary": "TCMB, reeskont ve avans faiz oranlarında indirime gitti."
+    "summary": "TCMB bankacılık ücretleri, EFT/FAST komisyonları ve kredi kartı oranlarına yeni düzenleme getirdi."
   },
   "gemini": {
-    "tarih": "2026-12-16",
-    "grounding": 2
+    "tarih": "2026-12-18",
+    "grounding": 1
   },
   "makro": [
     "18 Aralık: 2027 Para Politikası Metni"
   ],
   "skor_karti": {
-    "toplam_kayit": 16,
+    "toplam_kayit": 18,
     "tamamlanan": 15,
     "hepsi": {
       "n": 15,

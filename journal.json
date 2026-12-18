@@ -454,12 +454,56 @@
       "veto": "REJIM",
       "sonuc": {
         "durum": "BEKLIYOR",
-        "gun_sayisi": 1,
+        "gun_sayisi": 2,
         "giris_acilis": 327.5,
         "g1": 1.07,
-        "max_lehte": 1.76,
+        "max_lehte": 3.44,
         "max_aleyhte": -0.31,
         "first_hit": "YOK"
+      }
+    },
+    {
+      "id": "2026-12-18-GARAN-TREND",
+      "tarih": "2026-12-18",
+      "symbol": "GARAN",
+      "tur": "TREND",
+      "ref_fiyat": 139.8,
+      "stop": 131.88,
+      "hedef": 155.65,
+      "rr": null,
+      "rejim": "RISK_OFF",
+      "skor": 4,
+      "haber": {
+        "event_type": "YONETIM_ORTAKLIK",
+        "severity": 2,
+        "source_count": 3
+      },
+      "veto": "REJIM",
+      "sonuc": {
+        "durum": "BEKLIYOR",
+        "gun_sayisi": 0
+      }
+    },
+    {
+      "id": "2026-12-18-PGSUS-TREND",
+      "tarih": "2026-12-18",
+      "symbol": "PGSUS",
+      "tur": "TREND",
+      "ref_fiyat": 167.9,
+      "stop": 156.44,
+      "hedef": 190.83,
+      "rr": null,
+      "rejim": "RISK_OFF",
+      "skor": 3,
+      "haber": {
+        "event_type": null,
+        "severity": null,
+        "source_count": null
+      },
+      "veto": "REJIM",
+      "sonuc": {
+        "durum": "BEKLIYOR",
+        "gun_sayisi": 0
       }
     }
   ]
