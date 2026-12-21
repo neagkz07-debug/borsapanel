@@ -3,38 +3,39 @@
     "hata_gun": "2026-10-26",
     "haber": [],
     "pazartesi_gun": "2026-10-26",
-    "ozet_gun": "2026-12-18"
+    "ozet_gun": "2026-12-21"
   },
   "son_calisma": {
-    "zaman": "2026-12-18T22:47:05+03:00",
+    "zaman": "2026-12-21T19:54:39+03:00",
     "mod": "close",
     "durum": "TAMAM",
     "kuru": false,
     "uyarilar": [
-      "Arama doğrulaması kullanılamadı (ücretsiz katmanda kapalı olabilir); atlandı [ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on]"
+      "Arama doğrulaması kullanılamadı (ücretsiz katmanda kapalı olabilir); atlandı [ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on]",
+      "Yapay zekâ sınıflandırması yapılamadı; kural yedeği kullanıldı [ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again ]."
     ],
-    "son_bar": "2026-12-18"
+    "son_bar": "2026-12-21"
   },
   "saglik": {
     "ardisik_hata": 0,
     "veri_eksik": [],
     "veri_bayat": false,
     "haber_ok": true,
-    "yapay_zeka_ok": true,
-    "son_basarili": "2026-12-18T22:47:05+03:00"
+    "yapay_zeka_ok": false,
+    "son_basarili": "2026-12-21T19:54:39+03:00"
   },
-  "haber_zamani": "2026-12-18T22:47:05+03:00",
-  "llm_ok": true,
+  "haber_zamani": "2026-12-21T19:54:39+03:00",
+  "llm_ok": false,
   "pozisyon_durum": {},
   "cooldowns": {},
-  "guncelleme": "2026-12-18T22:47:05+03:00",
+  "guncelleme": "2026-12-21T19:54:39+03:00",
   "rejim": {
     "label": "RISK_OFF",
     "index": "XU030.IS",
-    "close": 13918.55,
-    "sma20": 13681.18,
-    "sma50": 14117.76,
-    "usdtry_1d_pct": 0.31,
+    "close": 14054.83,
+    "sma20": 13687.01,
+    "sma50": 14095.95,
+    "usdtry_1d_pct": 0.06,
     "fx_shock": false,
     "available": true
   },
@@ -45,35 +46,15 @@
       "symbol": "GARAN",
       "type": "TREND",
       "action": "BEKLE",
-      "close": 139.8,
+      "close": 140.8,
       "score": 4,
       "sector": "BANKA",
       "entry_zone": [
-        138.4,
-        140.5
+        139.39,
+        141.5
       ],
-      "stop_loss": 131.88,
-      "target_price": 155.65,
-      "lot": null,
-      "risk_tl": null,
-      "notional": null,
-      "net_rr": null,
-      "reason": "Piyasa rejimi RISK_OFF",
-      "veto_kind": "REJIM"
-    },
-    {
-      "symbol": "PGSUS",
-      "type": "TREND",
-      "action": "BEKLE",
-      "close": 167.9,
-      "score": 3,
-      "sector": "HAVACILIK",
-      "entry_zone": [
-        166.22,
-        168.74
-      ],
-      "stop_loss": 156.44,
-      "target_price": 190.83,
+      "stop_loss": 132.94,
+      "target_price": 156.52,
       "lot": null,
       "risk_tl": null,
       "notional": null,
@@ -82,341 +63,18 @@
       "veto_kind": "REJIM"
     }
   ],
-  "haber": {
-    "AKBNK": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "DIGER",
-          "direction": "OLUMLU",
-          "severity": 2,
-          "confidence": 75,
-          "summary": "BIST 100'de yabancı payı en çok artan hisse Akbank oldu.",
-          "source_count": 1,
-          "first_seen": "2026-12-17T09:39:00+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "BIST 100'de Yabancı Payı En Çok Artan Akbank, En Çok Azalan Tofaş Oldu",
-              "source": "borsagundem.com.tr",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZnNKZlE1YXBGRU5nT0dBQXVrOVJVTUwwaFBpTXg5OHhoUXVPdVBXbzcxWnpQSVU3NGJjZ08yaVl3X0RIcmFFMy1BQ0VPd0c1U2IxSnBZZmNrNzRPaVN0T3J4MloyeXc4OTFVOF9fb0pGeTk4ZlN2T0dtUXNjSlNoa0ZaTk1yQ2RzM1lablVzTTNmWFUwMWg5RU9iZl9fR3Rr?oc=5",
-              "published": "2026-12-17T09:39:00+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "BIST 100'de yabancı payı en çok artan hisse Akbank oldu.",
-      "confidence": null
-    },
-    "ASELS": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "MAKRO_SEKTOR",
-          "direction": "OLUMLU",
-          "severity": 2,
-          "confidence": 70,
-          "summary": "Türkiye ile Mısır arasında savunma sanayii yol haritası imzalandı.",
-          "source_count": 1,
-          "first_seen": "2026-12-17T11:06:33+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Türkiye ile Mısır Savunma Yol Haritası İmzaladı, ASELSAN Hissesi Yerinde Saydı",
-              "source": "t.co",
-              "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1WN0RzN254Sjl0ZkdTenYyV0ZITDVZV0JzUEpXMW5YZjRlemFkcGdScWdlWGhRNHE3ZW84?oc=5",
-              "published": "2026-12-17T11:06:33+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "Türkiye ile Mısır arasında savunma sanayii yol haritası imzalandı.",
-      "confidence": null
-    },
-    "ASTOR": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "DIGER",
-          "direction": "OLUMSUZ",
-          "severity": 2,
-          "confidence": 75,
-          "summary": "Astor Enerji için hedef fiyat aşağı yönlü revize edildi.",
-          "source_count": 1,
-          "first_seen": "2026-12-17T15:42:52+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Astor Enerji (ASTOR) için hedef fiyat düşürüldü",
-              "source": "hisse.net",
-              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVkpvS21IWDBtbUJzejA5blFnQ0JjZE9rQ0xjUWNaWW93Zlc5djVFeG55cmJIVW5kUzQtMGotd2VMenlEVV9YdmFNU3hhV3FUeXhpUkJoM3VZSGkwV3FObkxMTTB2dkpLR1RrMmVTRW1FdDFPTzQwRmdacUZad1hSU3FlZXprM0HSAYwBQVVfeXFMTnJxS2FSNzFqZ2NTb0FzOXFnUmdmOURIRVFZeUlxVVhqREt4ajZOVlM1N1Nra0l0TTBoRk1nMmFEYndUbWYyM0wxUk02S2J5RkxDZldWVldiQXFzZGZBLXNJYml2MHRIMGxlMjNBQ3hNWkVRdVJjX2UzWjNZWVpPNWdNZ18yY24zUVZmWVM?oc=5",
-              "published": "2026-12-17T15:42:52+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        },
-        {
-          "event_type": "DIGER",
-          "direction": "OLUMLU",
-          "severity": 2,
-          "confidence": 70,
-          "summary": "Bank of America'nın alım listesinde Astor Enerji ilk sırada yer aldı.",
-          "source_count": 1,
-          "first_seen": "2026-12-17T22:47:38+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "BofA 1,8 milyar TL’lik alım yaptı: ASTOR listenin başında",
-              "source": "paratic.com",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSU9oV0tCbVRKUk5DckhTT19CcWhBMHBzcUdBVVNjV0Itd0ZrRjVUUlVweElUZGJPbTVQd0hVSzQyc2t5RWoySzBIT0NhUEViU1V5Z2xwZDFsY0pIYkxjY2VQSXp6V3hNN0pZQzNMN09aTGZZWElKaENYS3A5RGhiNTNR?oc=5",
-              "published": "2026-12-17T22:47:38+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": true,
-      "summary": "Aracı kurumlar tarafından hisse hedef fiyatının aşağı yönlü revize edilmesi.",
-      "confidence": null
-    },
-    "GARAN": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "YONETIM_ORTAKLIK",
-          "direction": "OLUMLU",
-          "severity": 2,
-          "confidence": 90,
-          "summary": "Garanti Bankası 170 milyon TL tutarında pay geri alımına ilişkin açıklamada bulundu.",
-          "source_count": 3,
-          "first_seen": "2026-12-17T19:27:36+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Garanti Bankası’ndan (GARAN) geri alım açıklaması",
-              "source": "rotaborsa.com",
-              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0ybW1qd2lGOEk0MEx4RnhCYXpxX0pLTnNJcmhtNzBnWTRGQUVfb3ZoSUV0aGVoTExONl82NHBpbHItUGMwbXhYWE9vOFBoUl90RzNQUW1QaWVvQmdrWTE0NF9QY0x1TGhWSGdrQXkxbTEzeFU3eXB5Nzk1a3E?oc=5",
-              "published": "2026-12-17T19:27:36+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "Garanti Bankası'ndan (GARAN) geri alım açıklaması",
-              "source": "iscihaber.net",
-              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaW45eF9GaC1QQUFOb0ZvMDE4a0gxN2R4c2lVQ3JuMUt2Q01MNFF6aDlfaVVNb2lZeXhIMlhnY2hVeUVDcUVfb0wtOFh4SWxXZWtfX1NBcEJIZTdwcTUzRTJxemQ0S0pCd0R2LVBUSFJ1RTlaWFhPVFdjVUlVSVdudzBNOUczUnZ0UnBGbHhyNXM?oc=5",
-              "published": "2026-12-17T19:30:51+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "GARAN: Garanti Bankası'ndan 170 Milyon TL'lik Geri Alım Açıklaması",
-              "source": "finanshatti.com",
-              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdXlPVndzUlFzVFVpVHE4V1NxSkJaZ3BvTEN0dFVyTUZ1VlVxYnBPM2N3T1hfZ2ozZXU5YzJfbmpkc3BQOGVzTXhvZk5aVFB1OW5VODdYVl9wZWZBOGoxZWJUUlJYbU1GbS15QmV0aC00eloxeUpFcEU0cEg4S3F0S1NOQUNXWmFqT3k5MA?oc=5",
-              "published": "2026-12-18T19:08:09+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "Garanti Bankası (GARAN) Pay Geri Alımı Detayları",
-              "source": "finanshatti.com",
-              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42YUQ1NVg4TjU4SVI2bWVLT1VMQXJIUTU5Y04yTGxJamdzYkd0cWlMZE5CRHRIeWs4YXpEekdZbENPcXhhbEwtWEpiU01lQWxJNG9MVDllUy1FaGYwYlZvdlhBSUlSSWJxcTBIS1hlb3FSVnR1ZURONg?oc=5",
-              "published": "2026-12-17T19:38:44+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "Garanti Bankası 170 milyon TL tutarında pay geri alımına ilişkin açıklamada bulundu.",
-      "confidence": null
-    },
-    "SISE": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "OPERASYONEL",
-          "direction": "OLUMLU",
-          "severity": 2,
-          "confidence": 85,
-          "summary": "Şişecam bir yurt dışı yatırım sürecini başarıyla tamamladığını duyurdu.",
-          "source_count": 1,
-          "first_seen": "2026-12-18T18:24:00+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Şişecam (SISE) bir yurt dışı yatırımını daha tamamladı",
-              "source": "rotaborsa.com",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUDVQUnYydU92elFMM1ZuVXNwNEp5TWRaTTdHNU0wUVRUazY0Sjl4OE9vdVpmMm9QRElQbjgzU2ZUMnlzX1E0c3l0Z0lJVENOOVROYVZFWW5MWDhVZlU5NjZ1U2xKdmhqc3pwOGNvMG1LWk1vSWZ6clNHOHdKMmFPTw?oc=5",
-              "published": "2026-12-18T18:24:00+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "Şişecam bir yurt dışı yatırım sürecini başarıyla tamamladığını duyurdu.",
-      "confidence": null
-    },
-    "TOASO": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "DIGER",
-          "direction": "OLUMSUZ",
-          "severity": 2,
-          "confidence": 75,
-          "summary": "BIST 100 genelinde yabancı payı en çok azalan hisse senedi Tofaş oldu.",
-          "source_count": 1,
-          "first_seen": "2026-12-17T09:39:00+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "BIST 100'de Yabancı Payı En Çok Artan Akbank, En Çok Azalan Tofaş Oldu",
-              "source": "borsagundem.com.tr",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZnNKZlE1YXBGRU5nT0dBQXVrOVJVTUwwaFBpTXg5OHhoUXVPdVBXbzcxWnpQSVU3NGJjZ08yaVl3X0RIcmFFMy1BQ0VPd0c1U2IxSnBZZmNrNzRPaVN0T3J4MloyeXc4OTFVOF9fb0pGeTk4ZlN2T0dtUXNjSlNoa0ZaTk1yQ2RzM1lablVzTTNmWFUwMWg5RU9iZl9fR3Rr?oc=5",
-              "published": "2026-12-17T09:39:00+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": true,
-      "summary": "BIST 100 içinde yabancı yatırımcı payı en çok gerileyen hisse konumunda olması.",
-      "confidence": null
-    },
-    "TRALT": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "SOZLESME_SIPARIS",
-          "direction": "OLUMLU",
-          "severity": 2,
-          "confidence": 85,
-          "summary": "Türk Altın İşletmeleri GES (Güneş Enerjisi Santrali) anlaşmalarını tamamladığını açıkladı.",
-          "source_count": 2,
-          "first_seen": "2026-12-17T18:18:37+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Türk Altın İşletmeleri (TRALT) GES anlaşmalarını duyurdu - Rota Borsa",
-              "source": "t.co",
-              "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9BMVl6d0VPRjUzZVJKUHNfWl9WTUMya2RaUlZhbEtRNDZrS0V5eGNQMFRnSEhoa24ybzJB?oc=5",
-              "published": "2026-12-17T18:18:37+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "Türk Altın İşletmeleri (TRALT) GES Anlaşmasını Tamamladı",
-              "source": "finanshatti.com",
-              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPU2szQlNVUWhxZGEydUxhZldrS1p6ZjBDQVhLUEMyeldVTmRJS0lJUGg3VXpJUENROHE4TnljWW5vallibG9HN3VMaFpVN2hxQzA4LXlKZHdQXzJENkVrNTcxNVdGcEV4VHlPLTI2dEFheG1aTkdRX3l5MHVpekNZZnVzZFlpSEVKYzhSTnZiaHI?oc=5",
-              "published": "2026-12-17T18:25:55+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "Türk Altın İşletmeleri GES (Güneş Enerjisi Santrali) anlaşmalarını tamamladığını açıkladı.",
-      "confidence": null
-    }
-  },
+  "haber": {},
   "haber_genel": {
-    "events": [
-      {
-        "event_type": "MAKRO_SEKTOR",
-        "direction": "BELIRSIZ",
-        "severity": 3,
-        "confidence": 85,
-        "summary": "TCMB bankacılık ücretleri, EFT/FAST komisyonları ve kredi kartı oranlarına yeni düzenleme getirdi.",
-        "source_count": 4,
-        "first_seen": "2026-12-18T00:43:00+03:00",
-        "trusted": true,
-        "evidence": [
-          {
-            "title": "TCMB'den kredi kartı ve para transferi kararı: Yeni oranlar belli oldu",
-            "source": "sozcu.com.tr",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM3hSd3I4a2R4Y2FOcTdSLTk4UVZxRkp0TXBzTDdVSGE5OE1RSnNpWEZMeWlEYWVpejRrOGZSUkh0YUJiRk1Qcjd5NXBTS2l3WlZmcElWdF9LQmZMeGs1QWJza1hUTUNTTWRYQ2kxWi13ZEEyLVJKaFVGNjdPSHIwMTNURTREdklfVElrbjJRVWs0NFoxUmM1TTFLQ3owdGoxUFJrT9IBqgFBVV95cUxNSk5zYlNPcHlDMXdHMnJXUWpFOS1zd1lKUGdVb3VqLVNGQ0RiVTFtaUp3MWRVbU5BR3E0d211Ny1JbDBKb283NGN1V2p6SGZBcG8wdmJYRlIwOEwxRk1IV0M0LXNaNVNzUzdwT2g5YWlZSG9xV2lramU2ZVJBeFVjRE9xZ1NaUVNzMDlVYW1RVW5GQS1MdzZ3VnhEY1BIZTYxV3hjVUczcC1EZw?oc=5",
-            "published": "2026-12-18T00:43:00+03:00",
-            "tier": "T2"
-          },
-          {
-            "title": "TCMB'den bankacılık ücretlerine yeni düzenleme",
-            "source": "bloomberght.com",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUGZQQmNvS2VHQUlmbnE5bVI5YWhiRldjbnBnUmpVUEJUcUtwWnJuYzJQQjBEOHdBeElQSHNHSlppWXJVREw5MmxqQkR5akZrZ1VteGRobk9HRVZCSnNpZEZsR0ZVMExweTBLeXBsTWpuVVlOczU5OTEwT0hySnZYTGcxbkh4bU5tTVE?oc=5",
-            "published": "2026-12-18T01:01:36+03:00",
-            "tier": "T1"
-          },
-          {
-            "title": "Para transferlerinde yeni dönem: EFT ve FAST ücretleri değişiyor",
-            "source": "birgun.net",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaUcxVkw5LXpYS0V2SWFfSnVDQ0NRRF9YVWxwU2xIQ1Z0UVJROEpfaEhlUDdudlRRWDZ1YTQ2TzdLLTh1dzlEaHlVZDRXWlpsRDBEWU51WUk1X3BOS2V6MW9XYzlCUlZxTV9jeEhRUkJnT0Zia0xVRGpOU1ViX1J6LTJiUWhzUzY2cGwySzVneFIxZWY4VlptV0lvV082Qk9y?oc=5",
-            "published": "2026-12-18T13:08:00+03:00",
-            "tier": "T2"
-          },
-          {
-            "title": "1 Ocak'tan itibaren değişecek | 2027 EFT ve FAST ücretleri belli oldu: Para transferi kaç TL olacak?",
-            "source": "evrensel.net",
-            "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPUGFSQjl6RXhyUDNUbTNtSnJ2OTUwc0ZYMTZvNWh6MUo3YVhMVnJ1UkZaOXVndlhUVXNwYWdHRFJmZU5SVUFGaTVkZGlkcS1zQlBfYlZGajAzeUVscHhVMlJ3ZWRQcEFaMkg2eUVsLW9xeTlsLVlqMmJraUlXbDVMT05ZM0ZmZVJUeWktdUxuMk1iRlNPREdJd2w2OS14X1MwWEtia0VRdmtFc2l6WkY0OXI2QU5UZWNBRDNBNjlNMnRGMGpiWllRYlZyOEVoU1dpX1hMSjJ1VXpjSVJLQWhobXJfeFE5RWZjQ1BMWDhObURfSk5UcHlLVjdFYmFBYXdmVXFhSGpJSVpEUVl4Wmo2ODRVbGxjbzhpaUZtR0YzVG1fZ2tRNGc?oc=5",
-            "published": "2026-12-18T13:49:00+03:00",
-            "tier": "T3"
-          }
-        ],
-        "origin": "llm"
-      },
-      {
-        "event_type": "MAKRO_SEKTOR",
-        "direction": "BELIRSIZ",
-        "severity": 3,
-        "confidence": 90,
-        "summary": "TCMB 2027 Yılı Para Politikası metnini yayımlayarak ana çerçeveyi paylaştı.",
-        "source_count": 1,
-        "first_seen": "2026-12-18T21:22:00+03:00",
-        "trusted": false,
-        "evidence": [
-          {
-            "title": "TCMB 2027 Yılı Para Politikası'nı yayımladı",
-            "source": "bigpara.hurriyet.com.tr",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOHowWlFhZ2t2N21QbHhURlAwTGJsTUNrSTJscXE1cDlrRE42Rjd6azRPY09oajNXMU5KRXROQ19hQWRHTGVpaE1MdDRLQS15SlFwNl9EcXRVUURDYWVubWRxNFRwZEQwOW8wOXNBMWgyVElmUHRGXzk4bDdZUUFlbG1WeWE5U2ZRMS1iTlhPdjdpVEVDQVlnR3hSc2hXb1BQNl9CM3EtNzdqRzRmX01NRXhvNkI?oc=5",
-            "published": "2026-12-18T21:22:00+03:00",
-            "tier": "T2"
-          }
-        ],
-        "origin": "llm"
-      }
-    ],
-    "summary": "TCMB bankacılık ücretleri, EFT/FAST komisyonları ve kredi kartı oranlarına yeni düzenleme getirdi."
+    "events": [],
+    "summary": ""
   },
   "gemini": {
-    "tarih": "2026-12-18",
+    "tarih": "2026-12-21",
     "grounding": 1
   },
-  "makro": [
-    "18 Aralık: 2027 Para Politikası Metni"
-  ],
+  "makro": [],
   "skor_karti": {
-    "toplam_kayit": 18,
+    "toplam_kayit": 19,
     "tamamlanan": 15,
     "hepsi": {
       "n": 15,
