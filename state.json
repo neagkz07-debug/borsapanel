@@ -6,13 +6,12 @@
     "ozet_gun": "2026-12-21"
   },
   "son_calisma": {
-    "zaman": "2026-12-21T19:54:39+03:00",
+    "zaman": "2026-12-21T22:16:33+03:00",
     "mod": "close",
     "durum": "TAMAM",
     "kuru": false,
     "uyarilar": [
-      "Arama doğrulaması kullanılamadı (ücretsiz katmanda kapalı olabilir); atlandı [ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on]",
-      "Yapay zekâ sınıflandırması yapılamadı; kural yedeği kullanıldı [ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again ]."
+      "Arama doğrulaması kullanılamadı (ücretsiz katmanda kapalı olabilir); atlandı [ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on]"
     ],
     "son_bar": "2026-12-21"
   },
@@ -21,14 +20,14 @@
     "veri_eksik": [],
     "veri_bayat": false,
     "haber_ok": true,
-    "yapay_zeka_ok": false,
-    "son_basarili": "2026-12-21T19:54:39+03:00"
+    "yapay_zeka_ok": true,
+    "son_basarili": "2026-12-21T22:16:33+03:00"
   },
-  "haber_zamani": "2026-12-21T19:54:39+03:00",
-  "llm_ok": false,
+  "haber_zamani": "2026-12-21T22:16:33+03:00",
+  "llm_ok": true,
   "pozisyon_durum": {},
   "cooldowns": {},
-  "guncelleme": "2026-12-21T19:54:39+03:00",
+  "guncelleme": "2026-12-21T22:16:33+03:00",
   "rejim": {
     "label": "RISK_OFF",
     "index": "XU030.IS",
@@ -63,14 +62,202 @@
       "veto_kind": "REJIM"
     }
   ],
-  "haber": {},
+  "haber": {
+    "ASTOR": {
+      "sentiment": "NOTR",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "DIGER",
+          "direction": "OLUMSUZ",
+          "severity": 4,
+          "confidence": 90,
+          "summary": "Astor Enerji, BIST 30 ve pazar değişikliği kararlarına karşı Borsa İstanbul'a resmi itiraz başvurusunda bulundu.",
+          "source_count": 7,
+          "first_seen": "2026-12-19T23:18:34+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Astor Enerji Hissesi Neden BIST 30’dan Çıkıyor?",
+              "source": "paramedya.com",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY2V0aUJEVHhmRzZSeVpqTW9rT1pRR09pQ3ZmOHljakd6bHR2WDVLY3oxc0czRW1FdTR5a3J1aG9na0pvNVE4RWJSS19OaGxidHZZeDFtOUdVMF9iRE14VC1kTlQwY3hXUnFzcEo3Q1dRY1ZYbWR6MERlMkViX3VzYTN0WUtEM1RXRjhZM25oTdIBlAFBVV95cUxNc3A2enFJVkVTdFhRTUJKcUdlSFZaeU5PTzJfRm8wbXI5clNHWFUwMEpxckxDT2ZDQUZxaWI2UWlDQUY5ZmJ3bXJIdXJjVEJ3NV9CWTVGNmlZZWxnWXZUcG9JRGlGTHNQRmxFR1J0bF9FMDE5dzgzY0tzeTdXZVJrQUEybVFNV1lqR2sxekhtaHY1RUo0?oc=5",
+              "published": "2026-12-19T23:18:34+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Astor Enerji’den (ASTOR) kamuoyu açıklaması",
+              "source": "rotaborsa.com",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WUmdGX05qOTI3TlMxQ2VJQ0NpT2hEa0VLdWRlN1NvLXZTNHVkdm5LTzBiX0l5OHBGcGdLVEJOeG1JbmZFbVZmYWdEakpMdmg0U2NvZk1RNjZ2NVpuRU1LZkxyZUNFSl9Dbk1TT3ZSV0c5WFE?oc=5",
+              "published": "2026-12-20T20:13:22+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "ASTOR Enerji’den Pazar ve Endeks Değişikliklerine İtiraz",
+              "source": "borsagundem.com.tr",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRURVblBld2JFcWh4clRxU2trSEpINE5ObFQ1U19rc2tHUG1lZUxtdDREdjFjMGtheEE5QkpyUlIxZm1XdEVkNW1yeTUyMXFDY1BwQ2tpaW5yZk10YzRSRmtBWm9xRElYOUlEUzhYUmVka3lBV1hMZmowV29Hd2hjdXlHeGhUekhYc2hZTURvaw?oc=5",
+              "published": "2026-12-20T20:59:00+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Astor Enerji'den Borsa İstanbul'a başvuru: Endeks kararı değiştirilsin",
+              "source": "cnbce.com",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMHo4c25rNndZYkU2S3FpbzBqR3pGZG0tNWlQanlqOTFsb1dkOVk3SlZ4RmNBY0xYelNycGtPZFI2ZGVFeW9LdzBPRkZQUFVfOHpISnQyTFpva0syQnVZZm1CSmdCYVlDTGgtTk10U3oyUWxMbDNDLWw4Z21jTE9OY3owV1BRU01vdFRYNUtHN29xN3lmd1JneS11YnhGc3dMbXB2Qg?oc=5",
+              "published": "2026-12-21T07:48:50+03:00",
+              "tier": "T2"
+            },
+            {
+              "title": "Astor Enerji'den pazar değişikliğine itiraz! Başvuruda...",
+              "source": "hisse.net",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYlRLSFZRVWhoTWVleE9naVN6Z25yM0xmOUVuaVQyZ3JCSXcxY2d3VGUxVjJHU1IzbEN4SjB1WEF1Z2RsTlhOX2pYeHpFbEoxazVVOUplLWlfNWhQb1l1czRWYmxrcmhfY016SFRHR3BhZW9sZGxrLVhqZVpUVUlGaGg4aUlvSVdwSWt1RWw1RFpBSHVRdU42bHRvemHSAaIBQVVfeXFMTVM5TW41Mm44WWNEUzNMSDh4U29zNjBBME9ud3g5UHJTTVJwenFfWGFhemxfWENFcDhtSXctdU5VY0R6X0EzREJFWmR2OHJfM1dfT0c1REJpREtJVkZrRmN3am90SGUxMnU4eUNzbjhWV09PZjZpbEpCZGM1T3R3ZTd2QXQ5NkhsX3cxTEpLMVNkVFFXWFJWaEh6NGhtNDA1VGtB?oc=5",
+              "published": "2026-12-21T07:56:50+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Astor hisse neden düştü? Ana Pazar kararı ve şirketin itirazı",
+              "source": "habercitv.com.tr",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOclExT3djNVZENlVJNm1BVTh6RGRnSWlMVDNuUmJaMzJYTXVDZkhHMDdyUjY5c1JTeEhxcDJmaWtFal9TVTJqcGdELWl2QUl4cm5LVEwxMmRHMWJxU1lDUUU4eklNMW03WldBN2tMTVlxcnNQWnk2YVNwWm9id01HVlkyTlNfbE01c3BCRmxfMzVQOXM?oc=5",
+              "published": "2026-12-21T11:00:00+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        },
+        {
+          "event_type": "SOZLESME_SIPARIS",
+          "direction": "OLUMLU",
+          "severity": 2,
+          "confidence": 90,
+          "summary": "Astor Enerji, Alman bir şirketle 63,5 milyon euro büyüklüğünde yeni bir sözleşme imzaladı.",
+          "source_count": 1,
+          "first_seen": "2026-12-21T08:20:56+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Astor Enerji Alman şirketle anlaştı! 63,5 milyon euroluk...",
+              "source": "hisse.net",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdEJqWVVZUUZpRUl2QmdOc3pRbzhndkF4cEhPVjJtNExiN213Vmxoc0YyRC01Z3ZVeDhwd2Q1QzJRYmlLVmtJMFYtbGQ3RHE4eGkzUUs5UElRUjIzaDl4UVRGVjN5dWtjNzFBOHpMNjhhWGlFZlQ4TmtmSnVTd0ZmZ2xRN0xBVzVFaHVXcTJHYVduaFB4X2RlNVhJMNIBoAFBVV95cUxQYUptNlNYSU55RV84cEg0ZVRWdXF2Q0hBVjRMU3gwNHJ2M3poM2Z0cllkRmp5aVVKSW1BazMweG14OHN2YW92djRiRjRYLXIwbE9yb2sydkhhTHJoYWZVa011My1PT2JUeXBmTXlOWm1kc0hvNTYzZGVXZE5pVnctTnN2ZlV6SDVDVDFpakVyYnFaZk1tcXROQ3JWQnZiOW8z?oc=5",
+              "published": "2026-12-21T08:20:56+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": true,
+      "summary": "BIST 30 endeksi ve pazar değişikliği kararı ile buna bağlı hukuki/idari itiraz süreci.",
+      "confidence": null
+    },
+    "TTKOM": {
+      "sentiment": "NOTR",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "YONETIM_ORTAKLIK",
+          "direction": "OLUMLU",
+          "severity": 2,
+          "confidence": 85,
+          "summary": "Türk Telekom, pay geri alım programı kapsamında 478 bin adet hisse alımı gerçekleştirdi.",
+          "source_count": 2,
+          "first_seen": "2026-12-21T19:24:13+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Türk Telekom (TTKOM) Geri Alım Programı Güncellendi: 478 Bin Adet Pay Alımı",
+              "source": "finanshatti.com",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM1RiVFdXLW1NU3NJeDJZNHJYSjJrQ010dTBYWFNLeW5jZjhnTE91c2l6NkZFVzZXR1VnRk9KblZHZVVoa0FPUDZhWUE2Q2ZXa19Gel9hTHJTd29CRElTMTVYdVhxTmhNeXZ4Z0l2WnV4T2daaWd3b0lQV1NjMzFBU2hGRjVfZ0h5dWRzTGFuZ1dsT1RLQ3FOY3hLNA?oc=5",
+              "published": "2026-12-21T19:24:13+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Türk Telekom’dan (TTKOM) pay geri alımı",
+              "source": "hisse.net",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SUlF1RkVQdmRpSld1QVhBeW93NktwbXFWZ1VvV1hhbklkU0p1Y0Z3WUdzUW1hTWJJQWFiN1RnREF0Zmh5dEowNTNuTmJEUmJaUW5vbFNuTmxUSmZoXzFvenI4RW9nZnB4V0VwUndYSDgwT0dicFlSTzdmVUvSAYIBQVVfeXFMTk9NMTNiNVFYbFdWUWNSM2k2aDRKLUhHb0ZnVXgxQVlTTS1FN1llSko3ZldFbkI0SFJXTV93UllydG11NGllLVpqTlh3d1NQdnNtZWQ2ekllQ1U1aDFSLU5MZDhMQlk2TXBoSFZjMFg3LXhZbzdfdUVuY1dQektEbnRuZw?oc=5",
+              "published": "2026-12-21T19:37:32+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": false,
+      "summary": "Türk Telekom, pay geri alım programı kapsamında 478 bin adet hisse alımı gerçekleştirdi.",
+      "confidence": null
+    },
+    "YKBNK": {
+      "sentiment": "NOTR",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "KREDI_BORC",
+          "direction": "OLUMLU",
+          "severity": 2,
+          "confidence": 85,
+          "summary": "Yapı Kredi Yatırım, 1,03 milyar TL nominal değerli finansman bonosu ihracını tamamladı.",
+          "source_count": 1,
+          "first_seen": "2026-12-21T18:25:29+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Yapı Kredi Yatırım, 1,03 milyar TL’lik finansman bonosu ihracını tamamladı",
+              "source": "tr.investing.com",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb0tDYk54ell6MmFyN2NnREg3dWJ4a0FoOWQwa2VDZUViY2F6SkYyTEFRRDB6MU00U056MVRTUFMwcXVmVEdRZXVTczA4RnNMdDNxU3k0OG9iWERoVlpSSnFoakNqZmk3bEVIdXl3R3BYN0xQLXVyUTJFT19wa2dlM05STkd2a2NEcERYaHR4bmhER0tWNnRZVmZrVS0ydDdRejFPMDFsbHdkekpXTVJvN19GOGcycWpPTWlzNFZ1N0Y?oc=5",
+              "published": "2026-12-21T18:25:29+03:00",
+              "tier": "T2"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": false,
+      "summary": "Yapı Kredi Yatırım, 1,03 milyar TL nominal değerli finansman bonosu ihracını tamamladı.",
+      "confidence": null
+    }
+  },
   "haber_genel": {
-    "events": [],
-    "summary": ""
+    "events": [
+      {
+        "event_type": "MAKRO_SEKTOR",
+        "direction": "OLUMSUZ",
+        "severity": 3,
+        "confidence": 90,
+        "summary": "TCMB verilerine göre imalat sanayi kapasite kullanım oranı ve reel sektör güveni aralık ayında düşüş kaydetti.",
+        "source_count": 3,
+        "first_seen": "2026-12-21T10:03:00+03:00",
+        "trusted": true,
+        "evidence": [
+          {
+            "title": "TCMB açıkladı: İmalat sanayinde kapasite kullanımı azaldı",
+            "source": "dunya.com",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMmRtRmc4SG9vMUtlNFNfb3FONEN0dV82b1NHSXJENWhBNWZNV2M2Wk9fZl9iSmhkSkRKenRpZWFLcnRMejZCZndXV21VaXZ6T3FielJ6QnhvV0NOaDZ4QUdwQmhCSkxJVVJ2YzRmOW9CaFNHYV83Nnk4c0kyQi1FZXBrOWpLbVh3X3RxVzNubl9VSkxpN3gyOXYxcF9FT3pKYVE?oc=5",
+            "published": "2026-12-21T10:03:00+03:00",
+            "tier": "T1"
+          },
+          {
+            "title": "SON DAKİKA! TCMB sanayide yıl sonu tablosunu açıkladı: İşte kapasite kullanımında son durum",
+            "source": "sabah.com.tr",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORzFJY2RPNTBjN1V6TlFNRW01bEZudHdsT3JMM0c2bnNZUUZSY0t6R2FzQmpHWEZZbXdFaFNidVZxZkdLV3MzRUxlTXFENFdISUZEbVlHSFRXX1JZXzE5cFJOWTR6TjNTR0tqOUhOeE05Z0VTNTZoU2NVcHU2VHBzY19JcDk4X09nU1JqUmt6Yjhwai01OHhJc0Z1QkVlZE1BNnlmeGIzVm52R1h6cWZERVJKZkVqcHR1cmJXcVJKRjEtbnJ6dkpZZlhR0gHMAUFVX3lxTE5XNy1scUZzODJFbkVFV1VQZkF3VlNOQVdLTWF6STNYOXFveHdYZ0Rwbm9zeVUwZXRCaEk4ME43S2dkQTlJRjhUQ3RpX2g2UXhNRDBIeFU2cWlxOFk2eDVZeGJUWXpJME5uVU9VQ0QyRDNVREVCa2pPdFB0aDRhUUNRa1BpYWRWaW1CeFA0WXhmalowM0lrOEF3ckhhcXR3bkoweVljdlFXNUZKMnd0SWpQNFlmM0lULXJfXzF6LWhuTDVNUnRaaFRGWU1ySA?oc=5",
+            "published": "2026-12-21T10:14:32+03:00",
+            "tier": "T2"
+          },
+          {
+            "title": "TCMB açıkladı: Reel sektörde güven aralıkta geriledi",
+            "source": "paratic.com",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NV2xFcFhxdjZHUnJkT1hFcEtvc3R6Smg5YzZwOC1ZN3VnZWIwdmZLQ0VablpJeExzaGRGV2FWMS1Sb3JuY1ZsS0pIODZtTk05U2dhZ0V6aHRLNXNvSWZXTUNLM1lUcGhSRjFFVEx0Mjk0cWsyOVlucGtzc0o?oc=5",
+            "published": "2026-12-21T10:27:00+03:00",
+            "tier": "T3"
+          }
+        ],
+        "origin": "llm"
+      }
+    ],
+    "summary": "TCMB verilerine göre imalat sanayi kapasite kullanım oranı ve reel sektör güveni aralık ayında düşüş kaydetti."
   },
   "gemini": {
     "tarih": "2026-12-21",
-    "grounding": 1
+    "grounding": 2
   },
   "makro": [],
   "skor_karti": {
