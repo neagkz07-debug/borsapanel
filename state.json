@@ -6,7 +6,7 @@
     "ozet_gun": "2026-12-22"
   },
   "son_calisma": {
-    "zaman": "2026-12-22T20:01:53+03:00",
+    "zaman": "2026-12-22T23:52:40+03:00",
     "mod": "close",
     "durum": "TAMAM",
     "kuru": false,
@@ -22,13 +22,13 @@
     "veri_bayat": false,
     "haber_ok": true,
     "yapay_zeka_ok": false,
-    "son_basarili": "2026-12-22T20:01:53+03:00"
+    "son_basarili": "2026-12-22T23:52:40+03:00"
   },
-  "haber_zamani": "2026-12-22T20:01:53+03:00",
+  "haber_zamani": "2026-12-22T23:52:40+03:00",
   "llm_ok": false,
   "pozisyon_durum": {},
   "cooldowns": {},
-  "guncelleme": "2026-12-22T20:01:53+03:00",
+  "guncelleme": "2026-12-22T23:52:40+03:00",
   "rejim": {
     "label": "RISK_OFF",
     "index": "XU030.IS",
@@ -90,7 +90,7 @@
   },
   "gemini": {
     "tarih": "2026-12-22",
-    "grounding": 2
+    "grounding": 3
   },
   "makro": [],
   "skor_karti": {
