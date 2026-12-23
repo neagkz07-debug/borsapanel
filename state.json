@@ -6,7 +6,7 @@
     "ozet_gun": "2026-12-23"
   },
   "son_calisma": {
-    "zaman": "2026-12-23T17:55:44+03:00",
+    "zaman": "2026-12-23T19:46:50+03:00",
     "mod": "close",
     "durum": "TAMAM",
     "kuru": false,
@@ -22,20 +22,20 @@
     "veri_bayat": false,
     "haber_ok": true,
     "yapay_zeka_ok": false,
-    "son_basarili": "2026-12-23T17:55:44+03:00"
+    "son_basarili": "2026-12-23T19:46:50+03:00"
   },
-  "haber_zamani": "2026-12-23T17:55:44+03:00",
+  "haber_zamani": "2026-12-23T19:46:50+03:00",
   "llm_ok": false,
   "pozisyon_durum": {},
   "cooldowns": {},
-  "guncelleme": "2026-12-23T17:55:44+03:00",
+  "guncelleme": "2026-12-23T19:46:50+03:00",
   "rejim": {
     "label": "RISK_OFF",
     "index": "XU030.IS",
-    "close": 13893.21,
-    "sma20": 13693.57,
-    "sma50": 14073.79,
-    "usdtry_1d_pct": 0.06,
+    "close": 13892.73,
+    "sma20": 13693.54,
+    "sma50": 14073.78,
+    "usdtry_1d_pct": 0.04,
     "fx_shock": false,
     "available": true
   },
@@ -46,15 +46,35 @@
       "symbol": "THYAO",
       "type": "TREND",
       "action": "BEKLE",
-      "close": 339.25,
+      "close": 339.0,
       "score": 3,
       "sector": "HAVACILIK",
       "entry_zone": [
-        335.86,
-        340.95
+        335.61,
+        340.69
       ],
-      "stop_loss": 320.58,
-      "target_price": 376.59,
+      "stop_loss": 320.33,
+      "target_price": 376.34,
+      "lot": null,
+      "risk_tl": null,
+      "notional": null,
+      "net_rr": null,
+      "reason": "Piyasa rejimi RISK_OFF",
+      "veto_kind": "REJIM"
+    },
+    {
+      "symbol": "PGSUS",
+      "type": "TREND",
+      "action": "BEKLE",
+      "close": 168.1,
+      "score": 3,
+      "sector": "HAVACILIK",
+      "entry_zone": [
+        166.42,
+        168.94
+      ],
+      "stop_loss": 156.42,
+      "target_price": 191.46,
       "lot": null,
       "risk_tl": null,
       "notional": null,
@@ -70,11 +90,11 @@
   },
   "gemini": {
     "tarih": "2026-12-23",
-    "grounding": 1
+    "grounding": 2
   },
   "makro": [],
   "skor_karti": {
-    "toplam_kayit": 22,
+    "toplam_kayit": 23,
     "tamamlanan": 16,
     "hepsi": {
       "n": 16,
