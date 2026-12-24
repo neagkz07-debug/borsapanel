@@ -6,13 +6,12 @@
     "ozet_gun": "2026-12-24"
   },
   "son_calisma": {
-    "zaman": "2026-12-24T17:53:01+03:00",
+    "zaman": "2026-12-24T19:40:47+03:00",
     "mod": "close",
     "durum": "TAMAM",
     "kuru": false,
     "uyarilar": [
-      "Arama doğrulaması kullanılamadı (ücretsiz katmanda kapalı olabilir); atlandı [ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on]",
-      "Yapay zekâ sınıflandırması yapılamadı; kural yedeği kullanıldı [ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again ]."
+      "Arama doğrulaması kullanılamadı (ücretsiz katmanda kapalı olabilir); atlandı [ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on]"
     ],
     "son_bar": "2026-12-24"
   },
@@ -21,21 +20,21 @@
     "veri_eksik": [],
     "veri_bayat": false,
     "haber_ok": true,
-    "yapay_zeka_ok": false,
-    "son_basarili": "2026-12-24T17:53:01+03:00"
+    "yapay_zeka_ok": true,
+    "son_basarili": "2026-12-24T19:40:47+03:00"
   },
-  "haber_zamani": "2026-12-24T17:53:01+03:00",
-  "llm_ok": false,
+  "haber_zamani": "2026-12-24T19:40:47+03:00",
+  "llm_ok": true,
   "pozisyon_durum": {},
   "cooldowns": {},
-  "guncelleme": "2026-12-24T17:53:01+03:00",
+  "guncelleme": "2026-12-24T19:40:47+03:00",
   "rejim": {
     "label": "NOTR",
     "index": "XU030.IS",
-    "close": 14054.48,
-    "sma20": 13748.15,
-    "sma50": 14027.19,
-    "usdtry_1d_pct": 0.27,
+    "close": 14071.11,
+    "sma20": 13748.98,
+    "sma50": 14027.52,
+    "usdtry_1d_pct": 0.26,
     "fx_shock": false,
     "available": true
   },
@@ -46,15 +45,15 @@
       "symbol": "PGSUS",
       "type": "TREND",
       "action": "BEKLE",
-      "close": 164.8,
+      "close": 165.2,
       "score": 3,
       "sector": "HAVACILIK",
       "entry_zone": [
-        163.15,
-        165.62
+        163.55,
+        166.03
       ],
-      "stop_loss": 152.93,
-      "target_price": 188.55,
+      "stop_loss": 153.33,
+      "target_price": 188.95,
       "lot": null,
       "risk_tl": null,
       "notional": null,
@@ -63,14 +62,632 @@
       "veto_kind": "RISK"
     }
   ],
-  "haber": {},
+  "haber": {
+    "ASTOR": {
+      "sentiment": "NOTR",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "DIGER",
+          "direction": "OLUMSUZ",
+          "severity": 2,
+          "confidence": 95,
+          "summary": "Borsa İstanbul, şirketin Yıldız Pazar başvurusunu reddederek dört endeksten çıkarılmasına karar verdi.",
+          "source_count": 5,
+          "first_seen": "2026-12-22T20:25:22+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Astor Enerji (ASTOR) Endeks Başvurusu Borsa İstanbul Tarafından Reddedildi",
+              "source": "finanshatti.com",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUThFTFRpbWJYanJwbmFvY1N0d2pKaGlTVlNTYUlXWjEzSUJKdnNfUmRidk5xaktQMWdFb3FReW9nWlI3empfVmRpTTRLbVVPQWlrdFlpc0d3VXhBQ1czM1YzSkJsQWVFa2lBbUhXQkZnWjJlNExTNjBmZ1hMWUpOYmh4X1czT3dsRGpSWTZZWDNmbHRwUGRYUHdDSjZjQQ?oc=5",
+              "published": "2026-12-22T20:25:22+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Astor Enerji’nin Yıldız Pazar’da kalma talebine ret",
+              "source": "borsagundem.com.tr",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYV9pbENqQzgwckc0SXFBME5PV1h2ajZLS1YyS1lXSWxuOVdJMkgwWG45OW1OSFlfSWlJTWk4VFlfalZLZUxwUTF2VEhONjlKcThfelJBVTdPejY5ZnJqOUJ0MDhRT3pMaWpjOTU3eFh2TnBpSk9UNF84dm5Qajd5aENmRjhUMUU?oc=5",
+              "published": "2026-12-22T20:42:00+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Astor Enerji’ye Borsa İstanbul’dan kötü haber! Başvurusu reddedildi",
+              "source": "paramedya.com",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdk5MX0xGX0hONFhYMnhvUVJEakhkUDVzaFFpcER5bGk3OE5qVXRLTlM2TG4yNWlXVFJFMURsc2gxRUdfN25jMHJsSHppVm9IcmRqLWhiTHVNRFU2NWloc29CWUY1cHZBaDlNMk1IWmQ3X1JMcFFycVNSZTN4X1pxTDNBUEh2MWhFb2hDZ1VxeEFBdTVNRjFuaWRGNlMyWkFndW9IWTh0MlPSAa4BQVVfeXFMT1hZX0R0ZWhDUzU2WldvbmdUaU52YmhBd3dzZmMxMTJYV2x6OXFnRmJnMkl6ZklNSGM1UExDeTVIb2JtTWZneHVPdDRldFNBamVud0JhbEZRYUIzLU1sY3NNdXB3aVBHUmV1dDg1dXRMTHFRNjRLMjhUdjFzbUhCRXRwMGNUOE5OTlVpS3RMR2dEVG5CdmdNQk9xOTItN0xUQjFQYndLQ2NDcVJqcWtB?oc=5",
+              "published": "2026-12-22T21:45:00+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Borsa İstanbul'dan ASTOR'a ret! Dört endeksten çıkarılacak",
+              "source": "hisse.net",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVGFVcmRNSTRUanRZX2w4UjRGNExXWmh4VnFzSFhKbFFUaFZza0NtanppX1h3bHRmVDBBX3g4ZU1aVE5MbmZqdDMzeG94ZFFfR3ZrSjhOQ3hMZkZEdkE5RTVVOXRSdWZjX2xxaUZRdFl4Y2I1QjRwZlJaVUpzQ1J5RUJLdHBKa0pxU3BlY0xtRmFBUFA2aGd30gGcAUFVX3lxTE5UbzdRWDlCaVMyWlN0Q3lOU0wwUHl2UkFDSEppM192a3RRNHd5MERLVFI3WTAzMGluMFVrd3JTbEpFclRFZTM4UGlnQlo3UzIwZDRRWnpMSmthTXpmWk0wbUdBY0MydUx5UDl5SHZHdFpZcEFvZ1pTblRhZWU5QmRBVUwzOUZBblQ4S1NwV3JsZ0V4OHRQOG5rTVpPVQ?oc=5",
+              "published": "2026-12-23T08:55:49+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "ASTOR hissede kritik karar! Borsa İstanbul itirazı reddetti",
+              "source": "saraymedya.com",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWFCYU4xWmVLTjUyMnc1Y0RSLW1QelZHcDNYbjQtcTQ1Y3U5VlBVS0c4MWxLb2p5a0lrdXRhNWpYZVRQNVVQeGJicDdKNW42LVhDYmhacHNKTXFUaWJfWk5HbDNaM0tlZTdibUdUTWdJMXd2U1YxNm81TmlEbFplcjlGdkNOTkVSSUxRQ0hxdXR3V1V0UW9sM1d3YXF3NFoz?oc=5",
+              "published": "2026-12-23T11:39:00+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        },
+        {
+          "event_type": "KAR_BILANCO",
+          "direction": "OLUMSUZ",
+          "severity": 2,
+          "confidence": 85,
+          "summary": "Astor Enerji'nin 3. çeyrek bilançosunda net zarar açıkladığı bildirildi.",
+          "source_count": 1,
+          "first_seen": "2026-12-24T13:40:15+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Astor Enerji (ASTOR) 3Ç26 Bilançosu: Net Zarar Ve Operasyonel Güç",
+              "source": "finanshatti.com",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM1J0cnFDcGlOT1d4c1dEUFBCTDhBOUJCQ3gzTDlJUkVITXZnemZWOHhLNUpqMWNlb2tmNkNSTVJ0TjctRkxMUW9FeEViS3FWR3lJOG9BQ3ZZTjdCOW92U3ZaZjRFRGNJMzBzbzVndTdsZ0ZXYVQ3YWhON0NEZTdmc3laNEZ4M1oxdDVmMUgxbnlDUjg?oc=5",
+              "published": "2026-12-24T13:40:15+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": true,
+      "summary": "Borsa İstanbul tarafından Yıldız Pazar başvurusunun reddedilmesi ve dört endeksten çıkarılacak olması kurumsal fon çıkış riski barındırmakta",
+      "confidence": null
+    },
+    "EKGYO": {
+      "sentiment": "NOTR",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "YONETIM_ORTAKLIK",
+          "direction": "OLUMSUZ",
+          "severity": 2,
+          "confidence": 85,
+          "summary": "Emeklilik yatırım fonu satışıyla şirketteki payı yüzde 3 sınırının altına indi.",
+          "source_count": 2,
+          "first_seen": "2026-12-23T16:50:48+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Emeklilik yatırım fonu Emlak Konut GYO’da (EKGYO) yüzde 3 sınırının altına düştü",
+              "source": "rotaborsa.com",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOTg2Q3Y2aF83aGxaRUpSOER3ZEFxcmV5N2tEa3kyT19BckFwR1g0RXJWejRDc0ZHNkprZXRLUHZEc0pQOVJOM2ZPNmp1NnhoTVhGWHlEU2hSSUJBcXVqTGZxcmEwZmxfdC1EUjRQc2oza0RVOXVoTVhvdWxDVEVESHotWWhiMlczTVZMSGxpb1FSRDJab3QteHZ3aTBCR1NxRVE?oc=5",
+              "published": "2026-12-23T16:50:48+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Emlak Konut GYO hisselerinde fon satışı",
+              "source": "hisse.net",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wVTJ1TVgyQXJ6NkwybU54cGtZV2p0WWVkUGJ4TWRRdGtVcm14UFk2VnFwc1VsUDh6amloMHJMWXE4cVdNUENzbGtaR21BUEV6aDZKUkFnYWJzTTdJWVhjXzBvNlhpc2ZvZ1l2RW1fS0J4Tzk0Yy0wR0JVNmpfSEXSAYQBQVVfeXFMTWZBQjdBUjJMVE5qVzNqR1N2Ry1UNERZMDZ3b0Z5RVhiUkhxalMzMkF5cUZlTDgzSUczbmFQeDVDUnJ2MWh0WkdJSktEdGZtS2NqdklURWVxby03RWJRTWdwQkNvMjJyUnlfak9rWndFWUxCeGtUT05hcU9NWEZkeGdMUkls?oc=5",
+              "published": "2026-12-23T17:13:22+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        },
+        {
+          "event_type": "SOZLESME_SIPARIS",
+          "direction": "BELIRSIZ",
+          "severity": 2,
+          "confidence": 80,
+          "summary": "Emlak Konut, portföyündeki iki arsa ihalesine ilişkin KAP açıklaması yayımladı.",
+          "source_count": 1,
+          "first_seen": "2026-12-24T09:49:00+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Emlak Konut’tan iki arsa ihalesine ilişkin açıklama",
+              "source": "borsagundem.com.tr",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGpFamh6NkdSUm5xZmt0a0E1VmI1a2o3NGk5TWlLMm5ZUUJudUJuQlZLY3YxcWU1TU9vd1pFVG10U2FuRWxOeGEtdHEyb3dJdFpHV2N5WWdJRkRhZFBMSEswQy1HZU9QSVFsRHRyMmdKR25TaVljRG9EcTVoZFdXT1FhRkxWWTFk?oc=5",
+              "published": "2026-12-24T09:49:00+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": false,
+      "summary": "Emeklilik yatırım fonu satışıyla şirketteki payı yüzde 3 sınırının altına indi.",
+      "confidence": null
+    },
+    "EREGL": {
+      "sentiment": "NOTR",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "BEDELSIZ_SERMAYE",
+          "direction": "BELIRSIZ",
+          "severity": 2,
+          "confidence": 90,
+          "summary": "Erdemir, kayıtlı sermaye tavanının artırılması yönünde karar aldığını duyurdu.",
+          "source_count": 1,
+          "first_seen": "2026-12-23T19:28:33+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Erdemir Ereğli Demir Çelik’ten (EREGL) sermaye tavanı artırımı kararı",
+              "source": "rotaborsa.com",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUzlyOWNuNHdEQ0QwQlh5Z2hvSzNBWDdJWkJXZTRuMUY0Mkh4TzhvVDdFSDFOeFE0b3VWYlJBcmp0Q283NXgtMnBSRWt6WlktRkE0QUJHRkd2bFFpRXRBdzZDUVdHQkUyalFteHdOMTAzMjVteVUzZE1SZGtvRVZaX19lNllJRmhrejVuSW5KeVBfUUE?oc=5",
+              "published": "2026-12-23T19:28:33+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": false,
+      "summary": "Erdemir, kayıtlı sermaye tavanının artırılması yönünde karar aldığını duyurdu.",
+      "confidence": null
+    },
+    "FROTO": {
+      "sentiment": "NOTR",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "DAVA_CEZA_SORUSTURMA",
+          "direction": "OLUMSUZ",
+          "severity": 3,
+          "confidence": 95,
+          "summary": "Rekabet Kurumu'nun otomotiv sektöründe iş gücü piyasasına yönelik soruşturmasında yer aldığını KAP'a bildirdi.",
+          "source_count": 5,
+          "first_seen": "2026-12-22T23:00:59+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Rekabet Kurumu'ndan otomotiv sektörüne soruşturma: Ford Otosan da listede!",
+              "source": "cnbce.com",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUEVjTFp4NkVHdVR1M2R5eWk5OGcxdDRpeklBV3AxREdVTTVhNUxrVFYwU3FNUk1HQk5TQ0xqbE5wTnVFUVROczFnNVF0cGc4dVlUZEN3bGE0YzJtR1Y4Zm5mTVFYakhYY1gteE1VMEl6UzI3blh1a2lBRzZiMFVUWmp1Q3RTOTRRTXhmZF95Tl8xdHhhX1hQOHdrZWwtNnl0TUhLWUpIMmxLTGJKSWc?oc=5",
+              "published": "2026-12-22T23:00:59+03:00",
+              "tier": "T2"
+            },
+            {
+              "title": "Rekabet Kurulu'ndan otomotiv devlerine soruşturma! Ford Otosan da listede",
+              "source": "bursahakimiyet.com.tr",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUnpPNW9uVDE0YWFQNDJCaDBFY0Q0VGpoeTF0ckE3QWV2WkZjeXdOOWtza0JkanNHalVOeXFjcUw1b2pJVWlEWWhGdnVYcmIyVjlUakt5a0xBRGtjcHVZUUpRelJJVWhaMjhLa0ZZdE03RUtlRnBkd0lrNW1rOXNpbi1RYWpDNkROaEJpM0xMblEwQ1lqaWhkVzFBOVJUZUxrSkoxX1dQNEhLd0lLdnUxaG9laGFRaF9EQXlVRE45RQ?oc=5",
+              "published": "2026-12-23T10:23:06+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Otomotiv şirketlerine Rekabet soruşturması, Ford Otosan iş gücü piyasası soruşturmasında şirketin de yer aldığını KAP'a bildirdi",
+              "source": "patronlardunyasi.com",
+              "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNnktN2pyalF5eXFmTS05RHFnRjhSeGJueVJZYlRXcUFNSDdEeExlR0xFQ3FaZ1hVU19uSk9ZRGlsQVpwWE5nc2pHQTVoZUExS0hRd2FJdi1Fa01JN3RaSUEtVE9NRUFTN1VLWDJVeDZtRUFtZXI3XzFjYm5PNVBmWjFBVTFObzAyRTQ4QnhtR3JjMUE2b19JVVZmWTdlQ1NfYldxMVBad3d4dEJvbi1yZVJ3WU9sWHpMMF8wdF9IeTFqWGM5X05QQjMwUFNFNUJ2T1lkUkhBVDlPTVgwVDVDRGVzNXoyblhTWTM1Y1E5LXI?oc=5",
+              "published": "2026-12-22T23:10:00+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Rekabet Kurulu'ndan otomotiv sektörüne soruşturma: FROTO da...",
+              "source": "hisse.net",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdXlEQ2k5bkgtWjlVMjhzbWExVEswNUw2eHhZZDJhY2wxZTBveGpfdl9YM25rV3VCc1k3dExHZFdYaGxxWVNTRnZMUVNFakhlSVhUQ1ZVVnJ4bzVlcjFKN0p0RDlCczRNdmtrNTJ3TDl1WjFaaTktQXJETldldFRuRDJYMTlyMmNKQ1l4RWZNTlNnRk00bENrRTdpd1RzOGRibDI00gGoAUFVX3lxTE51UmdLNld1WHBIbVBLT01weGF5T21zZkdaQzY4X0VBQWJuSWJWRUdDdFBrMlFPNV9UdGFveU0tcmgzZHBla2xtdE5LSHNqc1cxSThRUnk5NVRIU2IxM1BQMkFXVTkxRnhrcFJFNXNfcEVfMWtXVmYycnBLaEZobW9aRDY2b1RreGVMeTBqNHJEZWxpanBjZVlBQnF4SmRUQkVnYXBqRFBtSA?oc=5",
+              "published": "2026-12-23T08:03:31+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Ford Otosan dahil otomotiv şirketlerine iş gücü soruşturması",
+              "source": "n24.com.tr",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdm5xOHRpSU5RSlhTaS00VkRJQUVTNkNxQWpqR1VjLXdxc2JWNkN3N3pUdUJ0TnhGdkktb1diWEgxcjl2RHFoejdXYUp0OUszYmd5NVZXLXpURlBQMTkzZVQ4Q2xKeWNQVnE2WFUtSm9QWEF3MVo0OTRlRDhPcUpyai1ELUtHWUFYcUJwS0x2WQ?oc=5",
+              "published": "2026-12-24T00:07:31+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": true,
+      "summary": "Rekabet Kurumu tarafından iş gücü piyasasına yönelik başlatılan sektör soruşturması idari para cezası ve itibar riski taşımaktadır.",
+      "confidence": null
+    },
+    "ISCTR": {
+      "sentiment": "OLUMLU",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "DIGER",
+          "direction": "OLUMLU",
+          "severity": 4,
+          "confidence": 95,
+          "summary": "İş Bankası azami 15 milyar TL tutarında ve 1 milyar adede kadar pay geri alım programı başlattı.",
+          "source_count": 5,
+          "first_seen": "2026-12-22T20:33:45+03:00",
+          "trusted": true,
+          "evidence": [
+            {
+              "title": "İş Bankası'ndan azami 1 milyar adet C Grubu pay geri alma kararı",
+              "source": "foreks.com",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUGRXTjM2Vkw3YlpNR0VCM2N1ekNtYUFLcDN3NVVaOHJKNzNKY3psbUNneUJJNXM1c3YydEsyOWdETUNzcVF0WEkyOTdUeVBjWHg0aXBNOHZXU1BGdUlud3RWTWIteW8zN2ZyZXZWaWdwVG5lN0JmbWxDb3gzYndxeTlUYVRIRW1JMlBSQVQ1a0twdUt1OEhILVl0ZDEtd3NzNml5MEwwSkRpcE8ySFF4UnVkVllVY1F2emZZRlRHeXptU21mNkFLc0h3SC1LVWtHWkxjWFZhUVpfckRpMWc?oc=5",
+              "published": "2026-12-22T20:33:45+03:00",
+              "tier": "T2"
+            },
+            {
+              "title": "İş Bankası’ndan 15 milyar TL’lik pay geri alım kararı",
+              "source": "borsagundem.com.tr",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbTJ3YzNRdF9xTmZaWmV2em5ZQkNtZVExMUJxQkxBN05TTVp6MEdEUWJuMFFaMEl1clhzWmktOElhQVVRN2FQd0xGTlVzT2JDSld5TG1BaE5HUTBLQkl1dXMtX1JYaTlPSmNIZnRNNHgzaDNfSWM4SGl2azlqNXJPbFJfVnlCc2ZyMWc?oc=5",
+              "published": "2026-12-22T20:53:00+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "İş Bankası’ndan 15 milyar TL’lik hisse geri alım kararı!",
+              "source": "paramedya.com",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYTNCZEFuZnROeEVaMUcwTmkwN05mMFUwRmMtTGtSbVZBUGJidTFxc2ZTdkYzX2d2dHR2eUt4ZGZpSjVGbXEwUGotOUZRZkNIYnAtN2NmQ0xoeGNpZFZ6UXdRZ1R2YmZZaGw4OU5lV19vSzBjQjBKYldPZ1VDRlA1Si0zd09neFNjWTBOemVZblFCei12OWhpdDRR0gGfAUFVX3lxTE9uam9WYVBRY0JIb2ZTTTdiN2NEczJQN0FzMlU2UW5rYk1oMUZ0U2J6YVhnQ3ZZd3hyaVo4bzQ3MDdSUXZKaE1GNXNQU2dWdEtOWTByb1B4UFNKUDFaRVFfSTRvMFpITmNRWVhoMmwzT2VsS1lvb0JfX3JkLTNwNHAxMDc3V2NrcWxzVUtoMVhaN2ZWRTJzM2pUVk4yZ1k1bw?oc=5",
+              "published": "2026-12-22T22:40:06+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "İş Bankası 15 milyar liralık hisse geri alım programını başlattı",
+              "source": "bloomberght.com",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdGQyM1FXUFlvY2Q0LS1lM0NYNUIxUmVkRlBfNlJJTTRPQ2FvQ2dra0lhdnpQUmhyVjQ1YWQxdVVNdkd0cU56aWc4X1E0aE5qb0tvQ1JENlM1b0M3WGxxLWVOVEdNRDYyb2Nsc25zNmZ1Mjk3eDF1aU95YV9ZM0YzeVZzbFVuX3MyeGY1QVVTaDRHeFgxTFFFd0h1YW9leW4xQ3c?oc=5",
+              "published": "2026-12-22T21:09:02+03:00",
+              "tier": "T1"
+            },
+            {
+              "title": "İş Bankası’nın 15 milyar liralık hamlesi borsayı ateşledi! Hisseleri uçuşa geçti",
+              "source": "paramedya.com",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaTA5VXByLTFndUxmREc2UGxIVmdCU0lsa3ZZM2hrS3RkR1Q3c3FLVXlfNU5OZzYzWm1XZWRFMDlHdENaY2ktVmNJWW1wdG81Ti02d1lLQU1sN25zTmxVZHpnX1cwOUhvOTlrUnZNZGZTNmU0Z01VWmw4cEgwRGNRT3dlNTF3NFV5bkVrTmFkbFBxNDdIUjBGYVJFazllZjVySXhKWHNoRDFQZ1hMejA4VGVDaHplSkgzc3VJ0gHAAUFVX3lxTE16U0M2SnVVbGEzNjJvT3BYT29LSmNMMzhyX1Zab2VJMVBEZ3I0dUN4OGFvM2hDTUJ0NEdXa2JWWTJmUG16amVvSjBxQ2czY2VwZ015T0laX3d2Y2htUkdWcmQ4T0tjV0V5a2dQdUxTdHUyWE1ZMENOSXc3bXMwdWJ0OWJmNGwyU09jc2J5V0ZWRXdpSU0weDZJdTNhTG9CU1dlcXJmTXdjLUhBMEtKLTF6UWZUa2RLN24zUldHMWJINw?oc=5",
+              "published": "2026-12-24T11:23:45+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "İş Bankası'nın geri alım hamlesi: Hisseler yükselişe geçti",
+              "source": "gazetepencere.com",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYktaREJiM2dXdkxmcHJJRGN2M0RmSFpyRXMtZ25QQ2pKMHBkZ2duSFNpSGxxbVVsNXd2NHhxQkQxMjZ4eC1yNHEyRmNXZTd5WTBMUFh2YWRCT0dCbFhSTi0yMm02eTBSUUF0NC1KbHpEdzhkNENVQzZpdVg2azVQT3JfMWZkclhiLWVaVlhpTmhkX0VBdWI5Si1qdFoybm5ITnEwMg?oc=5",
+              "published": "2026-12-24T12:27:09+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": false,
+      "summary": "İş Bankası azami 15 milyar TL tutarında ve 1 milyar adede kadar pay geri alım programı başlattı.",
+      "confidence": null
+    },
+    "KCHOL": {
+      "sentiment": "OLUMLU",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "YONETIM_ORTAKLIK",
+          "direction": "OLUMLU",
+          "severity": 3,
+          "confidence": 95,
+          "summary": "Kingfisher ile ortaklığını sonlandırarak Koçtaş hisselerinin tamamını devralma kararı aldı.",
+          "source_count": 7,
+          "first_seen": "2026-12-23T12:26:00+03:00",
+          "trusted": true,
+          "evidence": [
+            {
+              "title": "Koçtaş'ta yeni dönem: Koç Holding hisselerin tamamına sahip olacak",
+              "source": "dunya.com",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWhRWFAwZmppd0lwWnAxY2JNUmlpRjl4R25iOVNYc1pGYzVpdlhJcHdqZmc0RTV5WUpqZGtNWllmYTJFWWtnYU9uMFMzSUZfOFd0R2VIWjltLVZTejNQWTgtVy1nU09KcEk5Vm05b00wbXZIZThJWE9YdmJXYjNrZ1VXNjJoaTVKeWlWRVRKWC04WnJfUllneXlyWVRLY2w0VV9UdC1paUF5RFc3RUdR?oc=5",
+              "published": "2026-12-23T12:26:00+03:00",
+              "tier": "T1"
+            },
+            {
+              "title": "Koçtaş'ta 26 yıllık ortaklık sona eriyor: Koç Holding hisselerin tamamını alıyor",
+              "source": "cnbce.com",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeThkdkRGTzVFM0JySlRFb3p1bVd1OUxRRkx6Y3BLOGVFMVFVd0VvVk5rUk5VTEhaWmZnMGh4V05tdVVRUzRjNUw3STVzak5kZThpa1BWNFQwSEkwX1hycDBESzJfM29VaWo2R25oZG1YdUhYTjRpY2dHcmtNc3BGaWlQbm93T2c0dF95a1ZtaG9kVVhpU1p5SjJvc1RINWRYWjhMT1hPR01RSXlCU0V3T2JKNA?oc=5",
+              "published": "2026-12-23T12:47:25+03:00",
+              "tier": "T2"
+            },
+            {
+              "title": "26 yıllık İngiliz ortaklığı sona eriyor: Koç Holding hisselerin tamamını alıyor!",
+              "source": "ekonomi.haber7.com",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZWdMWG5LbmRaYXJaa0taU0JXUW1mM3NuTFQtaUhUVlhqaDlGOVZGYlp2M1h2YlJKaG1GNk1wOVl3TEZBT1NnUjFfVGN1Z3hiWXQyaHVWT1VRdzluc1YzQ1N1VHpCeENOQld3SFpKZGhDMHBkdW4zS2ZrT0VrUURwVmtYTVhidEV5eG85b0dTMGJlbGRTZ0p6bU9KVFJWd21ITFprUllHNmdFT1pNU1RSSGJsUXRhR2hCNnh2Z08xcUpPY3VRc3fSAcgBQVVfeXFMT3JmSE53amR6U1F1UV9RcURPYVRheE9OQ2U4MW5XT29SeXJMZC15dlhvakctRUNUODk2eFRQTUl4MUhpNmJ2cTJiTUNCalpqa3ZOMnczWWxjb3hRUFlyOXJKUFVUUkxnSTZBRldUemYyeGM4U2N5eE92X0tkQkdrcGo2T0F1TVRrd0s1dUI4OFFndkRwYTd3RGZUdmdIUFhucDZNX2JFc0xBeXpxWl9tZ19na19ibS1qcmxocUZ3OW1FZzZRc3V0S0g?oc=5",
+              "published": "2026-12-24T10:13:00+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Koç Holding'den Koçtaş hamlesi: Hisselerin tamamını devralıyor",
+              "source": "ekonomim.com",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcFE2clFUbDc5cnV6S2tsR3BQQ2E4LUMtY08tQktFZU9nVE9UbENsdngwVHM5LTNBOFNSb05Ndi1mWFB5NGI1bUctS2xnc0Q5cTJLUmVXeUZYbHdZZkhpS2NhczJKanZGSUZ5Y1hINE1uVUFMZHNZOFhIRTExMWl0QzdMNWJYNzNPOFVCMkEtV01DUEpqY1ZLWUpiUnhwUUcyQmo0UmxwRFZpc29oelE?oc=5",
+              "published": "2026-12-23T13:17:00+03:00",
+              "tier": "T1"
+            },
+            {
+              "title": "Koç Holding ortaklığı sonlandırıyor: Ünlü marketin tamamına sahip olacak",
+              "source": "m.yeniakit.com.tr",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOVh2VnJJZjU0QUZnXzkweVNMOENidklST2ltM25NN280MndNWDFwa2VLdkVUOXFOeVhPY3BHOVFvNzRGbzdadFNCVzBxb3RneEZVRWlEZE50WHRzcWF2MkVfcFJRczZwWUlQUEJkaHBVVUtqNHJ0dDkzeVNtcUk2ejl2UVpBY2VsNjhTOFcxWm1rUGpwa1ljX0tKRkR2UXRXdU0zV1Q1M3ZyMVpKUUtlbWhfYjhTYV9oRVHSAbwBQVVfeXFMTXZLQWNoTUZBQXhIT1RlM1lYNHJBbERrY3Q1TmZWNjJEWlFNXzgwOGtOOWNsMDhlTWp5VkV1TTVHSnpRdjBjWElnRU8zZVEyRUZzQzZpZ1M0LUdaRTVrRXphWDdIcjdfVWw3d2pqNUhpbFVMLU1wdlh5eDRZZHNxcm1NSHN3TjBHWmU1U3pkaXpGMU8zWlV0U25LcEJGVzF6ZG54T2xaMUx4VEJpVlJZVC1ia1FHZ0ZBZVgxVDc?oc=5",
+              "published": "2026-12-23T17:47:57+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Koçtaş kimin olacak, Koç Holding'in mi? Kingfisher ortaklığı bitiyor, yüzde 100 hisse devri başlıyor",
+              "source": "milligazete.com.tr",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb2wzYmhEWDhmTXJXZnlONWdYZ1FtbHVTMFgxcnVqOHlrSUFzWDk0cDI5N2otVVdMVDFnWjFwYk9GMEhjLUF2Tm0yODVSOFJ6a0lUU3dNcTl6anlIdXlkS2pmVG1GcnduaVU5SFpNT0EzODZLZmdjT2ZsR0xNV0x3em1LSUlPTXA0SDhkb3ZKaDdFbHBsaFpyeFJORWJrLXloRGE4M2JTbTlXYTVVUGtkczEwTTRxYS1fcmtfUFllQ1lXcU5lS2c?oc=5",
+              "published": "2026-12-23T21:49:00+03:00",
+              "tier": "T2"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": false,
+      "summary": "Kingfisher ile ortaklığını sonlandırarak Koçtaş hisselerinin tamamını devralma kararı aldı.",
+      "confidence": null
+    },
+    "PGSUS": {
+      "sentiment": "NOTR",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "DIGER",
+          "direction": "OLUMLU",
+          "severity": 2,
+          "confidence": 90,
+          "summary": "Pegasus, hisse geri alım programı kapsamında 50 bin adet hisse alımı gerçekleştirdi.",
+          "source_count": 3,
+          "first_seen": "2026-12-22T20:55:32+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Pegasus (PGSUS) Geri Alım Açıklaması: Güncel Detaylar",
+              "source": "finanshatti.com",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KbDZRdWtBMnFONXRfWmNtRmMwRFpIMnBNaHp4aDhSY1YzU3IwYU53dGQ2YW9ZNzRydzJGdGk0R0VPUDdWSGtIM1JiNGJYRV9YWEJyQ0lFOEtfRUVoUld2VG9NY2kzMUppbUh3bEI4VWJ5dw?oc=5",
+              "published": "2026-12-22T20:55:32+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Pegasus pay geri alımı: 50 bin hisse için 8,26 milyon lira",
+              "source": "havahaber.com",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV0dpanZSSFBMRi1JQWlXc2s1Tm5HYWl1T3lxYzFDU2hhWUE4akdjREtJQzF6SWh0UmUySnNObVNDTWdvSE04Tjh1RThNc0VQdFg0UTVJS1F3QlVVUWxNZWJRUmloUm11Yi1UcDRzWmVDZDd0SF9ldmtwQVJrWmh2VVhzdUh3Zw?oc=5",
+              "published": "2026-12-23T08:22:07+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Pegasus Pay Geri Alımlarını Sürdürüyor: 50 Bin Hisse Daha Aldı",
+              "source": "airlinehaber.com",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObFNFZWdwT0dIcjJkYW5sdWlRcW5Kb3FTX0NTV1JzV1ZWR0VXZHgwMnBGYmxjQnhrWEp6cW82N2VkVlhQREtqS2dyS1dwbDlkd3BMN1BxZFRhRmxzcE0zTzNhRzNlNWVTRFBVaGczTzJyT19SR2dKRmlGd1BHTmlMc3d0MkNVRVBadngxYWtVX1l4MDU5b1E?oc=5",
+              "published": "2026-12-23T10:06:44+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": false,
+      "summary": "Pegasus, hisse geri alım programı kapsamında 50 bin adet hisse alımı gerçekleştirdi.",
+      "confidence": null
+    },
+    "TAVHL": {
+      "sentiment": "OLUMLU",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "YONETIM_ORTAKLIK",
+          "direction": "OLUMLU",
+          "severity": 4,
+          "confidence": 95,
+          "summary": "TAV Havalimanları, 133 milyon dolar bedelle Almatı Havalimanı'ndaki payını yüzde 100'e yükseltti.",
+          "source_count": 8,
+          "first_seen": "2026-12-23T15:48:39+03:00",
+          "trusted": true,
+          "evidence": [
+            {
+              "title": "TAV Havalimanları, Almatı Havalimanı’nın Tamamına Sahip Oldu",
+              "source": "havasosyalmedya.com",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSTVLTEh3WkxTeWxBSk0teG5ycm1rYlgxNm1vTHd2aC1sNkxvYXZyR29qUGx3cGRycWlGMGI4Q0VRZHlXRmJzdUgySWFFWGlEWk9ySHRTa3g2Y2FVMERFQmFsdElIdDZOSEgwLW84anRuLWpfbjFteklaUDBkUi1Ga2JiS2RyM2N2OXRwV2xUQk8?oc=5",
+              "published": "2026-12-23T15:48:39+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "TAV Havalimanları, Almatı Havalimanı’nın tek sahibi oldu",
+              "source": "bloomberght.com",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRTZURjlic1MxY2ljUGFlRjBOaktlbGZZd3lDTHRfZ1VaaDA2eUlUVkI2RURtdlA1X0RucDF0dFdHRF9Ta1VmT0h2eFlORlFIX2lNejhwSzRXZk5mMVJ4YkV4Ml9XdTVscW1meEVZZUJUZTR2NW42aGdXWjdjdE1BNk0tOGVpelpxZm1Cakh1M2ljOWMx?oc=5",
+              "published": "2026-12-23T16:11:57+03:00",
+              "tier": "T1"
+            },
+            {
+              "title": "TAV Havalimanları, Almatı Havalimanı’ndaki payını yüzde 100’e çıkardı",
+              "source": "paratic.com",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdkdaOVdmWjd4SDVxS0RIUmpoR05TOHJMdzZaelBldHlZNkttSFd3VGVjam9FdFkxczdqM3VJUC1RNjN1V0hVcmZGVUxiRHBoZWRXZzRoeW1WblNwelhLaEVZWk1BcGVCWWIwSkltSE1rcnRpX1Y0bXFhOFhLdmpLdElqWWxGaHhOWGpQNk1Pbm0?oc=5",
+              "published": "2026-12-23T15:53:56+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "TAV, Almatı Havalimanı'nın tamamını satın aldı",
+              "source": "airporthaber2.com",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMmpCOXBPYnJpVlpwY1hnX3ZSeXFTVW5iUHJ5YUdjQmpxMHRfVmhrajhvVjQ1cXQzc3NBVmVWQzNaVTBnT2l4bGIyOXVBNmtKYVFDeVpFN3dMZ0RJaHgyNDRoZE5WajNEMDd1cVR5RDM1VVdHZE1MZUpLTmotajFRYncyazBIZzgzaVZCeTREazV4N1B0T3pDYlJtbi1oQnZj?oc=5",
+              "published": "2026-12-23T16:03:05+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "TAV Havalimanları, Almatı Havalimanı’nın Tamamını Satın Aldı",
+              "source": "aviationext.com",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdFdmYXRCcHRDbGRaT1RUVUV3dkhUS0N3NGhPdmhuM0NTODFGWEt3ZUF1MVE4NElHOTlNRjBVOGxtLVRyOS1FdjN0TjhjN0d3U0tRYjVzVjFZb1Z3d2xpZGlaa2diYk9IZzN6N2lfREs0Z3dyWk9qNWpqRTZfRW9GVHRlOHJJSUFDMEVtQXZLQUM?oc=5",
+              "published": "2026-12-24T11:06:10+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "TAV, Almatı Havalimanı’nın tamamını 133 milyon dolara aldı",
+              "source": "n24.com.tr",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVmtBZExNMFhERGhyWkFGcVFFQXBJSk5NdUxRZ1ZWbUtnZ1BYc2Jzb3VURy1wa0xtd3F3S1k2bUZoQXh1ZVFqWUxPWWZ2U2RSeUFaa3hzSEQ1akZoQ0ZwZ0FCM2c1N3o0eEJIWGxYVndqYTFqTU5LdlFsbW9qLU9JS2lianZmcGRaUFE?oc=5",
+              "published": "2026-12-24T17:31:33+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": false,
+      "summary": "TAV Havalimanları, 133 milyon dolar bedelle Almatı Havalimanı'ndaki payını yüzde 100'e yükseltti.",
+      "confidence": null
+    },
+    "THYAO": {
+      "sentiment": "NOTR",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "YONETIM_ORTAKLIK",
+          "direction": "OLUMLU",
+          "severity": 2,
+          "confidence": 80,
+          "summary": "Bank of America'nın Türk Hava Yolları'ndaki hisse payını artırdığı bildirildi.",
+          "source_count": 1,
+          "first_seen": "2026-12-24T09:24:31+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Bank of America, THY’deki Hisse Payını Artırdı",
+              "source": "havasosyalmedya.com",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRaEtpczhfTWlRdjdnLWJPdnFsWW9Zb1VJOEQ5OG1IR3JPd1BCdU93aGVUektGRVRkMmVlSDhYY2VVNHd2VzZnaVN1MFJBVEhrSE9vQmhTWXFQWlZMZTNBVUdUbDJKazRlOFhSYVc3Vm9LVnpTQXF4S0lxSkUxQQ?oc=5",
+              "published": "2026-12-24T09:24:31+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": false,
+      "summary": "Bank of America'nın Türk Hava Yolları'ndaki hisse payını artırdığı bildirildi.",
+      "confidence": null
+    },
+    "TOASO": {
+      "sentiment": "NOTR",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "KREDI_BORC",
+          "direction": "BELIRSIZ",
+          "severity": 2,
+          "confidence": 85,
+          "summary": "Tofaş Otomobil'in kredi derecelendirme notu açıklandı.",
+          "source_count": 1,
+          "first_seen": "2026-12-23T18:27:16+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Tofaş Otomobil (TOASO) kredi derecelendirme notu açıklandı",
+              "source": "rotaborsa.com",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOVNGWTJKSzY2N3ZCR0k3YTFnRWVkaUxPSFNhZXY0SlZ1ZnFfRy1GVGIxSTdDaGs1aTdzbHhPXzVZanRPSnZVZENvbUVxeGJidU8yWG45eVhuTU9UcDU3WUxMUVlSWkdSbTNhQTB4NF95dnNRV2V2bmhuWWU3STNZRDkwTmpHOGda?oc=5",
+              "published": "2026-12-23T18:27:16+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": false,
+      "summary": "Tofaş Otomobil'in kredi derecelendirme notu açıklandı.",
+      "confidence": null
+    },
+    "TTKOM": {
+      "sentiment": "NOTR",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "KREDI_BORC",
+          "direction": "BELIRSIZ",
+          "severity": 2,
+          "confidence": 85,
+          "summary": "Fitch Ratings, Türk Telekom'un kredi derecelendirme notunu açıkladı.",
+          "source_count": 1,
+          "first_seen": "2026-12-23T21:23:40+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Fitch Ratings, Türk Telekom (TTKOM) kredi derecelendirme notunu açıkladı",
+              "source": "rotaborsa.com",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZGEyLVBaU1VUMUdGMTUwZFQ3WndfY0hZeG04VjFrUEtGNThGcTllcXlZZ1lZMVdFY1NhMkN2OXBDbzNpMTg4ZEhQTjhHeUxRWDlQVVc1Y3MtYks2c19scUpfZlhnc1FROGVUZnI5QkhFdEFvdnR4MXhpOVlsTE1GelhFaVlveF9mZi1GN1lNWDFPRXpXNUlTNGdR?oc=5",
+              "published": "2026-12-23T21:23:40+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": false,
+      "summary": "Fitch Ratings, Türk Telekom'un kredi derecelendirme notunu açıkladı.",
+      "confidence": null
+    },
+    "TUPRS": {
+      "sentiment": "NOTR",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "DIGER",
+          "direction": "OLUMLU",
+          "severity": 2,
+          "confidence": 80,
+          "summary": "BIST 100 endeksinde yabancı payının en çok artış gösterdiği hisse Tüpraş oldu.",
+          "source_count": 1,
+          "first_seen": "2026-12-23T09:59:00+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "BIST 100'de yabancı payı en çok TÜPRAŞ'ta arttı, CW Enerji'de azaldı",
+              "source": "borsagundem.com.tr",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMEVpWndhajg0NThtT2tOLWxuTHlxbWtZelRzVHJYOTNyakVhRjN3UVIzaTU0X0NhVzg4U1BKcDduSFZDYmRwVnVmTi1iMzc1RkFaVVpoc2c5T3VwRzFRM004SFVfUVFiQmNQb1hCM2l3MGprUWRxZ1FLMFNtSWxaeHJpd3dnUkpiWUhaOGR6N0hfQUppTmJrUWZ4WQ?oc=5",
+              "published": "2026-12-23T09:59:00+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": false,
+      "summary": "BIST 100 endeksinde yabancı payının en çok artış gösterdiği hisse Tüpraş oldu.",
+      "confidence": null
+    }
+  },
   "haber_genel": {
-    "events": [],
-    "summary": ""
+    "events": [
+      {
+        "event_type": "MAKRO_SEKTOR",
+        "direction": "OLUMSUZ",
+        "severity": 2,
+        "confidence": 90,
+        "summary": "TCMB'nin toplam rezervleri haftalık bazda 1 milyar dolar gerileme kaydetti.",
+        "source_count": 3,
+        "first_seen": "2026-12-24T14:37:57+03:00",
+        "trusted": true,
+        "evidence": [
+          {
+            "title": "TCMB'nin toplam rezervleri 1 milyar dolar azaldı",
+            "source": "foreks.com",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ0F3dEdLR0ttaWZXZHpJSGJVdkFkVXpXM0tJSXdmbjlvV01yUWNjZHp6amtLMHVlNGhJRk5RNmpnaEJZQ2VHVWw1cXY4T2hTc3NrVFNOSzBaN1FucXBKekJSUjJJeHJyTWp2bXA0WnRPZG1aZnhYQlFLaVRvTHVPanJxNjNQTUlEMDdOcFpWclZHYk1CWHkzcTJUeHN1WVBtN05HZGhxNHZwUmhXeTRqNV96RFFqeUZKYTFCcGVpQVN4eU5Db3dJYg?oc=5",
+            "published": "2026-12-24T14:37:57+03:00",
+            "tier": "T2"
+          },
+          {
+            "title": "TCMB rezervleri iki haftalık yükselişin ardından yeniden geriledi",
+            "source": "ekonomim.com",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaGJkaFEtSXVxeWJuZVZhQUc0QzE3LS12YkhyMHpmZ3FPaHlydXJydEJ0VlBnQWFGblVQbE9OVTNmaUoxc2FwVm5aZEtzd3BScTRjV0tVZHVBUktHWUZOWWhzQmtJemp6b2NscEpRVTNLLWlRc09WZEp6NGJiTVR2eTE0MXVwQ041MGx1REJxY1AzdDE5VWoxajNhU3doemRLR2YwY2RmMG5PY2Z5dDd1b19R?oc=5",
+            "published": "2026-12-24T14:45:00+03:00",
+            "tier": "T1"
+          },
+          {
+            "title": "TCMB güncel verileri paylaştı: Merkez Bankası rezervleri belli oldu",
+            "source": "istanbulticaretgazetesi.com",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYUhEQ1hOVXRsSU16UHRETGgtVXVnYUhZeDhIaE9PRkt4ZG85ejBqZXE0ZmRvTHIwNmc2ZmJDTXBURWFQNGs4VXJqMzZtSzlMNW5aTkpxNzY1azlKaVpWci1IZ2ltcDJ2QkwySGNST0FPTHJyYTEtd2lOWTU0bDduT01VenpHSzVfUEx0aEFZUzV2ZUNDdDkxTXp3MUtSMThEWFAyUw?oc=5",
+            "published": "2026-12-24T14:51:14+03:00",
+            "tier": "T3"
+          }
+        ],
+        "origin": "llm"
+      }
+    ],
+    "summary": "TCMB'nin toplam rezervleri haftalık bazda 1 milyar dolar gerileme kaydetti."
   },
   "gemini": {
     "tarih": "2026-12-24",
-    "grounding": 1
+    "grounding": 2
   },
   "makro": [],
   "skor_karti": {
