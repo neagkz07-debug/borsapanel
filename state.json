@@ -6,7 +6,7 @@
     "ozet_gun": "2026-12-25"
   },
   "son_calisma": {
-    "zaman": "2026-12-25T19:43:29+03:00",
+    "zaman": "2026-12-25T23:35:42+03:00",
     "mod": "close",
     "durum": "TAMAM",
     "kuru": false,
@@ -21,13 +21,13 @@
     "veri_bayat": false,
     "haber_ok": true,
     "yapay_zeka_ok": true,
-    "son_basarili": "2026-12-25T19:43:29+03:00"
+    "son_basarili": "2026-12-25T23:35:42+03:00"
   },
-  "haber_zamani": "2026-12-25T19:43:29+03:00",
+  "haber_zamani": "2026-12-25T23:35:42+03:00",
   "llm_ok": true,
   "pozisyon_durum": {},
   "cooldowns": {},
-  "guncelleme": "2026-12-25T19:43:29+03:00",
+  "guncelleme": "2026-12-25T23:35:42+03:00",
   "rejim": {
     "label": "NOTR",
     "index": "XU030.IS",
@@ -71,8 +71,8 @@
           "event_type": "KAR_BILANCO",
           "direction": "OLUMSUZ",
           "severity": 2,
-          "confidence": 80,
-          "summary": "Astor Enerji 3Ç26 bilançosunda net zarar açıkladı.",
+          "confidence": 85,
+          "summary": "Astor Enerji 3Ç26 bilançosunda operasyonel gücüne karşın net zarar açıkladı.",
           "source_count": 1,
           "first_seen": "2026-12-24T13:40:15+03:00",
           "trusted": false,
@@ -90,7 +90,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": true,
-      "summary": "3Ç26 döneminde net zarar açıklandı.",
+      "summary": "3Ç26 finansallarında net zarar açıklanması operasyonel kârlılığı gölgeleyebilir.",
       "confidence": null
     },
     "EKGYO": {
@@ -98,11 +98,11 @@
       "risk_flag": false,
       "events": [
         {
-          "event_type": "OPERASYONEL",
+          "event_type": "SOZLESME_SIPARIS",
           "direction": "BELIRSIZ",
           "severity": 2,
-          "confidence": 75,
-          "summary": "Emlak Konut arsa ihaleleri ve Van ihalesi ikinci oturum tarihine ilişkin açıklama yaptı.",
+          "confidence": 80,
+          "summary": "Emlak Konut iki arsa ihalesi ve Van ihalesinin ikinci oturum tarihi hakkında açıklama yaptı.",
           "source_count": 1,
           "first_seen": "2026-12-24T09:49:00+03:00",
           "trusted": false,
@@ -127,7 +127,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "Emlak Konut arsa ihaleleri ve Van ihalesi ikinci oturum tarihine ilişkin açıklama yaptı.",
+      "summary": "Emlak Konut iki arsa ihalesi ve Van ihalesinin ikinci oturum tarihi hakkında açıklama yaptı.",
       "confidence": null
     },
     "ENKAI": {
@@ -138,8 +138,8 @@
           "event_type": "YONETIM_ORTAKLIK",
           "direction": "OLUMLU",
           "severity": 2,
-          "confidence": 85,
-          "summary": "Mehmet Sinan Tara, Enka İnşaat hisselerinde alım yaptığını bildirdi.",
+          "confidence": 90,
+          "summary": "Mehmet Sinan Tara, Enka İnşaat paylarında hisse alımı gerçekleştirdiğini duyurdu.",
           "source_count": 2,
           "first_seen": "2026-12-25T08:53:15+03:00",
           "trusted": false,
@@ -164,7 +164,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "Mehmet Sinan Tara, Enka İnşaat hisselerinde alım yaptığını bildirdi.",
+      "summary": "Mehmet Sinan Tara, Enka İnşaat paylarında hisse alımı gerçekleştirdiğini duyurdu.",
       "confidence": null
     },
     "EREGL": {
@@ -176,7 +176,7 @@
           "direction": "OLUMSUZ",
           "severity": 2,
           "confidence": 85,
-          "summary": "Güzel Enerji, Erdemir hisselerinde satış işlemi gerçekleştirdiğini duyurdu.",
+          "summary": "Güzel Enerji, Erdemir paylarında hisse satışı gerçekleştirdiğini açıkladı.",
           "source_count": 1,
           "first_seen": "2026-12-25T08:59:52+03:00",
           "trusted": false,
@@ -194,7 +194,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": true,
-      "summary": "Hissedarlardan Güzel Enerji hisse satışı gerçekleştirdi.",
+      "summary": "Güzel Enerji tarafından gerçekleştirilen hisse satışı hisse üzerinde arz baskısı yaratabilir.",
       "confidence": null
     },
     "FROTO": {
@@ -206,7 +206,7 @@
           "direction": "OLUMSUZ",
           "severity": 2,
           "confidence": 85,
-          "summary": "Ford Otosan'ın da dahil olduğu otomotiv şirketleri hakkında iş gücü soruşturması açıldı.",
+          "summary": "Ford Otosan dahil bazı otomotiv şirketlerine yönelik iş gücü piyasası soruşturması başlatıldı.",
           "source_count": 1,
           "first_seen": "2026-12-24T00:07:31+03:00",
           "trusted": false,
@@ -220,11 +220,45 @@
             }
           ],
           "origin": "llm"
+        },
+        {
+          "event_type": "YONETIM_ORTAKLIK",
+          "direction": "BELIRSIZ",
+          "severity": 2,
+          "confidence": 90,
+          "summary": "Ford Otosan'da üst düzey yönetim değişikliği yapıldı; yeni görevlerin 1 Ocak'ta başlayacağı bildirildi.",
+          "source_count": 3,
+          "first_seen": "2026-12-25T19:35:00+03:00",
+          "trusted": true,
+          "evidence": [
+            {
+              "title": "Ford Otosan'da üst düzey yönetim değişikliği",
+              "source": "ekonomim.com",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZUJLNlY2X3lJWmtRUTNBdHNzLUxvcy1EaFJNWnVWWmgxNXhoMXVGbmdOdTB1Y2tiSDN4aXZ5aWRMV1JtY3dRbEZ0LTY3QnBIT3RjWFdqT1RicVA0NFhCaFhBdkt3WTVGT0QtS2cydXdGQlJtY3k2U056YW50ejZxNFZlbVJkTDZjQ0lnckRMVDdPb0FIVHdoWVczS2ZGY1FRZEhZ?oc=5",
+              "published": "2026-12-25T19:35:00+03:00",
+              "tier": "T1"
+            },
+            {
+              "title": "Ford Otosan'da üst yönetim değişikliği",
+              "source": "bloomberght.com",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41alBGUERKcENyd1poVTZxT1BOT2x1cHZRdjUzMkZDV2tPU3lYYmI5bzE2ejFVV3ZBMlVXUE9OaE9ndkhndlpDdHF0aElMTzNaYzg4Ny1ncG8tZ2NDSjBEQU14T3A4dFJFeGthSmxhZjgycF9ZTVI5Yk1HZW5lXzg?oc=5",
+              "published": "2026-12-25T22:51:02+03:00",
+              "tier": "T1"
+            },
+            {
+              "title": "Ford Otosan'da yönetim değişikliği! Yeni görevler 1 Ocak'ta başlıyor",
+              "source": "cnbce.com",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSVpjWE11RDZqMW9IbHQwM2UxY1hZVjA4MEZkT2ZhQ3k5Y0VEV3h6NzNlejhIY3A0VU1QSXkzN1IyZlJjalRQYnFtVkQxZWhTY3JBMklucmhMTVFGRHFyU2NmV3dQRXhVano0UjZ0NDFCc3VXZDRuWmRuR3dfRG9XUzV1aWQwY2pTMlZPbEVrVXBHWkRqYS1FWVZtWFNjaW5OYTl3a1FYY3pQWEJsUGhsdw?oc=5",
+              "published": "2026-12-25T21:04:00+03:00",
+              "tier": "T2"
+            }
+          ],
+          "origin": "llm"
         }
       ],
       "gdelt": null,
       "llm_risk_flag": true,
-      "summary": "Otomotiv sektörüne yönelik iş gücü soruşturması başlatıldı.",
+      "summary": "Şirket hakkında iş gücü piyasasına yönelik soruşturma yürütülmesi hukuki ve idari risk doğurmaktadır.",
       "confidence": null
     },
     "GUBRF": {
@@ -235,8 +269,8 @@
           "event_type": "KREDI_BORC",
           "direction": "BELIRSIZ",
           "severity": 2,
-          "confidence": 75,
-          "summary": "Gübretaş için kredi derecelendirme notu açıklandı.",
+          "confidence": 85,
+          "summary": "Gübretaş'ın kredi derecelendirme notu açıklandı.",
           "source_count": 1,
           "first_seen": "2026-12-25T15:14:51+03:00",
           "trusted": false,
@@ -254,7 +288,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "Gübretaş için kredi derecelendirme notu açıklandı.",
+      "summary": "Gübretaş'ın kredi derecelendirme notu açıklandı.",
       "confidence": null
     },
     "ISCTR": {
@@ -262,22 +296,15 @@
       "risk_flag": false,
       "events": [
         {
-          "event_type": "DIGER",
+          "event_type": "YONETIM_ORTAKLIK",
           "direction": "OLUMLU",
           "severity": 2,
           "confidence": 90,
-          "summary": "İş Bankası piyasada 540 milyon TL değerinde yüklü hisse geri alımı gerçekleştirdi.",
-          "source_count": 3,
-          "first_seen": "2026-12-23T19:55:22+03:00",
+          "summary": "İş Bankası 15 milyar liralık hisse geri alım programı başlattığını açıkladı.",
+          "source_count": 2,
+          "first_seen": "2026-12-24T11:23:45+03:00",
           "trusted": false,
           "evidence": [
-            {
-              "title": "İş Bankası (ISCTR) 540 Milyon TL Değerinde Hisse Geri Alımı Yaptı",
-              "source": "finanshatti.com",
-              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOclFnVlNIekVIU1oyWFdLVzNlM09BVzhJNU8tZzZSVHZtS2xkVHZMQ0otc3F0NEtLSC1zQmo5YmptWFlKNHdRTTdocHJ0cXFDbWlhZGRIRGdfSzE3a1FVMlI3QWRuT0kxYkVwYkNsZHdMOTBuYkRZejNkN21hejlkOVhhTGlqLW5KRlhMZzFYbnV4UQ?oc=5",
-              "published": "2026-12-23T19:55:22+03:00",
-              "tier": "T3"
-            },
             {
               "title": "İş Bankası’nın 15 milyar liralık hamlesi borsayı ateşledi! Hisseleri uçuşa geçti",
               "source": "paramedya.com",
@@ -305,7 +332,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "İş Bankası piyasada 540 milyon TL değerinde yüklü hisse geri alımı gerçekleştirdi.",
+      "summary": "İş Bankası 15 milyar liralık hisse geri alım programı başlattığını açıkladı.",
       "confidence": null
     },
     "KCHOL": {
@@ -317,8 +344,8 @@
           "direction": "OLUMLU",
           "severity": 2,
           "confidence": 90,
-          "summary": "Koç Holding, İngiliz ortağın paylarını alarak Koçtaş'ın tamamının sahibi oldu.",
-          "source_count": 5,
+          "summary": "Koç Holding, Koçtaş'taki İngiliz ortağının paylarını alarak şirketin tamamının sahibi oldu.",
+          "source_count": 4,
           "first_seen": "2026-12-24T00:07:00+03:00",
           "trusted": false,
           "evidence": [
@@ -337,16 +364,9 @@
               "tier": "T3"
             },
             {
-              "title": "Koç Holding'de istifaların ötesindeki büyük değişim, Arçelik'in borçları, biten yabancı ortaklıklar, savunma sanayisi ve yapay zekâ yatırımları",
-              "source": "patronlardunyasi.com",
-              "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOVXhqQ3VrNlRCTGtrTDRpcm1haVo5NmtiQWlPZm5lenVMUDhFZXk1TFNUQ1diczJnZHNxb1lZSjMycS1UYS1ET2w1Z2VWWUVqN3NaRGRYRjgxTWhyU0ppWEFsT0VNRHYzelZIdWVIOGVSd05qbGlVM0kyOS1odlU5WU16RXRMUGd4Tlc1c2NFVkdYQnQxZ0RQZE1KdDlQTVVwNm1NMm1sM2pJZTFXemNpeVQtd2MwWnRoamsySkNnZmt6UWJtVE1VR2pjUkxKb1JoSXplUzAwUXRGS3Y4WmtiVjQ3Z0p4LXBBaXR2ZmlVRl9fckhwTWtHc1dIbmZJUE9f?oc=5",
-              "published": "2026-12-24T08:56:48+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "26 yıllık İngiliz ortaklığı sona eriyor: Koç Holding hisselerin tamamını alıyor!",
+              "title": "26 yıllık ortaklık sona eriyor: Koç Holding hisselerin tamamını alıyor!",
               "source": "ekonomi.haber7.com",
-              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZWdMWG5LbmRaYXJaa0taU0JXUW1mM3NuTFQtaUhUVlhqaDlGOVZGYlp2M1h2YlJKaG1GNk1wOVl3TEZBT1NnUjFfVGN1Z3hiWXQyaHVWT1VRdzluc1YzQ1N1VHpCeENOQld3SFpKZGhDMHBkdW4zS2ZrT0VrUURwVmtYTVhidEV5eG85b0dTMGJlbGRTZ0p6bU9KVFJWd21ITFprUllHNmdFT1pNU1RSSGJsUXRhR2hCNnh2Z08xcUpPY3VRc3fSAcgBQVVfeXFMT3JmSE53amR6U1F1UV9RcURPYVRheE9OQ2U4MW5XT29SeXJMZC15dlhvakctRUNUODk2eFRQTUl4MUhpNmJ2cTJiTUNCalpqa3ZOMnczWWxjb3hRUFlyOXJKUFVUUkxnSTZBRldUemYyeGM4U2N5eE92X0tkQkdrcGo2T0F1TVRrd0s1dUI4OFFndkRwYTd3RGZUdmdIUFhucDZNX2JFc0xBeXpxWl9tZ19na19ibS1qcmxocUZ3OW1FZzZRc3V0S0g?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdDJhOHI4R3M3TmpXa2Z1Z2ppdURaM1VXbDBvYmUyUFIyRWdZWGNDV0VoY3RhRV9TdUFLVG1vdXJxa1ZXRUZQRHJ4dzZMaElCSC1EZ3hQOW5yNjJhNDBPU3hxZDJCemNyVWdjZ3hEZGVlZFE5bjRDdHR4WEt0LTQzU1pCcHB5R0l5YTlMeFFhMi1yNHQ3SDNGTGdjZUxIVDZOMWtUemlYa3F0SU1DVFkySUFYWmdydGF4S2fSAbwBQVVfeXFMTWdNTzJmMmVwVzl4VGpDNURBZjVMWEJidDFIbk1OdlZoYWo2c1FHUUtDUThiNE5abGVBWGFaV2xJZE0yWlhNY1lITzF1Smtwd2IxZ1Ztb0ZXYUIybGpwRkVsNTZCWC1rdl9heTRBOGdoMW4taW5VLTVYSGtjZjQwcFVCWXVwOFVXanpJemMtYUM0OWc1RDNTVW9XMW1XTVNQNldvRVNJWHRweDlqSXpGWnhJUVJJOHBGMUJyTEY?oc=5",
               "published": "2026-12-24T10:13:00+03:00",
               "tier": "T3"
             },
@@ -364,24 +384,24 @@
           "event_type": "YONETIM_ORTAKLIK",
           "direction": "OLUMLU",
           "severity": 2,
-          "confidence": 80,
-          "summary": "Koç Holding'in Otokar'daki payı yüzde 50 sınırına yaklaştı ve 1,4 milyar TL kaynak aktarımı planlandı.",
-          "source_count": 2,
-          "first_seen": "2026-12-25T02:18:12+03:00",
+          "confidence": 90,
+          "summary": "Koç Holding, Otokar'ın tahsisli sermaye artırımına katılarak ortaklık payını yaklaşık yüzde 49,40'a çıkardı.",
+          "source_count": 1,
+          "first_seen": "2026-12-24T09:38:45+03:00",
           "trusted": false,
           "evidence": [
+            {
+              "title": "Koç Holding, Otokar'daki tahsisli sermaye artırımında pay başına 297,61 liradan 1,43 milyar lira ödeyecek, ortaklık payı yüzde 49,40'a çıkacak",
+              "source": "patronlardunyasi.com",
+              "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNTGtqbzhTTndzNFZYVmV3Z09yZHc3RXBTcGVrRUhTNVVaUjdCMmVVYVNPb3ExTURXOFB2SUhEbzNyY2dhcnp3dTBJRFh6dTIwTnMwRTg5ZDlwakFtZDMtNWRYQ21QN0kydmozZ0hGRmFVQVdhSHNrUmJoZUZVYVpvei1UeGJFcWNycFMxZG5YR0JsT1dWTTZRZUpmZG1PN3lOUE90NE5hOGc2Z0dObDVCVzFrLUo3RHJRTDlLbG45NW5kM0lRRkwtQ09NUi1ibV81dkF0ZlN3QjBhY3dicGFhbEdYMjVkQndkTmd0XzJadmZ0YksybWlWbTdleVpPaE43?oc=5",
+              "published": "2026-12-24T09:38:45+03:00",
+              "tier": "T3"
+            },
             {
               "title": "Koç Holding, Otokar'da yüzde 50 sınırına dayandı Üç hissedarın toplam payı yüzde 49,97'ye ulaştı",
               "source": "patronlardunyasi.com",
               "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVFJjQ0thclVmamdjWVZhLXMwYjJ3RWZXMmtZX19zbjR5bGJvdF9fTVRKTHFJenFhVHVFR0hHNlUtVDZyWUdJRGQ5VE1LVjVXTElyb2RvSFJwQ3lydTctYm5MN0xUQ1NjaVNwY0k1QXlNTGdPVUtvVUhsZGVGaWF5dW1iQkEzeUJ0WG1NQi0yZ2RrSDdyRzZkOGpHSlhPNVpnNXlqUW5jdUdOSHI2WlMtTENrV0ZEM3g1enNXeDRBWXNQQXQ4?oc=5",
               "published": "2026-12-25T02:18:12+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "Koç Holding, Otokar'a 1,4 milyar TL aktaracak! SPK onayı...",
-              "source": "hisse.net",
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYS1fYWhSU2pDLTBnSFktRm1fLUR4UzhMYU9nbE8zZGVwSmN0cnRWR3Mwc0tpRFp3N0NHZG5FSXh2T25laUVUTTNodUlyUWVTZk15QzRFT20wN25Kb3oxSm9UeUJwaHk2dWlSaC1DXzdORmRPT2Z6TjhyMjdocUlLYTBPWnR1bFVMYUhZYkFpMGxid2RQb0szRTVJd9IBoAFBVV95cUxPc21vV05hNmdQVjhVWlg2VHJfejBxRndreWd3QTBScXE5S1Z5bzYydmFwa3lfVThhTE1iYVZUelVqZzZxMEhfNi15VmJ6SlFPVjJ1eHpNSHVVOHVIRlZqUlRVekFtTlpHUWh4SkUzRXZlRHkwMEYxV3lsQldNcms2WGR4Q0hDWHN2b3dPX3gxSDNoMERuandaLTVCYzh1WHRo?oc=5",
-              "published": "2026-12-25T14:43:12+03:00",
               "tier": "T3"
             }
           ],
@@ -390,7 +410,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "Koç Holding, İngiliz ortağın paylarını alarak Koçtaş'ın tamamının sahibi oldu.",
+      "summary": "Koç Holding, Koçtaş'taki İngiliz ortağının paylarını alarak şirketin tamamının sahibi oldu.",
       "confidence": null
     },
     "PGSUS": {
@@ -401,8 +421,8 @@
           "event_type": "KREDI_BORC",
           "direction": "OLUMLU",
           "severity": 2,
-          "confidence": 85,
-          "summary": "Pegasus 6 adet uçak için finansman kararı alındığını duyurdu.",
+          "confidence": 90,
+          "summary": "Pegasus, 6 adet uçak alımı için finansman sağlama kararı aldı.",
           "source_count": 1,
           "first_seen": "2026-12-24T19:25:15+03:00",
           "trusted": false,
@@ -418,11 +438,11 @@
           "origin": "llm"
         },
         {
-          "event_type": "DIGER",
+          "event_type": "YONETIM_ORTAKLIK",
           "direction": "OLUMLU",
           "severity": 2,
-          "confidence": 85,
-          "summary": "Pegasus pay geri alım programı kapsamında 9 milyon TL tutarında alım yaptı.",
+          "confidence": 90,
+          "summary": "Pegasus, geri alım programı kapsamında yaklaşık 9 milyon TL tutarında hisse geri alımı yaptı.",
           "source_count": 2,
           "first_seen": "2026-12-24T19:40:12+03:00",
           "trusted": false,
@@ -447,7 +467,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "Pegasus 6 adet uçak için finansman kararı alındığını duyurdu.",
+      "summary": "Pegasus, 6 adet uçak alımı için finansman sağlama kararı aldı.",
       "confidence": null
     },
     "TAVHL": {
@@ -459,7 +479,7 @@
           "direction": "OLUMLU",
           "severity": 2,
           "confidence": 95,
-          "summary": "TAV Havalimanları, Almatı Havalimanı'nın kalan yüzde 15'lik payını 133 milyon dolara alarak payını yüzde 100'e çıkardı.",
+          "summary": "TAV Havalimanları, Almatı Havalimanı'ndaki kalan yüzde 15 payı 133 milyon dolara alarak sahipliğini yüzde 100'e tamamladı.",
           "source_count": 4,
           "first_seen": "2026-12-24T09:20:40+03:00",
           "trusted": false,
@@ -498,111 +518,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "TAV Havalimanları, Almatı Havalimanı'nın kalan yüzde 15'lik payını 133 milyon dolara alarak payını yüzde 100'e çıkardı.",
-      "confidence": null
-    },
-    "THYAO": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "YONETIM_ORTAKLIK",
-          "direction": "OLUMLU",
-          "severity": 2,
-          "confidence": 75,
-          "summary": "Bank of America, Türk Hava Yolları'ndaki hisse payını artırdı.",
-          "source_count": 1,
-          "first_seen": "2026-12-24T09:24:31+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Bank of America, THY’deki Hisse Payını Artırdı",
-              "source": "havasosyalmedya.com",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRaEtpczhfTWlRdjdnLWJPdnFsWW9Zb1VJOEQ5OG1IR3JPd1BCdU93aGVUektGRVRkMmVlSDhYY2VVNHd2VzZnaVN1MFJBVEhrSE9vQmhTWXFQWlZMZTNBVUdUbDJKazRlOFhSYVc3Vm9LVnpTQXF4S0lxSkUxQQ?oc=5",
-              "published": "2026-12-24T09:24:31+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "Bank of America, Türk Hava Yolları'ndaki hisse payını artırdı.",
-      "confidence": null
-    },
-    "TTKOM": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "KREDI_BORC",
-          "direction": "BELIRSIZ",
-          "severity": 2,
-          "confidence": 80,
-          "summary": "Fitch Ratings, Türk Telekom'un kredi derecelendirme notunu açıkladı.",
-          "source_count": 1,
-          "first_seen": "2026-12-23T21:23:40+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Fitch Ratings, Türk Telekom (TTKOM) kredi derecelendirme notunu açıkladı",
-              "source": "rotaborsa.com",
-              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZGEyLVBaU1VUMUdGMTUwZFQ3WndfY0hZeG04VjFrUEtGNThGcTllcXlZZ1lZMVdFY1NhMkN2OXBDbzNpMTg4ZEhQTjhHeUxRWDlQVVc1Y3MtYks2c19scUpfZlhnc1FROGVUZnI5QkhFdEFvdnR4MXhpOVlsTE1GelhFaVlveF9mZi1GN1lNWDFPRXpXNUlTNGdR?oc=5",
-              "published": "2026-12-23T21:23:40+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "Fitch Ratings, Türk Telekom'un kredi derecelendirme notunu açıkladı.",
-      "confidence": null
-    },
-    "YKBNK": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "DIGER",
-          "direction": "OLUMLU",
-          "severity": 2,
-          "confidence": 75,
-          "summary": "İş Yatırım güncellenen model portföyüne Yapı Kredi hisselerini dahil etti.",
-          "source_count": 3,
-          "first_seen": "2026-12-24T09:38:10+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "İş Yatırım model portföyünü güncelledi",
-              "source": "foreks.com",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaTBRYWgzQ0N5TW5EelRhVWprcXA2N2FJV3dhOVhRUkJwTVpGN245NzM2c2RBMzdVYlJJdmItRmNfY3AyaTd0d2swSUl4SExUdFJBR3Yxa25sT3l6QlA2MUxGWm03SFU3Y19ta0tkdk1LZm51NjItdzc2ZEtGbTZIRk55WTZyMkNCblNhaE9mMU5ORzNjMDZSMTFpYWNQZG54OFdxbjBTMUtqSngwNThrb0dfcUpsR01oN084?oc=5",
-              "published": "2026-12-24T09:38:10+03:00",
-              "tier": "T2"
-            },
-            {
-              "title": "Yapı Kredi (YKBNK), İş Yatırım’ın en çok önerilen 10 hissesi arasına girdi",
-              "source": "paratic.com",
-              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ3k4WEtta29xTVpEN0ZGZHl5LWRlQktqX0VoTlJmWlA4ZHFCc1RMa19UV2JOemdQZ3BoN0JPRHdvYk5hMHZPLW1CSGVNYkN3MjZtTGhRa0xVSDlZT09kbTU5cUVpeDdkZmdsVm9qRlhHX0Y5QlF3WHN0Qm42R0JHeFZTNTFDc1hDbExvckFQZ1Y2eWFETFE?oc=5",
-              "published": "2026-12-24T10:06:33+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "İş Yatırım, En Çok Önerilenler Listesi’ne Yapı Kredi’yi ekledi: Yüzde 53 yükseliş potansiyeli öngördü",
-              "source": "paramedya.com",
-              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYU94d0pEZUVSUlJTdWYxWWxmWVdqMGQzRFp3aXFodzNhcC13WWI2eXhHV0dQQ3BwSE1PdE96X3ViQkJ6YWp0QWp3c00xMkJNOWd5NEt4SF9SU055ZFhfTUdfeXI0NlFsN0s3UWtza0xIM3NaNXduUTh0V0U1YkdsRHQxbzFraW5kb2I5NmhiMW5feTAyNjlhVV9BOHlnMkRQTHcwbWhhZ1BBQ25IcVRTWlVIQkNaRm44alExMlA2b3JFUzNaSW1QM0gxU1ZXTXppN2lEa9IB2gFBVV95cUxPdG1jbldHSlk3VlVBRENXQWNoU2pWNkFhUVVFb09ncXZRMUNGbFN0V3FhbHFCU3d2N2x3ZUp4RDV5N1BUU0lTVnJYRUNFaC1zclpRS1dlV2xHRDdpWVRQOS1yNGwxVFBRazBWbWFJenBLUlMzWExsR0FJVlpxcS1fQzNWR0NCMGg4MlNDdTVkeUJGOEZQU0p3NWxNbmQ2V1FwcXlleUNHYTBIVHJJR203elkwdEtEdUpXQ0p5NlVmZXd6Q1V4aWFlcUpNLXNXcnJqbGo1MXhZLXk5dw?oc=5",
-              "published": "2026-12-24T12:17:34+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "İş Yatırım güncellenen model portföyüne Yapı Kredi hisselerini dahil etti.",
+      "summary": "TAV Havalimanları, Almatı Havalimanı'ndaki kalan yüzde 15 payı 133 milyon dolara alarak sahipliğini yüzde 100'e tamamladı.",
       "confidence": null
     }
   },
@@ -613,7 +529,7 @@
         "direction": "OLUMSUZ",
         "severity": 2,
         "confidence": 85,
-        "summary": "TCMB rezervlerinde iki haftalık artış serisinin ardından gerileme kaydedildi.",
+        "summary": "TCMB rezervlerinde iki haftalık yükseliş trendi sona ererek gerileme kaydedildi.",
         "source_count": 3,
         "first_seen": "2026-12-24T14:40:28+03:00",
         "trusted": true,
@@ -641,33 +557,13 @@
           }
         ],
         "origin": "llm"
-      },
-      {
-        "event_type": "MAKRO_SEKTOR",
-        "direction": "BELIRSIZ",
-        "severity": 2,
-        "confidence": 80,
-        "summary": "TCMB Aralık ayı enflasyon beklenti anketi sonuçları açıklandı.",
-        "source_count": 1,
-        "first_seen": "2026-12-25T19:25:47+03:00",
-        "trusted": false,
-        "evidence": [
-          {
-            "title": "ARALIK ENFLASYONU MERKEZ BANKASI ANKETİ SONUÇLANDI 📢 Aralık enflasyonu ne zaman açıklanacak? 2026 Aralık enflasyon beklentisi nedir? İşte TCMB Anket Sonuçları",
-            "source": "uzmanpara.milliyet.com.tr",
-            "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRnVKSXdKRnBsb2dsN2U2WHNZN3JGOG5zTWV1VUpQUFhFX25uUmE1eTRZX1h4SEtTX0lQRmlZTm1YZ2xCLVk2MWQ3THBiSWJncWRqaDd5eHhZR2NibzcycmliMi1Fb1VFZ2V4NFRLbEdCcnZuWjE3Z2loOFctWlM4aFR4U0E2S0dlLWxzQkJDRGU4ODdhcFY0S0lEcFc1a3FMOWJsb0hzbzJ4NWxGUXRFM1ZpOGozOGtCQkZnRW5PU1FQMUJjdWx3WnE1VF9hZ1VSMWFWMWpvNzgzZnZnRlBtM1BLN25kN0drU0FB?oc=5",
-            "published": "2026-12-25T19:25:47+03:00",
-            "tier": "T2"
-          }
-        ],
-        "origin": "llm"
       }
     ],
-    "summary": "TCMB rezervlerinde iki haftalık artış serisinin ardından gerileme kaydedildi."
+    "summary": "TCMB rezervlerinde iki haftalık yükseliş trendi sona ererek gerileme kaydedildi."
   },
   "gemini": {
     "tarih": "2026-12-25",
-    "grounding": 1
+    "grounding": 2
   },
   "makro": [],
   "skor_karti": {
