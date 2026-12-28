@@ -6,7 +6,7 @@
     "ozet_gun": "2026-12-28"
   },
   "son_calisma": {
-    "zaman": "2026-12-28T20:53:14+03:00",
+    "zaman": "2026-12-28T23:13:37+03:00",
     "mod": "close",
     "durum": "TAMAM",
     "kuru": false,
@@ -21,20 +21,20 @@
     "veri_bayat": false,
     "haber_ok": true,
     "yapay_zeka_ok": true,
-    "son_basarili": "2026-12-28T20:53:14+03:00"
+    "son_basarili": "2026-12-28T23:13:37+03:00"
   },
-  "haber_zamani": "2026-12-28T20:53:14+03:00",
+  "haber_zamani": "2026-12-28T23:13:37+03:00",
   "llm_ok": true,
   "pozisyon_durum": {},
   "cooldowns": {},
-  "guncelleme": "2026-12-28T20:53:14+03:00",
+  "guncelleme": "2026-12-28T23:13:37+03:00",
   "rejim": {
     "label": "RISK_OFF",
     "index": "XU030.IS",
     "close": 13983.25,
     "sma20": 13759.95,
     "sma50": 14007.45,
-    "usdtry_1d_pct": 0.04,
+    "usdtry_1d_pct": 0.05,
     "fx_shock": false,
     "available": true
   },
@@ -123,6 +123,36 @@
     }
   ],
   "haber": {
+    "AKBNK": {
+      "sentiment": "NOTR",
+      "risk_flag": false,
+      "events": [
+        {
+          "event_type": "DIGER",
+          "direction": "BELIRSIZ",
+          "severity": 2,
+          "confidence": 75,
+          "summary": "Akbank payları geçen hafta en çok açığa satış yapılan hisseler arasında yer aldı.",
+          "source_count": 1,
+          "first_seen": "2026-12-28T14:15:00+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Geçen hafta en çok açığa satış İş Bankası, Astor Enerji ve Akbank'ta yapıldı",
+              "source": "borsagundem.com.tr",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ2ZaODdaUE1DNWZRY01SLUNWckNYcnhBRVZVT0ppME8tdUluYjUwNUpoWXR5YThWRDg3amxXdUc5N2tucFRyalJ4ZThGWUFwX1VnX0Q0VFh3emNvUWduTDVzRWtHeEhSY3VNQzVMMmc4TjlxWF9lWlNIeWJ2ck9NdS1YNWFyMTZxS0o4WXVHUmF4Q1dTODd0eW9aRzFOZnVIMHhVWG9Lelc?oc=5",
+              "published": "2026-12-28T14:15:00+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
+      "gdelt": null,
+      "llm_risk_flag": false,
+      "summary": "Akbank payları geçen hafta en çok açığa satış yapılan hisseler arasında yer aldı.",
+      "confidence": null
+    },
     "ASELS": {
       "sentiment": "NOTR",
       "risk_flag": false,
@@ -132,7 +162,7 @@
           "direction": "OLUMLU",
           "severity": 4,
           "confidence": 95,
-          "summary": "ASELSAN ile TUSAŞ arasında 7 sistemin seri üretimi için 549,3 milyon dolarlık sözleşmeler imzalandı.",
+          "summary": "ASELSAN ve TUSAŞ arasında 7 sistemin seri üretimi için 549,3 milyon dolarlık sözleşmeler imzalandı.",
           "source_count": 5,
           "first_seen": "2026-12-28T09:05:13+03:00",
           "trusted": false,
@@ -185,16 +215,37 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "ASELSAN ile TUSAŞ arasında 7 sistemin seri üretimi için 549,3 milyon dolarlık sözleşmeler imzalandı.",
+      "summary": "ASELSAN ve TUSAŞ arasında 7 sistemin seri üretimi için 549,3 milyon dolarlık sözleşmeler imzalandı.",
       "confidence": null
     },
     "ASTOR": {
       "sentiment": "NOTR",
       "risk_flag": false,
-      "events": [],
+      "events": [
+        {
+          "event_type": "DIGER",
+          "direction": "BELIRSIZ",
+          "severity": 2,
+          "confidence": 75,
+          "summary": "Astor Enerji payları geçen hafta en çok açığa satış yapılan hisseler arasında yer aldı.",
+          "source_count": 1,
+          "first_seen": "2026-12-28T14:15:00+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Geçen hafta en çok açığa satış İş Bankası, Astor Enerji ve Akbank'ta yapıldı",
+              "source": "borsagundem.com.tr",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ2ZaODdaUE1DNWZRY01SLUNWckNYcnhBRVZVT0ppME8tdUluYjUwNUpoWXR5YThWRDg3amxXdUc5N2tucFRyalJ4ZThGWUFwX1VnX0Q0VFh3emNvUWduTDVzRWtHeEhSY3VNQzVMMmc4TjlxWF9lWlNIeWJ2ck9NdS1YNWFyMTZxS0o4WXVHUmF4Q1dTODd0eW9aRzFOZnVIMHhVWG9Lelc?oc=5",
+              "published": "2026-12-28T14:15:00+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
+        }
+      ],
       "gdelt": null,
-      "llm_risk_flag": true,
-      "summary": "Hissede son dönemde açığa satış işlemlerinin ve aracı kurum satış baskısının yoğunlaştığı görülüyor.",
+      "llm_risk_flag": false,
+      "summary": "Astor Enerji payları geçen hafta en çok açığa satış yapılan hisseler arasında yer aldı.",
       "confidence": null
     },
     "FROTO": {
@@ -203,10 +254,10 @@
       "events": [
         {
           "event_type": "DIGER",
-          "direction": "OLUMSUZ",
+          "direction": "BELIRSIZ",
           "severity": 2,
           "confidence": 60,
-          "summary": "Büyük şirketlerle çalışan bir proje yüklenicisinin konkordato ilan ettiği bildirildi.",
+          "summary": "Ford Otosan ve büyük şirketlerle çalışan bir proje şirketi konkordato ilan etti.",
           "source_count": 1,
           "first_seen": "2026-12-28T14:41:03+03:00",
           "trusted": false,
@@ -224,7 +275,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": true,
-      "summary": "İlişkili proje ortağı veya tedarikçi firmanın konkordato ilan etmesi operasyonel risk yaratabilir.",
+      "summary": "Şirketle iş ilişkisi bulunan/büyük projelere imza atan bir tedarikçi/ortak konkordato ilan etti.",
       "confidence": null
     },
     "GUBRF": {
@@ -232,11 +283,11 @@
       "risk_flag": false,
       "events": [
         {
-          "event_type": "OPERASYONEL",
+          "event_type": "DIGER",
           "direction": "OLUMLU",
           "severity": 2,
-          "confidence": 85,
-          "summary": "Gübre Fabrikaları 4 milyar TL tutarındaki pay geri alım programını tamamladığını açıkladı.",
+          "confidence": 90,
+          "summary": "Gübre Fabrikaları 4 milyar TL tutarındaki pay geri alım programını tamamladığını duyurdu.",
           "source_count": 1,
           "first_seen": "2026-12-28T19:07:29+03:00",
           "trusted": false,
@@ -254,7 +305,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "Gübre Fabrikaları 4 milyar TL tutarındaki pay geri alım programını tamamladığını açıkladı.",
+      "summary": "Gübre Fabrikaları 4 milyar TL tutarındaki pay geri alım programını tamamladığını duyurdu.",
       "confidence": null
     },
     "ISCTR": {
@@ -262,11 +313,11 @@
       "risk_flag": false,
       "events": [
         {
-          "event_type": "OPERASYONEL",
+          "event_type": "DIGER",
           "direction": "OLUMLU",
           "severity": 2,
           "confidence": 85,
-          "summary": "İş Bankası pay geri alım programı kapsamında alımlarını sürdürerek yüksek limitli alım gerçekleştirdi.",
+          "summary": "İş Bankası hisse geri alım programı kapsamında alımlarını sürdürdü.",
           "source_count": 2,
           "first_seen": "2026-12-27T13:01:05+03:00",
           "trusted": false,
@@ -294,11 +345,31 @@
             }
           ],
           "origin": "llm"
+        },
+        {
+          "event_type": "DIGER",
+          "direction": "BELIRSIZ",
+          "severity": 2,
+          "confidence": 75,
+          "summary": "İş Bankası payları geçen hafta en çok açığa satış yapılan hisseler arasında yer aldı.",
+          "source_count": 1,
+          "first_seen": "2026-12-28T14:15:00+03:00",
+          "trusted": false,
+          "evidence": [
+            {
+              "title": "Geçen hafta en çok açığa satış İş Bankası, Astor Enerji ve Akbank'ta yapıldı",
+              "source": "borsagundem.com.tr",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ2ZaODdaUE1DNWZRY01SLUNWckNYcnhBRVZVT0ppME8tdUluYjUwNUpoWXR5YThWRDg3amxXdUc5N2tucFRyalJ4ZThGWUFwX1VnX0Q0VFh3emNvUWduTDVzRWtHeEhSY3VNQzVMMmc4TjlxWF9lWlNIeWJ2ck9NdS1YNWFyMTZxS0o4WXVHUmF4Q1dTODd0eW9aRzFOZnVIMHhVWG9Lelc?oc=5",
+              "published": "2026-12-28T14:15:00+03:00",
+              "tier": "T3"
+            }
+          ],
+          "origin": "llm"
         }
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "İş Bankası pay geri alım programı kapsamında alımlarını sürdürerek yüksek limitli alım gerçekleştirdi.",
+      "summary": "İş Bankası hisse geri alım programı kapsamında alımlarını sürdürdü.",
       "confidence": null
     },
     "SAHOL": {
@@ -306,12 +377,12 @@
       "risk_flag": false,
       "events": [
         {
-          "event_type": "OPERASYONEL",
+          "event_type": "DIGER",
           "direction": "OLUMLU",
           "severity": 2,
-          "confidence": 85,
-          "summary": "Sabancı Holding mevcut hisse geri alım programını genişletme kararı aldı.",
-          "source_count": 1,
+          "confidence": 90,
+          "summary": "Sabancı Holding hisse geri alım programını genişlettiğini duyurdu ve pay alımı gerçekleştirdi.",
+          "source_count": 2,
           "first_seen": "2026-12-28T18:55:13+03:00",
           "trusted": false,
           "evidence": [
@@ -321,6 +392,13 @@
               "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb0gweUh0d1pxaUYzZGhsVnNtSVRBSlAzdGduUUxrLXBDcmFiWmM0dUs4SVNsMS00NlNQNzRaZzZxTkhKZVBaQ21JeEQxU083aS1GZUxNMTFkR2Zsb3RsT3RxLWlDY3hXYjNwT3kyUWphdWZ0SkZyNnltUW15UVEtM280VEs?oc=5",
               "published": "2026-12-28T18:55:13+03:00",
               "tier": "T3"
+            },
+            {
+              "title": "Sabancı Holding paylarını geri topluyor",
+              "source": "hisse.net",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94S3ZVVUlLemRvb1lObTFMbUoxOGRibTZ3bC1RZDYwakRyVVBya0pKbVlXSVprVHFQZWkyV0pTZE8ycmVFNER4NGk3cnVKcFFoeGJfMERZT25aWU5YeFN3YnRscHNIVVJod01uWk03Z2UxNUdZMFgzcGliRWtsb1HSAYQBQVVfeXFMUERrYnJwLVJISEZNS3luYU1YNHdYSHlZeDJOaFhwOHpOYm52ZjlBeVM2UkxHV0pOd0tNbGhkaE5IOXlpbXo1ZTJubDRvZ29WdWU5RkJOdUZneUx5amhsWEcxWHN3eS0xSzFyZV9SMmsyTXVhcGc1dTQ5bFlXWTFvUmNBYWY2?oc=5",
+              "published": "2026-12-28T19:41:46+03:00",
+              "tier": "T3"
             }
           ],
           "origin": "llm"
@@ -328,7 +406,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "Sabancı Holding mevcut hisse geri alım programını genişletme kararı aldı.",
+      "summary": "Sabancı Holding hisse geri alım programını genişlettiğini duyurdu ve pay alımı gerçekleştirdi.",
       "confidence": null
     },
     "TTKOM": {
@@ -336,32 +414,12 @@
       "risk_flag": false,
       "events": [
         {
-          "event_type": "YONETIM_ORTAKLIK",
-          "direction": "BELIRSIZ",
-          "severity": 2,
-          "confidence": 80,
-          "summary": "Türk Telekom üst yönetim kadrosunda değişiklik gerçekleşti.",
-          "source_count": 1,
-          "first_seen": "2026-12-26T23:08:00+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Türk Telekom ve Aygaz'da üst yönetim değişti",
-              "source": "borsametre.com.tr",
-              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNzhKZnZPWWpvalRoVnV4bl9RRzZBTkVjNVhJWG9nc3BqMmtmcFExa04zLUt2dzlfei15TnllNlFiaHhHZlZPci1POWc5d3lHVC01SWNoWXpYLXdxMzJPNXhiZjJld2NzN202M1JKX0pfQzVGNEZmaXlYUlQ0bDRHNWRBWjNwcFk5aTlvSU5BVmVRaWhDaUtFYmtsbHc5cDTSAaMBQVVfeXFMTjNnQ0lmY1NkY1NfcnNsWTBpUTVYMU5XT0d6REF3bXIwc0xPV1ZheEkzYWZjeFQ5dkxtelVpZ19LZGdjaFJfeWZhTGZNWFgtemY0LXJiZExNb05tMFZsdGpueEZNN2ZTcnlxTTZXNGNMMmRUeFRORUs3bkJ2U0xmdl94eFY4c3VNc0pTaU53ajdsZzBBcDBzbHdVXzhKM1hUWWV0OA?oc=5",
-              "published": "2026-12-26T23:08:00+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        },
-        {
-          "event_type": "OPERASYONEL",
+          "event_type": "DIGER",
           "direction": "OLUMLU",
           "severity": 2,
-          "confidence": 80,
-          "summary": "Türk Telekom yürütülen hisse geri alım programındaki son duruma ilişkin bilgilendirme yaptı.",
-          "source_count": 2,
+          "confidence": 90,
+          "summary": "Türk Telekom pay geri alım programı kapsamında piyasadan hisse alımı gerçekleştirdiğini bildirdi.",
+          "source_count": 3,
           "first_seen": "2026-12-28T20:06:17+03:00",
           "trusted": false,
           "evidence": [
@@ -373,10 +431,17 @@
               "tier": "T3"
             },
             {
-              "title": "Türk Telekom (TTKOM) Geri Alımda Yeni Durum",
+              "title": "Türk Telekom (TTKOM) Geri Alımında Son Durum Ne Oldu?",
               "source": "finanshatti.com",
               "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Sb3JOM3JsUmlZR1k2VTJLQThYaEFGdkFJYlR5bXQ2VmxrTm9pLURKdVVnZkFPR2JJcTZjSFMxbF8tNlNCcHY0a2JMMlgwc2w3dmRCYkVwb2hlTHRHZDdNMFlQYUJHMzRnQS1lR3JvS1poaFZu?oc=5",
               "published": "2026-12-28T20:10:15+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Türk Telekom’dan (TTKOM) pay geri alımı",
+              "source": "hisse.net",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5tUDlzNUFfbDc2UmN2dzhEazNUUmo3b0tNa2NYTUtYU0VybFd1NHlzLTluOW5KSDF0Y3pUeW9RUk85angteXRoaFMxTFUwVmY3cndPVlNUMEVOZ2phVHUtc2hiNzVWTnhtNm8zbVlEMDE0bVZWWlFBT29QM0PSAYIBQVVfeXFMUFZSRU5ETjlzUGVQY09XZHAyWktxLUwtYkk4aVFMMHdsYk1jYk5vdndveGFGYWxrUm5TNGRRdDdhOXI2azJYUjVVSXJudzdIYTJnUGt0X2FTaUN6enlIa2FpOTNuODM1LXB2Zm8wVWo0c3hrQmNXdXJTQWtMQmJmV1gxQQ?oc=5",
+              "published": "2026-12-28T20:11:25+03:00",
               "tier": "T3"
             }
           ],
@@ -385,7 +450,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "Türk Telekom üst yönetim kadrosunda değişiklik gerçekleşti.",
+      "summary": "Türk Telekom pay geri alım programı kapsamında piyasadan hisse alımı gerçekleştirdiğini bildirdi.",
       "confidence": null
     }
   },
@@ -393,30 +458,30 @@
     "events": [
       {
         "event_type": "MAKRO_SEKTOR",
-        "direction": "BELIRSIZ",
+        "direction": "OLUMSUZ",
         "severity": 2,
         "confidence": 85,
-        "summary": "TCMB toplam rezervleri 25 Aralık haftası itibarıyla 147,3 milyar dolar olarak açıklandı.",
+        "summary": "BIST 100 endeksi haftaya düşüşle başlayarak 11.064 puana geriledi.",
         "source_count": 1,
-        "first_seen": "2026-12-28T17:18:00+03:00",
+        "first_seen": "2026-12-28T10:22:25+03:00",
         "trusted": false,
         "evidence": [
           {
-            "title": "TCMB rezervleri 25 Aralık haftası: 147,3 milyar $",
-            "source": "yenialanya.com",
-            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVXJoVEFQNWdOX3hxaFdkb2hzTzhySnA5M3lhNjZDb2ljcS1aMHFlSzZHUGM2akFmOHpoZms2WlZIbURJU1lTQ215dGtEZ3pBbmFwZnpnVUdjajRGVnppT0NiVlBrcXdNbEtfQzZ0ZzVDRExtdzVyNXdfS1Y0RlpRQ00xZmpfN2FPdGpoYmJfQlIwQQ?oc=5",
-            "published": "2026-12-28T17:18:00+03:00",
-            "tier": "T3"
+            "title": "Borsa İstanbul haftaya düşüşle başladı! BIST 100 endeksi 11.064 puana geriledi",
+            "source": "uzmanpara.milliyet.com.tr",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX0ZpSWs4REhKaElkc1dSWFpSQnhrV1FoYS1OcFk5SFB6dDNzV3BHd0kzdURpNzJFUGZRNFlaTi1EMV96R05tVS1zS1NUVG5xVjV6TzFxMUJuZ3dIT2R1ekVHajBLUXpGWjlra1hPMDUxdy1iZ0tjcFdkLUNGNGxRNmR2RlVYYm1HaURMT25Oc2dPWVp0b0E3Z3Y0MzNITHhuZTluRXlrdUhSWXJQT0tKcHpNUEtBT1lrSW5Bb0pMbHMyLWdXZnRIcg?oc=5",
+            "published": "2026-12-28T10:22:25+03:00",
+            "tier": "T2"
           }
         ],
         "origin": "llm"
       }
     ],
-    "summary": "TCMB toplam rezervleri 25 Aralık haftası itibarıyla 147,3 milyar dolar olarak açıklandı."
+    "summary": "BIST 100 endeksi haftaya düşüşle başlayarak 11.064 puana geriledi."
   },
   "gemini": {
     "tarih": "2026-12-28",
-    "grounding": 1
+    "grounding": 2
   },
   "makro": [],
   "skor_karti": {
