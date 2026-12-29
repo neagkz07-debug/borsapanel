@@ -3,37 +3,38 @@
     "hata_gun": "2026-10-26",
     "haber": [],
     "pazartesi_gun": "2026-10-26",
-    "ozet_gun": "2026-12-28"
+    "ozet_gun": "2026-12-29"
   },
   "son_calisma": {
-    "zaman": "2026-12-28T23:13:37+03:00",
+    "zaman": "2026-12-29T18:49:12+03:00",
     "mod": "close",
     "durum": "TAMAM",
     "kuru": false,
     "uyarilar": [
-      "Arama doğrulaması kullanılamadı (ücretsiz katmanda kapalı olabilir); atlandı [ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on]"
+      "Arama doğrulaması kullanılamadı (ücretsiz katmanda kapalı olabilir); atlandı [ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on]",
+      "Yapay zekâ sınıflandırması yapılamadı; kural yedeği kullanıldı [ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again ]."
     ],
-    "son_bar": "2026-12-28"
+    "son_bar": "2026-12-29"
   },
   "saglik": {
     "ardisik_hata": 0,
     "veri_eksik": [],
     "veri_bayat": false,
     "haber_ok": true,
-    "yapay_zeka_ok": true,
-    "son_basarili": "2026-12-28T23:13:37+03:00"
+    "yapay_zeka_ok": false,
+    "son_basarili": "2026-12-29T18:49:12+03:00"
   },
-  "haber_zamani": "2026-12-28T23:13:37+03:00",
-  "llm_ok": true,
+  "haber_zamani": "2026-12-29T18:49:12+03:00",
+  "llm_ok": false,
   "pozisyon_durum": {},
   "cooldowns": {},
-  "guncelleme": "2026-12-28T23:13:37+03:00",
+  "guncelleme": "2026-12-29T18:49:12+03:00",
   "rejim": {
-    "label": "RISK_OFF",
+    "label": "NOTR",
     "index": "XU030.IS",
-    "close": 13983.25,
-    "sma20": 13759.95,
-    "sma50": 14007.45,
+    "close": 14570.13,
+    "sma20": 13800.27,
+    "sma50": 14007.68,
     "usdtry_1d_pct": 0.05,
     "fx_shock": false,
     "available": true
@@ -42,476 +43,104 @@
   "adaylar": [],
   "izleme": [
     {
-      "symbol": "PGSUS",
+      "symbol": "THYAO",
       "type": "TREND",
       "action": "BEKLE",
-      "close": 162.5,
+      "close": 336.0,
       "score": 4,
       "sector": "HAVACILIK",
       "entry_zone": [
-        160.88,
-        163.31
+        332.64,
+        337.68
       ],
-      "stop_loss": 150.86,
-      "target_price": 185.77,
+      "stop_loss": 318.87,
+      "target_price": 370.26,
       "lot": null,
       "risk_tl": null,
       "notional": null,
-      "net_rr": null,
-      "reason": "Piyasa rejimi RISK_OFF",
-      "veto_kind": "REJIM"
+      "net_rr": 1.83,
+      "reason": "Risk bütçesi/lot uygun değil",
+      "veto_kind": "RISK"
     },
     {
       "symbol": "BIMAS",
       "type": "TREND",
       "action": "BEKLE",
-      "close": 389.0,
-      "score": 3,
+      "close": 409.0,
+      "score": 4,
       "sector": "PERAKENDE",
       "entry_zone": [
-        385.11,
-        390.94
+        404.91,
+        411.04
       ],
-      "stop_loss": 370.65,
-      "target_price": 425.71,
+      "stop_loss": 388.92,
+      "target_price": 449.16,
       "lot": null,
       "risk_tl": null,
       "notional": null,
-      "net_rr": null,
-      "reason": "Piyasa rejimi RISK_OFF",
-      "veto_kind": "REJIM"
+      "net_rr": 1.83,
+      "reason": "Risk bütçesi/lot uygun değil",
+      "veto_kind": "RISK"
     },
     {
-      "symbol": "THYAO",
+      "symbol": "PGSUS",
       "type": "TREND",
       "action": "BEKLE",
-      "close": 333.5,
+      "close": 168.2,
       "score": 3,
       "sector": "HAVACILIK",
       "entry_zone": [
-        330.17,
-        335.17
+        166.52,
+        169.04
       ],
-      "stop_loss": 315.71,
-      "target_price": 369.08,
+      "stop_loss": 156.45,
+      "target_price": 191.7,
       "lot": null,
       "risk_tl": null,
       "notional": null,
-      "net_rr": null,
-      "reason": "Piyasa rejimi RISK_OFF",
-      "veto_kind": "REJIM"
-    },
-    {
-      "symbol": "ASELS",
-      "type": "TREND",
-      "action": "BEKLE",
-      "close": 365.0,
-      "score": 3,
-      "sector": "SAVUNMA",
-      "entry_zone": [
-        361.35,
-        366.82
-      ],
-      "stop_loss": 343.65,
-      "target_price": 407.7,
-      "lot": null,
-      "risk_tl": null,
-      "notional": null,
-      "net_rr": null,
-      "reason": "Piyasa rejimi RISK_OFF",
-      "veto_kind": "REJIM"
+      "net_rr": 1.88,
+      "reason": "Risk bütçesi/lot uygun değil",
+      "veto_kind": "RISK"
     }
   ],
-  "haber": {
-    "AKBNK": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "DIGER",
-          "direction": "BELIRSIZ",
-          "severity": 2,
-          "confidence": 75,
-          "summary": "Akbank payları geçen hafta en çok açığa satış yapılan hisseler arasında yer aldı.",
-          "source_count": 1,
-          "first_seen": "2026-12-28T14:15:00+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Geçen hafta en çok açığa satış İş Bankası, Astor Enerji ve Akbank'ta yapıldı",
-              "source": "borsagundem.com.tr",
-              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ2ZaODdaUE1DNWZRY01SLUNWckNYcnhBRVZVT0ppME8tdUluYjUwNUpoWXR5YThWRDg3amxXdUc5N2tucFRyalJ4ZThGWUFwX1VnX0Q0VFh3emNvUWduTDVzRWtHeEhSY3VNQzVMMmc4TjlxWF9lWlNIeWJ2ck9NdS1YNWFyMTZxS0o4WXVHUmF4Q1dTODd0eW9aRzFOZnVIMHhVWG9Lelc?oc=5",
-              "published": "2026-12-28T14:15:00+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "Akbank payları geçen hafta en çok açığa satış yapılan hisseler arasında yer aldı.",
-      "confidence": null
-    },
-    "ASELS": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "SOZLESME_SIPARIS",
-          "direction": "OLUMLU",
-          "severity": 4,
-          "confidence": 95,
-          "summary": "ASELSAN ve TUSAŞ arasında 7 sistemin seri üretimi için 549,3 milyon dolarlık sözleşmeler imzalandı.",
-          "source_count": 5,
-          "first_seen": "2026-12-28T09:05:13+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "ASELSAN’dan TUSAŞ’a 549 Milyon Dolarlık Yeni Sipariş",
-              "source": "finanshatti.com",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQME9SN2dwazI2bVBfaGZIQmowY1JxbnZBc0FlZ2tfMFJ2Q0RvSl9KWUpneXBGbUQzeE9KcWh5V1RRWU93UjdWLVdvSXRqQlcyOENiX3hHNlpnRXJWSjE4VldncWN1c0F2M25JLVFPdHRCdTFmVzM1U0VUWHFXQTMybA?oc=5",
-              "published": "2026-12-28T09:05:13+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "ASELSAN ve TUSAŞ 7 sistemin seri üretimi için imzaları attı",
-              "source": "hisse.net",
-              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOXzdDX0stVXFwcHRLMGU0b1dQNnNtaGNTUmZkdmhQYlB5VWl2OFAxT1hOQ3ZaRTNTQ196YXR6ZGlleXJPV0pxTHdmT055R0tOVEpUcWE0M3lkT29fREV4M1V5Si02V3RrTUlsNGFxd2dtRFZVcWxJc1JZMmN2ZzV5VWZWalVYbldLMWZDbjV4ODN2Q1hmaFA1YmRR0gGfAUFVX3lxTE1oM0s3eGlsVGdXSWZoNElHZS1yZHE2XzAyQUk0Vk43LXVtaGg2N2xLYV82SldpWlc4VUw2SzlKX0o5T2pPaFZ1MDhlMzFPUFJoal9CSEVUQjB2TTFYZFFmcjVsR3MtUG93ZUQzRG1nNnhzWURraGhfSlJhRmJ1SVRJNDVwTGJtNXZRaU5rUEV3T25Fd1RiYWRPR2ZIZHpXMA?oc=5",
-              "published": "2026-12-28T09:08:26+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "Aselsan (ASELS): TUSAŞ Ile 549 Milyon Dolarlık Sözleşme İmzalandı",
-              "source": "finanshatti.com",
-              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeWxCVlJPMTQ3WFh2QWtRalZVQms3WkRXT1RkdzNMNzktS1k4OWRMaTJNUDltZDd3YzRtUXpTNm5IaEVia1lEemZvcUZGUG9mX25fNlM3bFEwcDY4Z19YWTlTWWU2ZGljX3BXRnFuNXQ0QkdLSTJwOWZHeTFhc0h2Ykx3UFFONkhYTkk4NllkQQ?oc=5",
-              "published": "2026-12-28T09:10:27+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "ASELSAN ve TUSAŞ arasında 549,3 milyon dolarlık sözleşmeler imzalandı",
-              "source": "uzmanpara.milliyet.com.tr",
-              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSTZfdE5GeDhhVmdMbElxZHZxMXo5Y3JuMmxwbGpTRlRtUmV3RFR3VVpaUE0xbjFhRmpyZEhxR1c0dEtYd1ZOX0tzYU9FYXdrNGdTLV9iNmxsNU1nZWJ0ZnNVeDlrNXEydVl3dHZHM3dZZWpHbEUweUhUNEFrU0VIUXhidHV0eU5pTjlyS19BY1IyV2tqSW8xSDdEaXRvQkFCX3ljYnFHVkhGUDRDOU1QTW5rcFBpSkdjLWM1cEh3?oc=5",
-              "published": "2026-12-28T09:35:51+03:00",
-              "tier": "T2"
-            },
-            {
-              "title": "ASELSAN hisseleri neden hareketlendi? 549 milyon dolarlık anlaşma sonrası ASELS ne kadar oldu?",
-              "source": "haberton.com",
-              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRHBfcDNfSGFzcy1mak9yRU5reUUwQ0pyWTNEU2hNNXJVWWhCOWNySWFub0FRajRrdG1BN0tTa3I0NDQ5d0pxQmoyMWk1Mjd5Wk9ESWZjR0ZNelZRUzZQeExIWXBBSmt5TThSd05oWEVkcS1wV3pZWm5IT296ZENIdGJER1RkNGhaUktrVHVXVk9KU05obDZWVlVpWVBVcHJDb0NwSzE5MmIzaW41TC1iUlRMakE?oc=5",
-              "published": "2026-12-28T13:32:49+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "ASELSAN hisse: Yeni İş İlişkisi",
-              "source": "ssbulten.com.tr",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ROGxUZjNfeWtvbmJaVUZ0YkNyX3BNc3ZlNktES3IxYkItY3RZX0hkZzFZSUlENGgwVVA2UDcxSmFiZENRWkpmRzJMVXJOM0lmRHg2VHgwTUhsZw?oc=5",
-              "published": "2026-12-28T19:13:38+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "ASELSAN ve TUSAŞ arasında 7 sistemin seri üretimi için 549,3 milyon dolarlık sözleşmeler imzalandı.",
-      "confidence": null
-    },
-    "ASTOR": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "DIGER",
-          "direction": "BELIRSIZ",
-          "severity": 2,
-          "confidence": 75,
-          "summary": "Astor Enerji payları geçen hafta en çok açığa satış yapılan hisseler arasında yer aldı.",
-          "source_count": 1,
-          "first_seen": "2026-12-28T14:15:00+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Geçen hafta en çok açığa satış İş Bankası, Astor Enerji ve Akbank'ta yapıldı",
-              "source": "borsagundem.com.tr",
-              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ2ZaODdaUE1DNWZRY01SLUNWckNYcnhBRVZVT0ppME8tdUluYjUwNUpoWXR5YThWRDg3amxXdUc5N2tucFRyalJ4ZThGWUFwX1VnX0Q0VFh3emNvUWduTDVzRWtHeEhSY3VNQzVMMmc4TjlxWF9lWlNIeWJ2ck9NdS1YNWFyMTZxS0o4WXVHUmF4Q1dTODd0eW9aRzFOZnVIMHhVWG9Lelc?oc=5",
-              "published": "2026-12-28T14:15:00+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "Astor Enerji payları geçen hafta en çok açığa satış yapılan hisseler arasında yer aldı.",
-      "confidence": null
-    },
-    "FROTO": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "DIGER",
-          "direction": "BELIRSIZ",
-          "severity": 2,
-          "confidence": 60,
-          "summary": "Ford Otosan ve büyük şirketlerle çalışan bir proje şirketi konkordato ilan etti.",
-          "source_count": 1,
-          "first_seen": "2026-12-28T14:41:03+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Tüpraş, Ford Otosan, Trendyol, Hepsiburada! Dev projelere imza atan şirket konkordato ilan etti",
-              "source": "turkiyegazetesi.com.tr",
-              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRlZPSUF5Z1dxaWNGeDNnSWduZWVMbzg4ekVXRzl3b3RvRm0xMjhIcTMzTjFBMmo5dkJWYzZydFhXZGhXaGlwMlZTN2NWTmlqUDdBNnh5LWhOakRQMVZ5SjFVd2p0WkdySk9JMXF3Vm91ZGQ2NXByNUhPMjVMNmZ1bGFXUjRQSm0yNndhTmU2d0pZODJzM2d6NkRhejFmaDJqY1dDTU5RZ1RVM1VEam40WjJRaFBzS2YyMUZ0NXREbVN1bEVKdmI4MjVGUlZQOW1oa3c?oc=5",
-              "published": "2026-12-28T14:41:03+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": true,
-      "summary": "Şirketle iş ilişkisi bulunan/büyük projelere imza atan bir tedarikçi/ortak konkordato ilan etti.",
-      "confidence": null
-    },
-    "GUBRF": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "DIGER",
-          "direction": "OLUMLU",
-          "severity": 2,
-          "confidence": 90,
-          "summary": "Gübre Fabrikaları 4 milyar TL tutarındaki pay geri alım programını tamamladığını duyurdu.",
-          "source_count": 1,
-          "first_seen": "2026-12-28T19:07:29+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Gübre Fabrikaları 4 milyar TL’lik pay geri alım programını tamamladı",
-              "source": "borsatek.com",
-              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pTnMtSXRmMnJaQUplT3pDb0MyNnFZRDc1dXNLeUpUM2NXNjhfc2xzTm5NZXpCZl8ybGN4YmY1cHZYNHJJSVFzcTRMYzV4d0swTWdibHNxNG5vdVpEWUNlWElzX2FPVDA?oc=5",
-              "published": "2026-12-28T19:07:29+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "Gübre Fabrikaları 4 milyar TL tutarındaki pay geri alım programını tamamladığını duyurdu.",
-      "confidence": null
-    },
-    "ISCTR": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "DIGER",
-          "direction": "OLUMLU",
-          "severity": 2,
-          "confidence": 85,
-          "summary": "İş Bankası hisse geri alım programı kapsamında alımlarını sürdürdü.",
-          "source_count": 2,
-          "first_seen": "2026-12-27T13:01:05+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Borsada 12 şirket 5 gün üst üste geri alım yaptı: 10 lottan...",
-              "source": "hisse.net",
-              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTDgwVWdkWFdRRHZuZHk4b0lwQkZfcEVQbi1oY3k0SlNSckh5dERuWlJBdmNnYUVXMkVmWTRLS0ZpY2ZlNlhyZmQ1WWZ5TTBWUDd6RFlvVEhrbjVXTE92N0dtTFBzeGVVN2o5Z3lMSUMyT0RqWTl3N1c3Z0lWXzczcWc5UEJqMHR4VWJudlVqUklLZzMxSmxqNU5HNGkwQ0k3OWkzcGxBMXBKRDdFenJjalV4VFpZc1nSAbwBQVVfeXFMT1luNy1iQVVOU1gyVEl2bkpmSE04TnNCeFNzOWc0TDR1UW15Z1ZuSXZFZmZ6VHd6elpOVkNtVy13THRIQnMyME55OGd2QmJabVQtQzVzdk1xX2tCWm9oeTVhQzdkZ3hMb3pxSm4yLVZaYXRja3RBVDJzWUVkZmViSGNQZFZ2WkNwSHpSdnFNSkp6NUVlS1NscFBMcUx2WW1jTkNWUjRBbm8zZm1FOVgxN1BLN3pIbnJSd2J3S1Q?oc=5",
-              "published": "2026-12-27T13:01:05+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "İş Bankası (ISCTR) Dev Geri Alım Programında Ne Kadar İlerledi?",
-              "source": "finanshatti.com",
-              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTml6V2JUbExWbHFBdGVrU2gtR2w4cThieDVKbnZPb3g4M2JuSDNnYUV2dUdFaVBDT0hsZUJNamlXeHdjSF9yYk5yWTVmc2FWSGdjWEdDR05DSnJ3MFRXNVFFdHFPQmZfNl9Va2ZtME5SYk0zWDMtUTNLdE83RjM2eldpUkZxdk1Pb3o4RUJB?oc=5",
-              "published": "2026-12-28T18:40:15+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "İş Bankası’ndan tek seferde yüzde 30’u aşan limitle geri...",
-              "source": "hisse.net",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNckpxam5iZndVTDRxdTFsQm9ocVlNXzdMeEtseU5FcEI5U3R6WEtBVFFWLXl0a0JMQ2c1cUR0eXJiMC1hS2YtTGJVb2NFWXphd1BEOVRtX2had2xlbGNVeXRJaEJFRHhOSE5uVEdEV083dGJydzlsWFdjYWlaMi10bkhBenBiZi1hcGh1XzU0NEh0dVpxcmowOWFCZUHSAaIBQVVfeXFMUHZVdm9NTUtvUmcwcjhnbVU3WFBNMlRvRnVsTHE2S1FtUkc1Z2RtU3RZVVBlTnB3ZTNpdnVYM21KQjNyX2EwYzBPQ1hWWWFRcnFHajR4RjBvOGNuR1FyWUROTFRSV1dVSFR0bEZTWDRqNTVScVQ2M0VOTVgtajVMM2I5SmFZaDhWdmZjRWwxZ2luSUlSakZsNWlsSXg0VEtMcTdR?oc=5",
-              "published": "2026-12-28T19:12:09+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        },
-        {
-          "event_type": "DIGER",
-          "direction": "BELIRSIZ",
-          "severity": 2,
-          "confidence": 75,
-          "summary": "İş Bankası payları geçen hafta en çok açığa satış yapılan hisseler arasında yer aldı.",
-          "source_count": 1,
-          "first_seen": "2026-12-28T14:15:00+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Geçen hafta en çok açığa satış İş Bankası, Astor Enerji ve Akbank'ta yapıldı",
-              "source": "borsagundem.com.tr",
-              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ2ZaODdaUE1DNWZRY01SLUNWckNYcnhBRVZVT0ppME8tdUluYjUwNUpoWXR5YThWRDg3amxXdUc5N2tucFRyalJ4ZThGWUFwX1VnX0Q0VFh3emNvUWduTDVzRWtHeEhSY3VNQzVMMmc4TjlxWF9lWlNIeWJ2ck9NdS1YNWFyMTZxS0o4WXVHUmF4Q1dTODd0eW9aRzFOZnVIMHhVWG9Lelc?oc=5",
-              "published": "2026-12-28T14:15:00+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "İş Bankası hisse geri alım programı kapsamında alımlarını sürdürdü.",
-      "confidence": null
-    },
-    "SAHOL": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "DIGER",
-          "direction": "OLUMLU",
-          "severity": 2,
-          "confidence": 90,
-          "summary": "Sabancı Holding hisse geri alım programını genişlettiğini duyurdu ve pay alımı gerçekleştirdi.",
-          "source_count": 2,
-          "first_seen": "2026-12-28T18:55:13+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Sabancı Holding (SAHOL) Geri Alım Programını Genişletti",
-              "source": "finanshatti.com",
-              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb0gweUh0d1pxaUYzZGhsVnNtSVRBSlAzdGduUUxrLXBDcmFiWmM0dUs4SVNsMS00NlNQNzRaZzZxTkhKZVBaQ21JeEQxU083aS1GZUxNMTFkR2Zsb3RsT3RxLWlDY3hXYjNwT3kyUWphdWZ0SkZyNnltUW15UVEtM280VEs?oc=5",
-              "published": "2026-12-28T18:55:13+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "Sabancı Holding paylarını geri topluyor",
-              "source": "hisse.net",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94S3ZVVUlLemRvb1lObTFMbUoxOGRibTZ3bC1RZDYwakRyVVBya0pKbVlXSVprVHFQZWkyV0pTZE8ycmVFNER4NGk3cnVKcFFoeGJfMERZT25aWU5YeFN3YnRscHNIVVJod01uWk03Z2UxNUdZMFgzcGliRWtsb1HSAYQBQVVfeXFMUERrYnJwLVJISEZNS3luYU1YNHdYSHlZeDJOaFhwOHpOYm52ZjlBeVM2UkxHV0pOd0tNbGhkaE5IOXlpbXo1ZTJubDRvZ29WdWU5RkJOdUZneUx5amhsWEcxWHN3eS0xSzFyZV9SMmsyTXVhcGc1dTQ5bFlXWTFvUmNBYWY2?oc=5",
-              "published": "2026-12-28T19:41:46+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "Sabancı Holding hisse geri alım programını genişlettiğini duyurdu ve pay alımı gerçekleştirdi.",
-      "confidence": null
-    },
-    "TTKOM": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "DIGER",
-          "direction": "OLUMLU",
-          "severity": 2,
-          "confidence": 90,
-          "summary": "Türk Telekom pay geri alım programı kapsamında piyasadan hisse alımı gerçekleştirdiğini bildirdi.",
-          "source_count": 3,
-          "first_seen": "2026-12-28T20:06:17+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Türk Telekom’dan (TTKOM) geri alım açıklaması",
-              "source": "rotaborsa.com",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HX0wxYkJCWk5XbEVFZEE5ZnNjaGl6bHVjd2xLejZrajNrZ1liN0lKSnM3YzNVVk1OMkdwSkp2LVJEZGFXd1BRR01NSy0xbU5hX1p3ZWVWVzlfODZoTjh6S3l2UnF1bUVoVWFROExjaW5CNjh0M2c?oc=5",
-              "published": "2026-12-28T20:06:17+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "Türk Telekom (TTKOM) Geri Alımında Son Durum Ne Oldu?",
-              "source": "finanshatti.com",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Sb3JOM3JsUmlZR1k2VTJLQThYaEFGdkFJYlR5bXQ2VmxrTm9pLURKdVVnZkFPR2JJcTZjSFMxbF8tNlNCcHY0a2JMMlgwc2w3dmRCYkVwb2hlTHRHZDdNMFlQYUJHMzRnQS1lR3JvS1poaFZu?oc=5",
-              "published": "2026-12-28T20:10:15+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "Türk Telekom’dan (TTKOM) pay geri alımı",
-              "source": "hisse.net",
-              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5tUDlzNUFfbDc2UmN2dzhEazNUUmo3b0tNa2NYTUtYU0VybFd1NHlzLTluOW5KSDF0Y3pUeW9RUk85angteXRoaFMxTFUwVmY3cndPVlNUMEVOZ2phVHUtc2hiNzVWTnhtNm8zbVlEMDE0bVZWWlFBT29QM0PSAYIBQVVfeXFMUFZSRU5ETjlzUGVQY09XZHAyWktxLUwtYkk4aVFMMHdsYk1jYk5vdndveGFGYWxrUm5TNGRRdDdhOXI2azJYUjVVSXJudzdIYTJnUGt0X2FTaUN6enlIa2FpOTNuODM1LXB2Zm8wVWo0c3hrQmNXdXJTQWtMQmJmV1gxQQ?oc=5",
-              "published": "2026-12-28T20:11:25+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "Türk Telekom pay geri alım programı kapsamında piyasadan hisse alımı gerçekleştirdiğini bildirdi.",
-      "confidence": null
-    }
-  },
+  "haber": {},
   "haber_genel": {
-    "events": [
-      {
-        "event_type": "MAKRO_SEKTOR",
-        "direction": "OLUMSUZ",
-        "severity": 2,
-        "confidence": 85,
-        "summary": "BIST 100 endeksi haftaya düşüşle başlayarak 11.064 puana geriledi.",
-        "source_count": 1,
-        "first_seen": "2026-12-28T10:22:25+03:00",
-        "trusted": false,
-        "evidence": [
-          {
-            "title": "Borsa İstanbul haftaya düşüşle başladı! BIST 100 endeksi 11.064 puana geriledi",
-            "source": "uzmanpara.milliyet.com.tr",
-            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX0ZpSWs4REhKaElkc1dSWFpSQnhrV1FoYS1OcFk5SFB6dDNzV3BHd0kzdURpNzJFUGZRNFlaTi1EMV96R05tVS1zS1NUVG5xVjV6TzFxMUJuZ3dIT2R1ekVHajBLUXpGWjlra1hPMDUxdy1iZ0tjcFdkLUNGNGxRNmR2RlVYYm1HaURMT25Oc2dPWVp0b0E3Z3Y0MzNITHhuZTluRXlrdUhSWXJQT0tKcHpNUEtBT1lrSW5Bb0pMbHMyLWdXZnRIcg?oc=5",
-            "published": "2026-12-28T10:22:25+03:00",
-            "tier": "T2"
-          }
-        ],
-        "origin": "llm"
-      }
-    ],
-    "summary": "BIST 100 endeksi haftaya düşüşle başlayarak 11.064 puana geriledi."
+    "events": [],
+    "summary": ""
   },
   "gemini": {
-    "tarih": "2026-12-28",
-    "grounding": 2
+    "tarih": "2026-12-29",
+    "grounding": 1
   },
   "makro": [],
   "skor_karti": {
     "toplam_kayit": 27,
-    "tamamlanan": 19,
+    "tamamlanan": 21,
     "hepsi": {
-      "n": 19,
-      "g1_ort": -0.27,
-      "g3_ort": 0.16,
-      "g5_ort": 0.07,
-      "g5_pozitif_oran": 42.1,
+      "n": 21,
+      "g1_ort": -0.23,
+      "g3_ort": 0.05,
+      "g5_ort": 0.2,
+      "g5_pozitif_oran": 47.6,
       "hedef": 0,
       "stop": 2,
       "belirsiz": 0,
-      "yok": 17,
+      "yok": 19,
       "hedef_orani": 0.0
     },
     "alinabilir": {
       "n": 0
     },
     "veto_edilen": {
-      "n": 19,
-      "g1_ort": -0.27,
-      "g3_ort": 0.16,
-      "g5_ort": 0.07,
-      "g5_pozitif_oran": 42.1,
+      "n": 21,
+      "g1_ort": -0.23,
+      "g3_ort": 0.05,
+      "g5_ort": 0.2,
+      "g5_pozitif_oran": 47.6,
       "hedef": 0,
       "stop": 2,
       "belirsiz": 0,
-      "yok": 17,
+      "yok": 19,
       "hedef_orani": 0.0
     },
     "tur": {
@@ -530,15 +159,15 @@
         "n": 0
       },
       "RISK_OFF": {
-        "n": 19,
-        "g1_ort": -0.27,
-        "g3_ort": 0.16,
-        "g5_ort": 0.07,
-        "g5_pozitif_oran": 42.1,
+        "n": 21,
+        "g1_ort": -0.23,
+        "g3_ort": 0.05,
+        "g5_ort": 0.2,
+        "g5_pozitif_oran": 47.6,
         "hedef": 0,
         "stop": 2,
         "belirsiz": 0,
-        "yok": 17,
+        "yok": 19,
         "hedef_orani": 0.0
       }
     },
