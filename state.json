@@ -6,7 +6,7 @@
     "ozet_gun": "2026-12-30"
   },
   "son_calisma": {
-    "zaman": "2026-12-30T18:14:41+03:00",
+    "zaman": "2026-12-30T20:11:49+03:00",
     "mod": "close",
     "durum": "TAMAM",
     "kuru": false,
@@ -21,19 +21,19 @@
     "veri_bayat": false,
     "haber_ok": true,
     "yapay_zeka_ok": true,
-    "son_basarili": "2026-12-30T18:14:41+03:00"
+    "son_basarili": "2026-12-30T20:11:49+03:00"
   },
-  "haber_zamani": "2026-12-30T18:14:41+03:00",
+  "haber_zamani": "2026-12-30T20:11:49+03:00",
   "llm_ok": true,
   "pozisyon_durum": {},
   "cooldowns": {},
-  "guncelleme": "2026-12-30T18:14:41+03:00",
+  "guncelleme": "2026-12-30T20:11:49+03:00",
   "rejim": {
     "label": "NOTR",
     "index": "XU030.IS",
-    "close": 14583.54,
-    "sma20": 13830.25,
-    "sma50": 14014.92,
+    "close": 14586.36,
+    "sma20": 13830.39,
+    "sma50": 14014.98,
     "usdtry_1d_pct": 0.09,
     "fx_shock": false,
     "available": true
@@ -45,15 +45,15 @@
       "symbol": "PGSUS",
       "type": "TREND",
       "action": "BEKLE",
-      "close": 168.5,
+      "close": 168.2,
       "score": 3,
       "sector": "HAVACILIK",
       "entry_zone": [
-        166.81,
-        169.34
+        166.52,
+        169.04
       ],
-      "stop_loss": 157.08,
-      "target_price": 191.35,
+      "stop_loss": 156.78,
+      "target_price": 191.05,
       "lot": null,
       "risk_tl": null,
       "notional": null,
@@ -65,15 +65,15 @@
       "symbol": "THYAO",
       "type": "TREND",
       "action": "BEKLE",
-      "close": 342.5,
+      "close": 343.0,
       "score": 3,
       "sector": "HAVACILIK",
       "entry_zone": [
-        339.07,
-        344.21
+        339.57,
+        344.71
       ],
-      "stop_loss": 325.31,
-      "target_price": 376.88,
+      "stop_loss": 325.81,
+      "target_price": 377.38,
       "lot": null,
       "risk_tl": null,
       "notional": null,
@@ -92,7 +92,7 @@
           "direction": "BELIRSIZ",
           "severity": 2,
           "confidence": 90,
-          "summary": "Anadolu Efes, 2026 yılı 4. çeyrek finansal raporunun kamuya açıklanma tarihini paylaştı.",
+          "summary": "Anadolu Efes, 2026 yılı 4. çeyrek finansal rapor açıklama tarihini duyurdu.",
           "source_count": 5,
           "first_seen": "2026-12-29T17:45:14+03:00",
           "trusted": false,
@@ -145,58 +145,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "Anadolu Efes, 2026 yılı 4. çeyrek finansal raporunun kamuya açıklanma tarihini paylaştı.",
-      "confidence": null
-    },
-    "ASELS": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "SOZLESME_SIPARIS",
-          "direction": "OLUMLU",
-          "severity": 4,
-          "confidence": 95,
-          "summary": "ASELSAN, Savunma Sanayii Başkanlığı ile 274,4 milyon dolarlık yeni sözleşme imzaladığını duyurdu.",
-          "source_count": 3,
-          "first_seen": "2026-12-28T19:13:38+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "ASELSAN hisse: Yeni İş İlişkisi",
-              "source": "ssbulten.com.tr",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ROGxUZjNfeWtvbmJaVUZ0YkNyX3BNc3ZlNktES3IxYkItY3RZX0hkZzFZSUlENGgwVVA2UDcxSmFiZENRWkpmRzJMVXJOM0lmRHg2VHgwTUhsZw?oc=5",
-              "published": "2026-12-28T19:13:38+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "ASELSAN ile SSB arasında 274,4 milyon dolarlık sözleşme imzalandı",
-              "source": "uzmanpara.milliyet.com.tr",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNlZYM3F3YlZMci1DVEZwUnByOThhOUkyQ1Y4T25TWF90RXVYNXQ5WlhfOWVRSnotdktCUEo3NjRveTFkM19aUVFrVW00ekU0Mkh4U1hIUFdVUC1wMVVtNGZfdW8ybkV0bll3a0Z1bjN4N2gzTURGOVhlUjdSOUJycFNveGh1TjduY3ZOemhqVHE4NE5ZRWtWMF96ejhaVGFXeHYxTHRCdWwweEJVLWZnNG04cF9QZW80?oc=5",
-              "published": "2026-12-30T09:42:17+03:00",
-              "tier": "T2"
-            },
-            {
-              "title": "ASELSAN, SSB ile 274 milyon 390 bin dolarlık sözleşme...",
-              "source": "hisse.net",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQkt4WGJIRGlIM2dxMndpd2hzMl94eDZfSlRhNlladldUYS1TcGRWUUEtNWZacE1wdjVkWWhTZFBleVlVcTNaVlJuaDdXQmFkMGlfVE5IamtzWVplajJLQmJxRUVjSHZZSXRpNTNwT0xLazJOX3RuR0ZWMVgwYU5RVTczbGVvdXpxb09ueU9hU1BwZXJvYzVJbWpSS0LSAaIBQVVfeXFMT1BUbk4zN0sxaG9XWEw2TzFYSjdpR09tbFRYcWhkMjA5RE94X1JBOWk5ODJ0dFY5NXZtWkhUczJDTXMteEtldWRXQkFVcXp4MHp4bWZaZVBLeEtSVGZYMnBjREVkckpZd18wcWR0RWljeXp2d1JNSEJIcUxRQ21iNHVySUttMjh3U0VMRmpfZHpBS0p3Zkw5MzdETVNRVkFwNDB3?oc=5",
-              "published": "2026-12-30T09:50:44+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "ASELSAN'ın 2026'da açıkladığı sözleşmeler 5 milyar doları...",
-              "source": "hisse.net",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVDV2XzF3aUdiMmlwOEwxZDR5NGc2MU9fcVdiY3Awa0NhVFJNLXNET3lLZ2M2aFdUYk53VndyRlBlcmhWa2Z1eGVORUZPWmVvV01lTmxhY05sV1pQWEtoMVVuRGIxSXprbEdvQ3YyNmxKVWt4a2xpZDk1NU05RWJmeFRLOFhKRTlpLWNITEotdXByS0Z2WUZJdGZhc2IwZ9IBowFBVV95cUxOVTk5TU5JZHhLdkppVm1ZdndEQkxXS1UzLXVGcnBDUmhfZDJYRjFGLVBlcXdTRHpweWZoeUJVa0FKRnZuQmhoWGtuSkJiNkpXM3AyWXZsS01LUEhNOEZvMW0yNFRZNnRTelNUSVdyN0EtaGNRc3BvcDZUbm12TUdtZWlDMmI0YlJZRF9vbF9YdXk0Y1lPQUpjZ0JhRUpYbDQybDVJ?oc=5",
-              "published": "2026-12-30T11:13:36+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "ASELSAN, Savunma Sanayii Başkanlığı ile 274,4 milyon dolarlık yeni sözleşme imzaladığını duyurdu.",
+      "summary": "Anadolu Efes, 2026 yılı 4. çeyrek finansal rapor açıklama tarihini duyurdu.",
       "confidence": null
     },
     "EKGYO": {
@@ -205,10 +154,10 @@
       "events": [
         {
           "event_type": "SOZLESME_SIPARIS",
-          "direction": "BELIRSIZ",
+          "direction": "OLUMLU",
           "severity": 2,
-          "confidence": 75,
-          "summary": "Emlak Konut GYO'nun Bodrum ve Esenler projeleri ihalelerine üç teklif sunulduğu açıklandı.",
+          "confidence": 80,
+          "summary": "Emlak Konut'un Bodrum ve Esenler projeleri kapsamındaki ihalelerine üç teklif geldi.",
           "source_count": 1,
           "first_seen": "2026-12-30T08:42:00+03:00",
           "trusted": false,
@@ -226,7 +175,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "Emlak Konut GYO'nun Bodrum ve Esenler projeleri ihalelerine üç teklif sunulduğu açıklandı.",
+      "summary": "Emlak Konut'un Bodrum ve Esenler projeleri kapsamındaki ihalelerine üç teklif geldi.",
       "confidence": null
     },
     "ENKAI": {
@@ -238,7 +187,7 @@
           "direction": "OLUMLU",
           "severity": 2,
           "confidence": 90,
-          "summary": "Şirket ortaklarından Mehmet Sinan Tara, Enka İnşaat paylarında yeni hisse alımı gerçekleştirdi.",
+          "summary": "Enka İnşaat hissedarı Mehmet Sinan Tara şirket paylarında yeni alım gerçekleştirdi.",
           "source_count": 2,
           "first_seen": "2026-12-30T08:56:12+03:00",
           "trusted": false,
@@ -263,7 +212,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "Şirket ortaklarından Mehmet Sinan Tara, Enka İnşaat paylarında yeni hisse alımı gerçekleştirdi.",
+      "summary": "Enka İnşaat hissedarı Mehmet Sinan Tara şirket paylarında yeni alım gerçekleştirdi.",
       "confidence": null
     },
     "EREGL": {
@@ -274,8 +223,8 @@
           "event_type": "DIGER",
           "direction": "BELIRSIZ",
           "severity": 2,
-          "confidence": 80,
-          "summary": "Erdemir, Sermaye Piyasası Kurulu'na onay için yeni bir resmi başvuru yaptı.",
+          "confidence": 75,
+          "summary": "Erdemir Ereğli Demir Çelik, Sermaye Piyasası Kurulu'na (SPK) başvuru yaptı.",
           "source_count": 1,
           "first_seen": "2026-12-29T18:23:48+03:00",
           "trusted": false,
@@ -294,7 +243,7 @@
           "event_type": "YONETIM_ORTAKLIK",
           "direction": "OLUMSUZ",
           "severity": 2,
-          "confidence": 80,
+          "confidence": 85,
           "summary": "Güzel Enerji, Erdemir paylarında hisse satışı gerçekleştirdiğini duyurdu.",
           "source_count": 1,
           "first_seen": "2026-12-30T08:58:27+03:00",
@@ -313,7 +262,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": true,
-      "summary": "Güzel Enerji tarafından gerçekleştirilen hisse satışı kısa vadede piyasada arz baskısı riski doğurabilir.",
+      "summary": "Güzel Enerji tarafından gerçekleştirilen hisse satışı kısa vadeli arz baskısı yaratabilir.",
       "confidence": null
     },
     "FROTO": {
@@ -325,7 +274,7 @@
           "direction": "OLUMLU",
           "severity": 2,
           "confidence": 85,
-          "summary": "Ford Otosan'ın kredi derecelendirme notunun en yüksek seviyede korunduğu bildirildi.",
+          "summary": "Ford Otosan'ın kurumsal kredi notunun en yüksek seviyede korunduğu açıklandı.",
           "source_count": 1,
           "first_seen": "2026-12-29T18:23:35+03:00",
           "trusted": false,
@@ -343,7 +292,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "Ford Otosan'ın kredi derecelendirme notunun en yüksek seviyede korunduğu bildirildi.",
+      "summary": "Ford Otosan'ın kurumsal kredi notunun en yüksek seviyede korunduğu açıklandı.",
       "confidence": null
     },
     "GUBRF": {
@@ -352,10 +301,10 @@
       "events": [
         {
           "event_type": "YONETIM_ORTAKLIK",
-          "direction": "BELIRSIZ",
+          "direction": "OLUMLU",
           "severity": 2,
           "confidence": 85,
-          "summary": "Gübretaş, bağlı ortaklığı Razi Petrochemical hisselerinin satışı sürecinde yeni adım attığını bildirdi.",
+          "summary": "Gübre Fabrikaları, bağlı ortaklığı Razi Petrochemical hisse satış süreci için yeni adım attı.",
           "source_count": 2,
           "first_seen": "2026-12-29T16:49:49+03:00",
           "trusted": false,
@@ -380,7 +329,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "Gübretaş, bağlı ortaklığı Razi Petrochemical hisselerinin satışı sürecinde yeni adım attığını bildirdi.",
+      "summary": "Gübre Fabrikaları, bağlı ortaklığı Razi Petrochemical hisse satış süreci için yeni adım attı.",
       "confidence": null
     },
     "ISCTR": {
@@ -388,29 +337,15 @@
       "risk_flag": false,
       "events": [
         {
-          "event_type": "DIGER",
+          "event_type": "YONETIM_ORTAKLIK",
           "direction": "OLUMLU",
           "severity": 2,
-          "confidence": 85,
-          "summary": "İş Bankası, pay geri alım programı kapsamında hisse alımlarına devam ettiğini duyurdu.",
-          "source_count": 3,
-          "first_seen": "2026-12-28T18:40:15+03:00",
+          "confidence": 80,
+          "summary": "İş Bankası hisse geri alım programı kapsamında piyasadan alımlar gerçekleştirdi.",
+          "source_count": 2,
+          "first_seen": "2026-12-28T23:00:32+03:00",
           "trusted": false,
           "evidence": [
-            {
-              "title": "İş Bankası (ISCTR) Dev Geri Alım Programında Ne Kadar İlerledi?",
-              "source": "finanshatti.com",
-              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTml6V2JUbExWbHFBdGVrU2gtR2w4cThieDVKbnZPb3g4M2JuSDNnYUV2dUdFaVBDT0hsZUJNamlXeHdjSF9yYk5yWTVmc2FWSGdjWEdDR05DSnJ3MFRXNVFFdHFPQmZfNl9Va2ZtME5SYk0zWDMtUTNLdE83RjM2eldpUkZxdk1Pb3o4RUJB?oc=5",
-              "published": "2026-12-28T18:40:15+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "İş Bankası’ndan tek seferde yüzde 30’u aşan limitle geri...",
-              "source": "hisse.net",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNckpxam5iZndVTDRxdTFsQm9ocVlNXzdMeEtseU5FcEI5U3R6WEtBVFFWLXl0a0JMQ2c1cUR0eXJiMC1hS2YtTGJVb2NFWXphd1BEOVRtX2had2xlbGNVeXRJaEJFRHhOSE5uVEdEV083dGJydzlsWFdjYWlaMi10bkhBenBiZi1hcGh1XzU0NEh0dVpxcmowOWFCZUHSAaIBQVVfeXFMUHZVdm9NTUtvUmcwcjhnbVU3WFBNMlRvRnVsTHE2S1FtUkc1Z2RtU3RZVVBlTnB3ZTNpdnVYM21KQjNyX2EwYzBPQ1hWWWFRcnFHajR4RjBvOGNuR1FyWUROTFRSV1dVSFR0bEZTWDRqNTVScVQ2M0VOTVgtajVMM2I5SmFZaDhWdmZjRWwxZ2luSUlSakZsNWlsSXg0VEtMcTdR?oc=5",
-              "published": "2026-12-28T19:12:09+03:00",
-              "tier": "T3"
-            },
             {
               "title": "Borsada ISCTR, SAHOL ve TTKOM dahil 37 şirketten yoğun geri...",
               "source": "hisse.net",
@@ -431,7 +366,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "İş Bankası, pay geri alım programı kapsamında hisse alımlarına devam ettiğini duyurdu.",
+      "summary": "İş Bankası hisse geri alım programı kapsamında piyasadan alımlar gerçekleştirdi.",
       "confidence": null
     },
     "KCHOL": {
@@ -443,8 +378,8 @@
           "direction": "BELIRSIZ",
           "severity": 2,
           "confidence": 90,
-          "summary": "Otokar'ın sermaye artırımı tamamlanarak ihraç edilen paylar Koç Holding tarafından devralındı.",
-          "source_count": 3,
+          "summary": "Otokar'ın sermaye artırımı tamamlanırken Koç Holding hisseleri devraldı; gelir borç ödemesinde kullanılacak.",
+          "source_count": 4,
           "first_seen": "2026-12-29T11:52:00+03:00",
           "trusted": false,
           "evidence": [
@@ -453,6 +388,13 @@
               "source": "borsagundem.com.tr",
               "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUVFPNFRuOEdmYWRZakVGS09yTlBwOTFIZVpqaEpoYnBTS2JQbThTZ2NDLTFBNy1jN3A3TEZ5QXgwLU9ZNEZHSnFfdUdIU0RiNm9JMGI5Y3NWa3Y0ajc0UHExTjFTTkN0cXg4Q1A4YUdrdERiZTR3d0UzZDV5aWYxcGc1QUU1VmpkSVhwTlpvVQ?oc=5",
               "published": "2026-12-29T11:52:00+03:00",
+              "tier": "T3"
+            },
+            {
+              "title": "Koç Holding'in Otokar'a koyduğu 1,43 milyar liranın tamamı borç ödemesine gidecek, yıl sonu ve ilk çeyrekte vadesi dolan borçlar ödenecek",
+              "source": "patronlardunyasi.com",
+              "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNlRrVFRCSzh3QUE4Ynp2aHU5QXU0OHgxUENweU4wX2l2aUZWX0hycG1hSEMtRG9CaW1TMWVtWDNjUzhBZlJrRC0yb2VWOXpQbGdnXzhHaU00T2dkUmxYZktiQWZOanNuMkpBREdBbC1OeW0zcHAzc3pxVEdFSXdSV3NwdjVUcGxRdXE5S2FpWDhrbEJqZ3ZZNjYxLVJ3djJzdjhzV2VHcmRGYXUtemxHTjc3Y09EemZFRmYxZWo1aGt6NzRuQ3IxbmEyVXR6X3hvZ0V2Ml9KaXpZdmJ4dDI0NTBhT3BGS1RndEM5dm1wVmQ4aEJqZW5xeVZoQQ?oc=5",
+              "published": "2026-12-29T18:41:08+03:00",
               "tier": "T3"
             },
             {
@@ -475,7 +417,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "Otokar'ın sermaye artırımı tamamlanarak ihraç edilen paylar Koç Holding tarafından devralındı.",
+      "summary": "Otokar'ın sermaye artırımı tamamlanırken Koç Holding hisseleri devraldı; gelir borç ödemesinde kullanılacak.",
       "confidence": null
     },
     "MGROS": {
@@ -487,7 +429,7 @@
           "direction": "OLUMSUZ",
           "severity": 2,
           "confidence": 90,
-          "summary": "Bank of America'nın pay satışı sonrası Migros'taki dolaylı ortaklık payı yüzde 5'in altına geriledi.",
+          "summary": "Bank of America, Migros paylarında satış yaparak dolaylı payını yüzde 5 eşiğinin altına düşürdü.",
           "source_count": 2,
           "first_seen": "2026-12-29T14:40:22+03:00",
           "trusted": false,
@@ -512,9 +454,9 @@
         {
           "event_type": "KAR_BILANCO",
           "direction": "BELIRSIZ",
-          "severity": 2,
+          "severity": 1,
           "confidence": 85,
-          "summary": "Migros, 2026 yılı dördüncü çeyrek finansal sonuçlarının açıklanma takvimini duyurdu.",
+          "summary": "Migros 2026 yılı finansal sonuçlarının açıklanacağı tarihi kamuoyuyla paylaştı.",
           "source_count": 1,
           "first_seen": "2026-12-30T09:25:32+03:00",
           "trusted": false,
@@ -532,7 +474,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": true,
-      "summary": "BofA tarafından yapılan hisse satışı neticesinde payın %5 eşiğinin altına inmesi kurumsal satış baskısı riski yaratmaktadır.",
+      "summary": "Bank of America'nın hisse satışı sonucu payının yüzde 5 yasal eşiğinin altına gerilemesi kurumsal satış baskısına işaret edebilir.",
       "confidence": null
     },
     "PGSUS": {
@@ -540,11 +482,11 @@
       "risk_flag": false,
       "events": [
         {
-          "event_type": "DIGER",
+          "event_type": "YONETIM_ORTAKLIK",
           "direction": "OLUMLU",
           "severity": 2,
-          "confidence": 80,
-          "summary": "Pegasus, hisse geri alım programı kapsamında 4 milyon TL tutarında alım gerçekleştirdi.",
+          "confidence": 85,
+          "summary": "Pegasus, 4 milyon TL nominal tutarlı yeni hisse geri alımı gerçekleştirdi.",
           "source_count": 1,
           "first_seen": "2026-12-29T19:40:17+03:00",
           "trusted": false,
@@ -562,35 +504,28 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "Pegasus, hisse geri alım programı kapsamında 4 milyon TL tutarında alım gerçekleştirdi.",
+      "summary": "Pegasus, 4 milyon TL nominal tutarlı yeni hisse geri alımı gerçekleştirdi.",
       "confidence": null
     },
-    "SAHOL": {
+    "TCELL": {
       "sentiment": "NOTR",
       "risk_flag": false,
       "events": [
         {
-          "event_type": "DIGER",
-          "direction": "OLUMLU",
+          "event_type": "SOZLESME_SIPARIS",
+          "direction": "BELIRSIZ",
           "severity": 2,
-          "confidence": 85,
-          "summary": "Sabancı Holding, yürürlükteki hisse geri alım programının kapsamını genişlettiğini açıkladı.",
-          "source_count": 2,
-          "first_seen": "2026-12-28T18:55:13+03:00",
+          "confidence": 90,
+          "summary": "Turkcell, Trabzonspor ile 2,6 milyar TL tutarında ve 9,5 yıllık sponsorluk/iş birliği anlaşması yaptı.",
+          "source_count": 1,
+          "first_seen": "2026-12-30T15:24:10+03:00",
           "trusted": false,
           "evidence": [
             {
-              "title": "Sabancı Holding (SAHOL) Geri Alım Programını Genişletti",
-              "source": "finanshatti.com",
-              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb0gweUh0d1pxaUYzZGhsVnNtSVRBSlAzdGduUUxrLXBDcmFiWmM0dUs4SVNsMS00NlNQNzRaZzZxTkhKZVBaQ21JeEQxU083aS1GZUxNMTFkR2Zsb3RsT3RxLWlDY3hXYjNwT3kyUWphdWZ0SkZyNnltUW15UVEtM280VEs?oc=5",
-              "published": "2026-12-28T18:55:13+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "Sabancı Holding paylarını geri topluyor",
+              "title": "Trabzonspor ile Turkcell'den 2,6 milyar TL'lik anlaşma: 9,5...",
               "source": "hisse.net",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94S3ZVVUlLemRvb1lObTFMbUoxOGRibTZ3bC1RZDYwakRyVVBya0pKbVlXSVprVHFQZWkyV0pTZE8ycmVFNER4NGk3cnVKcFFoeGJfMERZT25aWU5YeFN3YnRscHNIVVJod01uWk03Z2UxNUdZMFgzcGliRWtsb1HSAYQBQVVfeXFMUERrYnJwLVJISEZNS3luYU1YNHdYSHlZeDJOaFhwOHpOYm52ZjlBeVM2UkxHV0pOd0tNbGhkaE5IOXlpbXo1ZTJubDRvZ29WdWU5RkJOdUZneUx5amhsWEcxWHN3eS0xSzFyZV9SMmsyTXVhcGc1dTQ5bFlXWTFvUmNBYWY2?oc=5",
-              "published": "2026-12-28T19:41:46+03:00",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUzdxYlM4MV9UQ2N1X1FQVWVKc3FaOE1ick9iSzl0ZDRwMzhIaGZaX01fT1Q2MWswTXVwVFhoUHBVODZ6ZVhPM19MckVBcWcxb2lRYUpDakFSdlB3YWtGWFdsX2FKTmpVYmxSRGxuRzB5MmNXX2ZrM3hTNzFQMmhxdGNGVXBBTVozMTk5Ukt2MlRnWUg4eUZoRW5XanA5NWh0d2U0cXdicW3SAa4BQVVfeXFMTkhOaWxXNEd0bDl2ZWMzcUh0Yl9DRGZybW84NEM2a25TN1cxbnNGNkNpdEdxSGtOSE12ZUNmaXhLVUo4UzkycGcxVFlZYmVfMFVjNVdZVlp3ZnNhSENDUzlJaDhFMGdpb0pRbWpNdFA1TTlsa1FYX0xDMXhQdlM3djdJUXQzY2RpS2l1ZXRGYnRLaHFwd0EtZllFN0F2N2tNUV9CUnRPZ29iVmlnSkd3?oc=5",
+              "published": "2026-12-30T15:24:10+03:00",
               "tier": "T3"
             }
           ],
@@ -599,7 +534,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "Sabancı Holding, yürürlükteki hisse geri alım programının kapsamını genişlettiğini açıkladı.",
+      "summary": "Turkcell, Trabzonspor ile 2,6 milyar TL tutarında ve 9,5 yıllık sponsorluk/iş birliği anlaşması yaptı.",
       "confidence": null
     },
     "THYAO": {
@@ -610,8 +545,8 @@
           "event_type": "OPERASYONEL",
           "direction": "OLUMLU",
           "severity": 2,
-          "confidence": 85,
-          "summary": "Türk Hava Yolları, Güney Amerika uçuş ağına Peru'nun başkenti Lima'yı eklediğini duyurdu.",
+          "confidence": 90,
+          "summary": "Türk Hava Yolları, Güney Amerika'da Peru'nun başkenti Lima'yı yeni uçuş rotası olarak belirledi.",
           "source_count": 1,
           "first_seen": "2026-12-30T10:02:53+03:00",
           "trusted": false,
@@ -629,74 +564,7 @@
       ],
       "gdelt": null,
       "llm_risk_flag": false,
-      "summary": "Türk Hava Yolları, Güney Amerika uçuş ağına Peru'nun başkenti Lima'yı eklediğini duyurdu.",
-      "confidence": null
-    },
-    "TTKOM": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "DIGER",
-          "direction": "OLUMLU",
-          "severity": 2,
-          "confidence": 80,
-          "summary": "Türk Telekom, mevcut pay geri alım programı dahilinde yeni hisse alımları gerçekleştirdi.",
-          "source_count": 2,
-          "first_seen": "2026-12-28T20:10:15+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Türk Telekom (TTKOM) Geri Alımında Son Durum Ne Oldu?",
-              "source": "finanshatti.com",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Sb3JOM3JsUmlZR1k2VTJLQThYaEFGdkFJYlR5bXQ2VmxrTm9pLURKdVVnZkFPR2JJcTZjSFMxbF8tNlNCcHY0a2JMMlgwc2w3dmRCYkVwb2hlTHRHZDdNMFlQYUJHMzRnQS1lR3JvS1poaFZu?oc=5",
-              "published": "2026-12-28T20:10:15+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "Türk Telekom’dan (TTKOM) pay geri alımı",
-              "source": "hisse.net",
-              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5tUDlzNUFfbDc2UmN2dzhEazNUUmo3b0tNa2NYTUtYU0VybFd1NHlzLTluOW5KSDF0Y3pUeW9RUk85angteXRoaFMxTFUwVmY3cndPVlNUMEVOZ2phVHUtc2hiNzVWTnhtNm8zbVlEMDE0bVZWWlFBT29QM0M?oc=5",
-              "published": "2026-12-28T20:11:25+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "Türk Telekom, mevcut pay geri alım programı dahilinde yeni hisse alımları gerçekleştirdi.",
-      "confidence": null
-    },
-    "TUPRS": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "OPERASYONEL",
-          "direction": "OLUMSUZ",
-          "severity": 2,
-          "confidence": 90,
-          "summary": "Tüpraş'ta planlı bakım çalışmaları kapsamında tesis faaliyetlerinin 45 gün süreyle duracağı bildirildi.",
-          "source_count": 1,
-          "first_seen": "2026-12-28T19:27:59+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Tüpraş’ta tesis faaliyetleri 45 gün duracak",
-              "source": "hisse.net",
-              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSWZodnpJUnNhU3ZZbFdhbmJJb0ZZaXo4TEp4VHdKZTdIeElPLXB5aTVqUnNzNVdZdHJYOE5QUF92UjNubEVBY0JNMVQ1U3BlaFByVTFOQnV3LTJRdm1saDhBVy1xZWp1M25CaUVMbS1qaFVrdVpESWNkTm9hUm9fdVJmY0fSAYoBQVVfeXFMUDQ0N1FjUVlEWmdVUWJvV0VRb21XY1J0clU0d0w4V016Y0hPRlZCRXpJUXBfWWFZLUNTVXZfd29qOVlQcERwNFdWNHNzNzdKdmx4dUxPMHI4SEVrdnRZV1d4TDZ5Y3d1U190Qzhic2R0MVlRcEU3MVRuR0xiaDBQdUVIc3JBNkJVR2RR?oc=5",
-              "published": "2026-12-28T19:27:59+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": true,
-      "summary": "Tesis faaliyetlerinin 45 gün süreyle duracak olması üretim hacmi ve gelirler üzerinde kısa vadeli baskı riski oluşturmaktadır.",
+      "summary": "Türk Hava Yolları, Güney Amerika'da Peru'nun başkenti Lima'yı yeni uçuş rotası olarak belirledi.",
       "confidence": null
     }
   },
@@ -707,8 +575,8 @@
         "direction": "BELIRSIZ",
         "severity": 3,
         "confidence": 85,
-        "summary": "Borsa İstanbul ve SPK işlem limitleri ve fon muafiyetleri ile yılbaşı takas takvimini duyurdu.",
-        "source_count": 4,
+        "summary": "Borsa İstanbul ve SPK fon piyasalarında düzenlemeye giderek işlem sınırlarında değişikliğe gitti.",
+        "source_count": 2,
         "first_seen": "2026-12-29T22:43:00+03:00",
         "trusted": true,
         "evidence": [
@@ -725,30 +593,16 @@
             "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUnlZX1hqblFTQUw0YXpfWC1qd0FkNDRGYkhKQlJUMzcxSWM3bkViWGVvVXJiM3c0VmlQU0hxbnJTdEhiMnhzcXFPNVYyaGE0U0xIU0kwWW05WDY4ODNGNkxUT01QOF9SbXZkTENhNkZTUnQwUWxDOE5VV1BYMUs4RnhFdWZBd3M5TE9rNmJWbjkzd1lHQWhOVnJJZXR3ZUpkMkJKUkIwTVBDWlRVaExtOFFtVlVIMERzT2ZudThkONIBwgFBVV95cUxOaE1mTVhFTnE2SGV4RFNQMWo1SmtnSUVQTnRJT0s0U1RyTm9TMDJNVHBiRVZsR1JPRU91a2FSQ3lSdy16cGlfbmpwbzBaMEhHYzVvTno2TTN6R2tmSjNoX2dzanpOQ2xTTERCdUhIeEJ4b19hSnNhaGNDWFpGLUs0Tl9jRDE4QlBlTXNTMjNzTWpxTmhDa0xBd3hqX0hfb1hIR2xIc2c5WVpKLXhBZFdTT3BmSzNyVTYxVGExTC1jeHhkQQ?oc=5",
             "published": "2026-12-30T00:22:00+03:00",
             "tier": "T3"
-          },
-          {
-            "title": "Borsa İstanbul'da yılbaşı tatili nedeniyle takas takvimi değişti",
-            "source": "trthaber.com",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMVhya28xVEFfeXB5eFp3X3I5QVlRVUw4TnVZT2IzNlgwZjV1TDFabVF1eHctLWFqSkRjOFh3dlZMQzBUREplRzVQSjdHSUtOTUJ6MVVQWnhBcG5hUDdyTG8taldQYlFfeUJZM1RZX1lLcjc2ZDZGOHN0Nk5xNkFweFRZM1M1aGluSG5YSHVaYmx0bXplQlluS2U2X2lVZEFlTTREV19LS3JJNU1Qam1taWQ3RWU?oc=5",
-            "published": "2026-12-30T10:30:00+03:00",
-            "tier": "T1"
-          },
-          {
-            "title": "Borsa İstanbul'da yılbaşı işlem takvimi: Borsa İstanbul 3 gün kapalı kalacak",
-            "source": "cumhuriyet.com.tr",
-            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNjVCMGhXM0hnYnlsZ3p0ek1CenFaNDIyQTRyNWhIaXRsTVI1WjhDVUdOcTJkZ2cwRjJqZVI1TVd3MjhJQTV1aDI4WklLQ3ZreXhuWVlPS1p5TG5ZQzJoR2JzaWM4bHZoQnJLYVlJVDZFMjdENFl0YkdlX3RPWmNGSG56WVJ2TUpTVXN6OUxMN3pPWjRGdE9YcHR4c1NMSU1WZHZuZ04zWEpocVZpSENNUy10dzd2T0VvREdKdEdfNjQ3bU9JRHctRFpSMmV5ekI2eFBVZE5yNjRnUjR5eXgxYjU3RjhrQms?oc=5",
-            "published": "2026-12-30T16:21:18+03:00",
-            "tier": "T2"
           }
         ],
         "origin": "llm"
       }
     ],
-    "summary": "Borsa İstanbul ve SPK işlem limitleri ve fon muafiyetleri ile yılbaşı takas takvimini duyurdu."
+    "summary": "Borsa İstanbul ve SPK fon piyasalarında düzenlemeye giderek işlem sınırlarında değişikliğe gitti."
   },
   "gemini": {
     "tarih": "2026-12-30",
-    "grounding": 1
+    "grounding": 2
   },
   "makro": [],
   "skor_karti": {
