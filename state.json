@@ -6,12 +6,13 @@
     "ozet_gun": "2026-12-31"
   },
   "son_calisma": {
-    "zaman": "2026-12-31T18:20:23+03:00",
+    "zaman": "2026-12-31T20:25:10+03:00",
     "mod": "close",
     "durum": "TAMAM",
     "kuru": false,
     "uyarilar": [
-      "Arama doğrulaması kullanılamadı (ücretsiz katmanda kapalı olabilir); atlandı [ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on]"
+      "Arama doğrulaması kullanılamadı (ücretsiz katmanda kapalı olabilir); atlandı [ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on]",
+      "Yapay zekâ sınıflandırması yapılamadı; kural yedeği kullanıldı [ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again ]."
     ],
     "son_bar": "2026-12-31"
   },
@@ -20,14 +21,14 @@
     "veri_eksik": [],
     "veri_bayat": false,
     "haber_ok": true,
-    "yapay_zeka_ok": true,
-    "son_basarili": "2026-12-31T18:20:23+03:00"
+    "yapay_zeka_ok": false,
+    "son_basarili": "2026-12-31T20:25:10+03:00"
   },
-  "haber_zamani": "2026-12-31T18:20:23+03:00",
-  "llm_ok": true,
+  "haber_zamani": "2026-12-31T20:25:10+03:00",
+  "llm_ok": false,
   "pozisyon_durum": {},
   "cooldowns": {},
-  "guncelleme": "2026-12-31T18:20:23+03:00",
+  "guncelleme": "2026-12-31T20:25:10+03:00",
   "rejim": {
     "label": "NOTR",
     "index": "XU030.IS",
@@ -58,6 +59,26 @@
       "risk_tl": null,
       "notional": null,
       "net_rr": 1.83,
+      "reason": "Risk bütçesi/lot uygun değil",
+      "veto_kind": "RISK"
+    },
+    {
+      "symbol": "PGSUS",
+      "type": "TREND",
+      "action": "BEKLE",
+      "close": 170.4,
+      "score": 3,
+      "sector": "HAVACILIK",
+      "entry_zone": [
+        168.7,
+        171.25
+      ],
+      "stop_loss": 158.85,
+      "target_price": 193.5,
+      "lot": null,
+      "risk_tl": null,
+      "notional": null,
+      "net_rr": 1.87,
       "reason": "Risk bütçesi/lot uygun değil",
       "veto_kind": "RISK"
     },
@@ -102,489 +123,14 @@
       "veto_kind": "RISK"
     }
   ],
-  "haber": {
-    "ASELS": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "SOZLESME_SIPARIS",
-          "direction": "OLUMLU",
-          "severity": 4,
-          "confidence": 95,
-          "summary": "ASELSAN, SSB ile 274,4 milyon dolar tutarında yeni sözleşme imzaladığını açıkladı.",
-          "source_count": 4,
-          "first_seen": "2026-12-30T09:10:19+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Aselsan (ASELS) ABD Doları Cinsinden Dev Sözleşme İmzaladı",
-              "source": "finanshatti.com",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVjRDczhfc2E0Z3NRZkhxMzh1Y0l6eFRMVUxYRWhaRUVkTkJaTHZDZHlaWnZlcnp2Wk9FbWpUbjVZaVZEcmlJX0VwMFBGaFpzelF1UFItTWt3YVJoZl9xdDhWSE1BMWVwanQxb3pDRjVxQWlScnpYMU53RjVtaEkxaU93?oc=5",
-              "published": "2026-12-30T09:10:19+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "ASELSAN ile SSB arasında 274,4 milyon dolarlık sözleşme imzalandı",
-              "source": "uzmanpara.milliyet.com.tr",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNlZYM3F3YlZMci1DVEZwUnByOThhOUkyQ1Y4T25TWF90RXVYNXQ5WlhfOWVRSnotdktCUEo3NjRveTFkM19aUVFrVW00ekU0Mkh4U1hIUFdVUC1wMVVtNGZfdW8ybkV0bll3a0Z1bjN4N2gzTURGOVhlUjdSOUJycFNveGh1TjduY3ZOemhqVHE4NE5ZRWtWMF96ejhaVGFXeHYxTHRCdWwweEJVLWZnNG04cF9QZW80?oc=5",
-              "published": "2026-12-30T09:42:17+03:00",
-              "tier": "T2"
-            },
-            {
-              "title": "ASELSAN, SSB ile 274 milyon 390 bin dolarlık sözleşme...",
-              "source": "hisse.net",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQkt4WGJIRGlIM2dxMndpd2hzMl94eDZfSlRhNlladldUYS1TcGRWUUEtNWZacE1wdjVkWWhTZFBleVlVcTNaVlJuaDdXQmFkMGlfVE5IamtzWVplajJLQmJxRUVjSHZZSXRpNTNwT0xLazJOX3RuR0ZWMVgwYU5RVTczbGVvdXpxb09ueU9hU1BwZXJvYzVJbWpSS0LSAaIBQVVfeXFMT1BUbk4zN0sxaG9XWEw2TzFYSjdpR09tbFRYcWhkMjA5RE94X1JBOWk5ODJ0dFY5NXZtWkhUczJDTXMteEtldWRXQkFVcXp4MHp4bWZaZVBLeEtSVGZYMnBjREVkckpZd18wcWR0RWljeXp2d1JNSEJIcUxRQ21iNHVySUttMjh3U0VMRmpfZHpBS0p3Zkw5MzdETVNRVkFwNDB3?oc=5",
-              "published": "2026-12-30T09:50:44+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "ASELSAN'ın 2026'da açıkladığı sözleşmeler 5 milyar doları...",
-              "source": "hisse.net",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVDV2XzF3aUdiMmlwOEwxZDR5NGc2MU9fcVdiY3Awa0NhVFJNLXNET3lLZ2M2aFdUYk53VndyRlBlcmhWa2Z1eGVORUZPWmVvV01lTmxhY05sV1pQWEtoMVVuRGIxSXprbEdvQ3YyNmxKVWt4a2xpZDk1NU05RWJmeFRLOFhKRTlpLWNITEotdXByS0Z2WUZJdGZhc2IwZ9IBowFBVV95cUxOVTk5TU5JZHhLdkppVm1ZdndEQkxXS1UzLXVGcnBDUmhfZDJYRjFGLVBlcXdTRHpweWZoeUJVa0FKRnZuQmhoWGtuSkJiNkpXM3AyWXZsS01LUEhNOEZvMW0yNFRZNnRTelNUSVdyN0EtaGNRc3BvcDZUbm12TUdtZWlDMmI0YlJZRF9vbF9YdXk0Y1lPQUpjZ0JhRUpYbDQybDVJ?oc=5",
-              "published": "2026-12-30T11:13:36+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "ASELSAN hisse: Yeni İş İlişkisi",
-              "source": "ssbulten.com.tr",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SSE5VQnpFSUlOa3RZOHJBdmRwbGZ6dEF5S3h0aWxHdGlhaEN1UG1yZE1fR0pqbWVBYjU1Z1ZkWk5oV0JibVVCSEFsamFHMnlrd2JxbXhiU3k1UQ?oc=5",
-              "published": "2026-12-31T02:22:09+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "ASELSAN, SSB ile 274,4 milyon dolar tutarında yeni sözleşme imzaladığını açıkladı.",
-      "confidence": null
-    },
-    "ENKAI": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "YONETIM_ORTAKLIK",
-          "direction": "OLUMLU",
-          "severity": 2,
-          "confidence": 85,
-          "summary": "Mehmet Sinan Tara, ENKAI paylarında alım yaptığını bildirdi.",
-          "source_count": 1,
-          "first_seen": "2026-12-30T08:56:12+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Mehmet Sinan Tara’dan Enka İnşaat’ta (ENKAI) hisse alış açıklaması",
-              "source": "rotaborsa.com",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSzZMRUJUUjBMZmpQQk1UdFZ3ZGFMREFEdmFwT2FBUURRMGdMZ0JQRmxkYXJ5dEd6VVVvQlB6Z084Y3BQMEFLTkdKYUJQcFFObXlNbVpzMEZpZ003cFpSZmxxQzU3clJVT09kVzlIRFJrVmRISDBoc2xwdEtYak1ncW1iaW9YOW5YVExaa04wNWNEbG8?oc=5",
-              "published": "2026-12-30T08:56:12+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "Mehmet Sinan Tara, ENKAI paylarında alım yaptığını bildirdi.",
-      "confidence": null
-    },
-    "EREGL": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "YONETIM_ORTAKLIK",
-          "direction": "OLUMSUZ",
-          "severity": 2,
-          "confidence": 80,
-          "summary": "Güzel Enerji, Erdemir hisselerinde satış işlemi gerçekleştirdiğini duyurdu.",
-          "source_count": 1,
-          "first_seen": "2026-12-30T08:58:27+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Güzel Enerji’den Erdemir’de (EREGL) hisse satış açıklaması",
-              "source": "rotaborsa.com",
-              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTTNYZnRLMGZaVE85eENOOWtXMXJUakw5bGp1M1ZCaXFEUWJ4UFV0TlRNbmpUOTNfOXlrQl9mZFZaTXlPbDlSZExKbzF2aFFpMlphTzVWSmhsSlZPbHV2am1SbnUxTjIxaXZYajJ1SjV2XzEwZHMtNzc2N2thZmVRa3FaRFZKdw?oc=5",
-              "published": "2026-12-30T08:58:27+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": true,
-      "summary": "Güzel Enerji kaynaklı hisse satışı açıklaması",
-      "confidence": null
-    },
-    "FROTO": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "KREDI_BORC",
-          "direction": "OLUMLU",
-          "severity": 2,
-          "confidence": 90,
-          "summary": "Ford Otosan'ın kredi derecelendirme notu en yüksek seviyede korundu.",
-          "source_count": 1,
-          "first_seen": "2026-12-29T18:23:35+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Ford Otosan’ın (FROTO) kredi notu en yüksek seviyede kaldı",
-              "source": "paratic.com",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQklQdmJsRG5QZnB5MmlRM0RoWm5Eci04SGJ4SWVyVnRvc3VyLWlRZDZ5WkpWSVJ4UEt3MXdFMjBDX2JUcXZFdWt1MkpqY1V2OEYwVVVfUm1ydVIyM1BtOWtYbWc0U1pMcHdINDBlQ2FzSHVqYVEyTjdrOW42TDZlTUl3?oc=5",
-              "published": "2026-12-29T18:23:35+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "Ford Otosan'ın kredi derecelendirme notu en yüksek seviyede korundu.",
-      "confidence": null
-    },
-    "ISCTR": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "YONETIM_ORTAKLIK",
-          "direction": "OLUMLU",
-          "severity": 2,
-          "confidence": 90,
-          "summary": "İş Bankası hisselerinde yoğun geri alım ve pay alım işlemleri gerçekleşti.",
-          "source_count": 1,
-          "first_seen": "2026-12-30T12:40:10+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "İş Yatırım 59,8 milyon lotluk ISCTR hissesi topladı",
-              "source": "hisse.net",
-              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbFZOM0pkZUQ4dTk2X0ZwXzhKb3hhdERRZlVaZkdsUk03bF9zQ3VBdV9JZC1OZ21ELXdoTEJTZjUyQzhKSS0wSkhBQ3hFZktVR0lHNDBzNGlfSWZqU28zcm9RREZ6TFVxYlZWUmZvQnhZR1lzQi1HeHQwcVZMb0xXYnRKUElaSDdSM0VYWHZVRdIBlAFBVV95cUxNOXFSRG43Q09icGVQek16ZE9IZE52R2FCMDMxZ1c1ZW92SHFxWkNMRTFIalZTWTUwaVNSRF9mS3k1TlhDdF9pdHhmUXhMQnJTZk4xR2ZnZGl6R2Q3TnZUZjNCbDVwa2NlbkNMU3hQWnJQSnZReHZyd2ZNZG4xdGlvRWtvZjNSQ09XMnFhS2cwaWFRTHJn?oc=5",
-              "published": "2026-12-30T12:40:10+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "Borsada 131,9 milyon lotluk yoğun geri alım: İş Bankası...",
-              "source": "hisse.net",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUVkzZUtneHRldTRTUFUtWWFzMXNheEotcWNDWm5USmFId1FpYTZOeU1YRjQ0WmRlUHI3S1RWdG1oWWtZNm1LRlN0RkYwdXFYOHYtSWFNcUhoaF9XSDB2VmJkaWpkcXFxQXdLYWhXMlZQWmJvdTU4aFJIZW9xQS1ZNFhWeFRNMktWNHZ6YmdaLTJqTlR0VWpxOFZfRXd5QdIBowFBVV95cUxNYkFkQXBPLWdtMUFFREw1azgxYm9ybnhPNmVPc3JQdHpSTzRLRTlBUEpMbDkxeDQ0UW92ZmNQZ0FORkZZM1ZSdVFhV2hQRmtGZXRsRjZpSzhfQkV0UkZ5RDBwQms3T1ctbE1qSGlUekplVGg4NnNVR1VRQ0JMaFZjZW5KUHFDeWxOdmlVaF9fdnlwaDFXd3pSVE5lMkNaYU1vTE9n?oc=5",
-              "published": "2026-12-30T23:52:22+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "İş Bankası hisselerinde yoğun geri alım ve pay alım işlemleri gerçekleşti.",
-      "confidence": null
-    },
-    "KCHOL": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "YONETIM_ORTAKLIK",
-          "direction": "OLUMLU",
-          "severity": 2,
-          "confidence": 85,
-          "summary": "Otokar sermaye artırımı sonrası paylar 1 yıl satış kısıtıyla Koç Holding mülkiyetine geçti.",
-          "source_count": 2,
-          "first_seen": "2026-12-29T18:42:23+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "OTOKAR hisseleri Koç Holding'e geçti: 1 yıl satış yasağı",
-              "source": "hisse.net",
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYnRCNDlyLVZudTZfbXFKRzlaamZOd2hodmRlaVJiTk1WTkk1bXpIaHF6ZjBLQWZ0U2JzLVJiMW5rNnYyTkZHQ2NjbnZ4TzU0dUNCSTdhdnVhTjBUOW1KT3BNVGYxWld2UElwSFRnNm1YdUFNcHVkdmRQbF82cjBJdkdicGtuWFNhclEyd3E2QS14UUc20gGaAUFVX3lxTE9seGI1LUpBaElqWnVIYnRTakJUQ3ByZ2xJcnNjbHFGR3hYUmdBNVQ4NmgxeExETEJOaFhFenBjRmZCS2hfTEcwdkNHaXFETS1Sa29zbzdleThrMHk4RjBmdlNjQXphS3FGTnpKdkV1Y0JPNVVHVWtsdklLU0ZxXzQ4LTBTdEJ5dWJyOVRmdHJJb3VETnV0cGw1VWc?oc=5",
-              "published": "2026-12-29T18:42:23+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "Otokar (OTKAR) Sermaye Artırımı Tamamlandı: Koç Holding Alıcı Oldu",
-              "source": "finanshatti.com",
-              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPajRZajAwRW40ZVZUNGRZX29SMHItQ1d1Y2tFanVlWGpJMVE4Y1VXS1A0REt2SXdfMkQ1Ni16aDRzRHZ3ai1hZ3NORzM4TmRLYzVqNm9QR09Zd0VWUGIyMmg4ZHFGbUF3Z2FEMzdCLXJIRjR1ZjFVM3NMX1BvcVFQSGl4WFlyYU5tM2hCUXV6OGV4UQ?oc=5",
-              "published": "2026-12-29T19:25:21+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "Otokar sermaye artırımı sonrası paylar 1 yıl satış kısıtıyla Koç Holding mülkiyetine geçti.",
-      "confidence": null
-    },
-    "MGROS": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "YONETIM_ORTAKLIK",
-          "direction": "OLUMSUZ",
-          "severity": 2,
-          "confidence": 85,
-          "summary": "Yabancı kurumsal ortak Migros'taki ortaklık payını azalttı.",
-          "source_count": 1,
-          "first_seen": "2026-12-31T10:21:57+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Amerikan devi Migros’ta ortaklığı düşürdü",
-              "source": "hisse.net",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZUVKQ3hnYS01QjlxOFBZZ1d0OHpFTU9OWC00bUJzTFlBdFhMWVp6WDZmX3lpSXo3V2hjSFRxZ0FYT01UdmR6Vk5jaDhrREZxRG5BRDNuRUx0TFl1bHhUTUVVRjhXX1dwdlM4ajJjSngtUl9CRnNrMFk5eGVsSXk4QXdR0gGHAUFVX3lxTE9mNHB6YjI1M0hHSHExNWYxQU1GME5obGl4b0JJcHdMSDI4cEFYQVRKTXFtbWpYcF9DTEluRXF5YnRVYUNRN3lQMmNabU5oX2FCbHNIRTlta1I2UWpvdF9JMDZWY2JNckFWanRkeHNGQWJlVFJwTFhaRU9DSUg3bVJwcDF1T01NQQ?oc=5",
-              "published": "2026-12-31T10:21:57+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": true,
-      "summary": "Büyük yabancı ortağın pay satışı yaparak hisse oranını düşürmesi",
-      "confidence": null
-    },
-    "PGSUS": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "YONETIM_ORTAKLIK",
-          "direction": "OLUMLU",
-          "severity": 2,
-          "confidence": 90,
-          "summary": "Pegasus 4 milyon TL nominal tutarlı yeni hisse geri alımı bildirdi.",
-          "source_count": 1,
-          "first_seen": "2026-12-29T19:40:17+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Pegasus (PGSUS): 4 Milyon TL'lik Yeni Geri Alım Açıklaması",
-              "source": "finanshatti.com",
-              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8yUklfUHQ4UXBMY19LOEZ4QkV2MlhmWTRVcTJWd0stYnVaWkRUV000VmdnYnZQV3lHYkt2ZVN3dGRwZFBEdVRDWHV4OHJKNXdFdmxkZTBRbFJzS1ZRU1hoYVZSMUhKeXZaejNTaXdORkFpblNQUTk5bw?oc=5",
-              "published": "2026-12-29T19:40:17+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        },
-        {
-          "event_type": "KAR_BILANCO",
-          "direction": "OLUMSUZ",
-          "severity": 2,
-          "confidence": 85,
-          "summary": "Pegasus'un 2026 finansallarında zarara geçtiğine yönelik kâr erimesi haberi yansıdı.",
-          "source_count": 1,
-          "first_seen": "2026-12-30T14:26:08+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Pegasus 2026'da zarara döndü! 13 milyarlık kâr eridi",
-              "source": "sondakika.com",
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRUJGNTZMd2RiNTZCc2FYNktDTWxpcFBUSUZWQXV3YlBZTnFfVzJZaVB0X2lIVGdZQUNLNUZObFN2U2VLcWFDaTg5czFTRF9XbnRlNmlhdC1HUVBfZFJWT2dLSTdRNmhXby1aZi1WaDlPTFZtQXYzTnFuaF9HR3luMC1BTFUzT1RQamRkaDN3Q1phQUtmZ3JaU0Z2QdIBlgFBVV95cUxOVGNlRWw5SkdHMmJuMkFVN3QxOElZaE45Nl9fWXVLb2JtTEpDQ1BDVkp2QnRpSy1qNXY5QWllZXI2UVljUE5ORHh5WTFmWXdPckRPcjY4dlRRVmZCampOS0h0TEJrZVZoLTEtSER4eGNfR0IwcHk4RG1Gd3RGVm9jSHdhSjBkcHpnYnR3SmRZY18tbGVsR3c?oc=5",
-              "published": "2026-12-30T14:26:08+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": true,
-      "summary": "2026 yılı kârının eridiği ve şirketin zarara döndüğüne yönelik haber akışı",
-      "confidence": null
-    },
-    "TCELL": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "SOZLESME_SIPARIS",
-          "direction": "OLUMLU",
-          "severity": 2,
-          "confidence": 90,
-          "summary": "Turkcell, Trabzonspor ile 2,6 milyar TL tutarında sponsorluk/iş birliği anlaşması imzaladı.",
-          "source_count": 1,
-          "first_seen": "2026-12-30T15:24:10+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Trabzonspor ile Turkcell'den 2,6 milyar TL'lik anlaşma: 9,5...",
-              "source": "hisse.net",
-              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUzdxYlM4MV9UQ2N1X1FQVWVKc3FaOE1ick9iSzl0ZDRwMzhIaGZaX01fT1Q2MWswTXVwVFhoUHBVODZ6ZVhPM19MckVBcWcxb2lRYUpDakFSdlB3YWtGWFdsX2FKTmpVYmxSRGxuRzB5MmNXX2ZrM3hTNzFQMmhxdGNGVXBBTVozMTk5Ukt2MlRnWUg4eUZoRW5XanA5NWh0d2U0cXdicW3SAa4BQVVfeXFMTkhOaWxXNEd0bDl2ZWMzcUh0Yl9DRGZybW84NEM2a25TN1cxbnNGNkNpdEdxSGtOSE12ZUNmaXhLVUo4UzkycGcxVFlZYmVfMFVjNVdZVlp3ZnNhSENDUzlJaDhFMGdpb0pRbWpNdFA1TTlsa1FYX0xDMXhQdlM3djdJUXQzY2RpS2l1ZXRGYnRLaHFwd0EtZllFN0F2N2tNUV9CUnRPZ29iVmlnSkd3?oc=5",
-              "published": "2026-12-30T15:24:10+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "Turkcell, Trabzonspor ile 2,6 milyar TL tutarında sponsorluk/iş birliği anlaşması imzaladı.",
-      "confidence": null
-    },
-    "THYAO": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "OPERASYONEL",
-          "direction": "OLUMLU",
-          "severity": 2,
-          "confidence": 90,
-          "summary": "THY, Peru'nun başkenti Lima'yı uçuş ağına ekleyerek yeni hat açılışı planladı.",
-          "source_count": 1,
-          "first_seen": "2026-12-30T10:02:53+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Türk Hava Yolları Güney Amerika'da yeni rotasını Peru'nun başkenti Lima olarak belirledi",
-              "source": "m.doviz.com",
-              "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOczRyM01LVnlqTWJIRUxSN183VnJrQ1YybDZmYW5rLW1OUUVvZHU0ZlVQcTRyU1BKZElwX05UVEVuUF82MVFvUnZCYjdCU3hRMW5ET0RDTVp3OUwwWE5VYmdocXc0V3VSS1d2VFZiZDFjb1BPbHRXOXZjWTJuQzBpRGhOdzVkLW5kQ3FCYUc5cUtoU2ZNLU5hbFUyZkluTjZIVnNQQ2QwSFlMWlRPek9xbWlZRWFtUERxYTFYTGtvOTBKbEttVGRTanZ0aF9pRjFlbDNnM01uZXVXYnB5bXgzMHB4WdIB6AFBVV95cUxOYzBHZjlKMmR3M1NyMV93bUp6Z3JDLVVQaWpBYjF0ZGxOdW5lai1ReGo4bE5zSFlkeVg0ZDJpeXUteFFtb0NmMkxWNEZqZTZRNzBEUFg1bndKT1k0Y2Uxam04SUd2ajg4Q0RzX1VzVklLRVU1dWVRYjhVZEZadjBob0g1dlNscTVRTmhIYU94MjlIeTBKVEM0VlktaWJEbTNSMGNEdEtKbndLTmxMLWl0Ym10NV9WODVNN0g3X0pTVVJ1SXg2U2t3MW9XeDZudDdPeUljNE10eWxRVzJBTW1DdXlGbkRLcTF2?oc=5",
-              "published": "2026-12-30T10:02:53+03:00",
-              "tier": "T3"
-            }
-          ],
-          "origin": "llm"
-        },
-        {
-          "event_type": "OPERASYONEL",
-          "direction": "OLUMLU",
-          "severity": 3,
-          "confidence": 90,
-          "summary": "THY filo genişletme kapsamında 35 adet Airbus A350 sipariş dönüşümünü tamamladı.",
-          "source_count": 2,
-          "first_seen": "2026-12-30T19:40:20+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Türk Hava Yolları (THYAO) Filosunu Genişletiyor: Yeni Uçak Siparişleri",
-              "source": "finanshatti.com",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU3hKUklCSXE0N2ljS2hZd05WeXRCV1dQaU94bUdmdHFyaGI2X0dNbFdEZGNpUFdSM0RGOEI4U0RXVVBFR2xuSnAyVlhuOHJuLXgtb21qZmh1M3g0VVNrdk5jWjVYTURpMDZYMXdNQmZOUnpzVXlQZTBDTEV0OFVxQlZtb1hFSGdxdzlHTnBObEtybkdmcmt6Ukk5cE11dw?oc=5",
-              "published": "2026-12-30T19:40:20+03:00",
-              "tier": "T3"
-            },
-            {
-              "title": "[Son Dakika] Türk Hava Yolları, 35 Airbus A350 siparişini dönüştürdü",
-              "source": "tr.investing.com",
-              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcFRoVG5HQXpjNXNpNVNRclVCdmtyMkhmQ3hLbV9MUkdRN3dPa3lLNkdoV0xNREFlOGJGazYwZW84UmFzOFNlODhHYmhWdUpISTNSNW9EbkFoaUpyRjVOSUZEeGlnMEVFRjQwQk5La3o2bGJ3b0MybmxUS0hQWlVxT1ZITy1kYk9QWTh6OTEzanZrSzVLZmdxS0NDMXlUTm11QkV2TS16dE5wU0R4WEFzTEsyS2FfSlAyT2F6LVVRaw?oc=5",
-              "published": "2026-12-31T13:05:46+03:00",
-              "tier": "T2"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "THY, Peru'nun başkenti Lima'yı uçuş ağına ekleyerek yeni hat açılışı planladı.",
-      "confidence": null
-    },
-    "YKBNK": {
-      "sentiment": "NOTR",
-      "risk_flag": false,
-      "events": [
-        {
-          "event_type": "KREDI_BORC",
-          "direction": "OLUMLU",
-          "severity": 2,
-          "confidence": 90,
-          "summary": "Yapı Kredi Yatırım 6,1 milyar TL tutarındaki finansman bonosu ihracını tamamladı.",
-          "source_count": 1,
-          "first_seen": "2026-12-30T14:12:19+03:00",
-          "trusted": false,
-          "evidence": [
-            {
-              "title": "Yapı Kredi Yatırım, 6,102 milyar TL’lik finansman bonosu ihracını tamamladı",
-              "source": "tr.investing.com",
-              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbVNDbVY2eFVmdVdSRjRIbW1PYnYycHM4aXZub1RJN0U1UU1ic09oczN6NW1ZVFhpYTUxMHlrMEFXNGRVM0FlYkNxTzhNQThKaGZCUGRwTk9TZVhqS190cGRrX1FIUllzeHBzS2VpQnFWY1gxOS1GUHBDUmVUM0dMWFZfSmNONV9JdTJGREJwOTB6ckRRUmQzRVJDSF90dGRVWEN3bFNHSHdOSFF1ckRaY3hpbEJGeEFsejlZVVJGRHNadw?oc=5",
-              "published": "2026-12-30T14:12:19+03:00",
-              "tier": "T2"
-            }
-          ],
-          "origin": "llm"
-        }
-      ],
-      "gdelt": null,
-      "llm_risk_flag": false,
-      "summary": "Yapı Kredi Yatırım 6,1 milyar TL tutarındaki finansman bonosu ihracını tamamladı.",
-      "confidence": null
-    }
-  },
+  "haber": {},
   "haber_genel": {
-    "events": [
-      {
-        "event_type": "MAKRO_SEKTOR",
-        "direction": "OLUMLU",
-        "severity": 2,
-        "confidence": 95,
-        "summary": "TCMB brüt rezervleri 3,2 milyar dolar artarak 146,4 milyar dolara yükseldi.",
-        "source_count": 3,
-        "first_seen": "2026-12-31T15:03:35+03:00",
-        "trusted": true,
-        "evidence": [
-          {
-            "title": "TCMB rezervleri 3,2 milyar dolar arttı",
-            "source": "foreks.com",
-            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMXBQVEo2WVBJNlNsbUZBQmo0eC1nQks3TXZSWUtaSUlwWWVRd19wQ3lSNm9oNWgxVTJxX3VPUzBsRkhQZnpDUC1uZ1plbVhHc055MlVmM25oaFhaSzZJODJuOTdoNXNubnRPaTJqYmpuQklKNW9uWXlqN0d3TFRtUkowLXBwaGk1R0pCRnh6TTMzSEFsWWlGN1NSVmRBR01FcVM1cVdMajUxR0c1NXN1Y1VwZnZtX3J5aWxB?oc=5",
-            "published": "2026-12-31T15:03:35+03:00",
-            "tier": "T2"
-          },
-          {
-            "title": "TCMB’nin Toplam Brüt Rezervleri 146,4 Milyar Dolara Yükseldi",
-            "source": "paraanaliz.com",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNTIyQWpTSUwxbEFTRkpJWDlJSFVDdUVneFhtMF84bjBZNnRkNjVzR01JbTNxdU5BaThfQzVWSGFZVHBlbWZIUVJrY25McWJTdlM4YnBrVjRqaHpaUXRxX0NCR1JBSExhdWlqa282dDFENVZvb1FhTnZZUHd6ZFBEYkFReC1laXFzYWhxRGJ6YVU0Vk5vQl9vWWVkeV8?oc=5",
-            "published": "2026-12-31T15:21:01+03:00",
-            "tier": "T2"
-          },
-          {
-            "title": "Merkez Bankası rezervleri 146,4 milyar dolar oldu",
-            "source": "haberturk.com",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMzBPd0t5LTFmcjZBbVVCa09ZWWhqUFBBUG1EYjFZUV93V1RqZHJNMzRCdC1pbF9iaDhLbEhHWHJNM2VEdVFnXzZyQTVzNUsxaEVjTFU4R3V4bEU4WXhTT3Fjc0VPa0JPeHM0U1FGRDQyS2xGT3pwenpOM1l6ejBVelE0NUtZMlRJeTFlTXE5c3JKVDB3NXc?oc=5",
-            "published": "2026-12-31T15:50:47+03:00",
-            "tier": "T2"
-          }
-        ],
-        "origin": "llm"
-      },
-      {
-        "event_type": "MAKRO_SEKTOR",
-        "direction": "OLUMLU",
-        "severity": 2,
-        "confidence": 90,
-        "summary": "Yabancı yatırımcılar Borsa İstanbul'da 613 milyon dolarlık net hisse alımı gerçekleştirdi.",
-        "source_count": 1,
-        "first_seen": "2026-12-31T16:47:00+03:00",
-        "trusted": false,
-        "evidence": [
-          {
-            "title": "Yabancı yatırımcı Borsa İstanbul'da alımlarını üçüncü haftaya taşıdı: 613 milyon dolarlık alım",
-            "source": "t24.com.tr",
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZEZ6b29obk5DLXUwaTRoLV9wWnoyc1YyOWU4WlJFMlgyTTA1X29QcmU0MENiT05JWWs2SzhZOEFhRnVRcms4a2FBaUJtTlFpMUdEcUR3WVFBVlZrT0dJY24ySm52Z3JaU2lQcmVqSU5ZakRIU2R5WjNUdjJNUjFKeVc0eEJJSlY1bzBlQUw4M2ZsNW81aGxOY1hvV2ZtRUVzLXpTZTNCR2xtLXFPUEFBZFBoTDhnZ051bVNQMzZ4ZVlMX29ORXc?oc=5",
-            "published": "2026-12-31T16:47:00+03:00",
-            "tier": "T3"
-          }
-        ],
-        "origin": "llm"
-      }
-    ],
-    "summary": "TCMB brüt rezervleri 3,2 milyar dolar artarak 146,4 milyar dolara yükseldi."
+    "events": [],
+    "summary": ""
   },
   "gemini": {
     "tarih": "2026-12-31",
-    "grounding": 1
+    "grounding": 2
   },
   "makro": [],
   "skor_karti": {
