@@ -6,15 +6,9 @@
     "ozet_gun": "2026-12-31"
   },
   "son_calisma": {
-    "zaman": "2026-12-31T20:25:10+03:00",
+    "zaman": "2027-01-01T18:51:47+03:00",
     "mod": "close",
-    "durum": "TAMAM",
-    "kuru": false,
-    "uyarilar": [
-      "Arama doğrulaması kullanılamadı (ücretsiz katmanda kapalı olabilir); atlandı [ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on]",
-      "Yapay zekâ sınıflandırması yapılamadı; kural yedeği kullanıldı [ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again ]."
-    ],
-    "son_bar": "2026-12-31"
+    "durum": "ATLANDI_TATIL"
   },
   "saglik": {
     "ardisik_hata": 0,
